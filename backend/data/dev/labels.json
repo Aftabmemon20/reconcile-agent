@@ -1,0 +1,502 @@
+[
+  {
+    "invoice_id": "INV-DEV-001",
+    "expected_decision": "WAIT_SECOND_GRN",
+    "scenario": "demo_120_vs_108_window_open"
+  },
+  {
+    "invoice_id": "INV-DEV-002",
+    "expected_decision": "HOLD_PAYMENT",
+    "scenario": "demo_120_vs_108_window_closed"
+  },
+  {
+    "invoice_id": "INV-DEV-003",
+    "expected_decision": "WAIT_SECOND_GRN",
+    "scenario": "split_grn_short_window_open"
+  },
+  {
+    "invoice_id": "INV-DEV-004",
+    "expected_decision": "HOLD_PAYMENT",
+    "scenario": "rejected_units_window_closed"
+  },
+  {
+    "invoice_id": "INV-DEV-005",
+    "expected_decision": "HOLD_PAYMENT",
+    "scenario": "overbilled_beyond_po"
+  },
+  {
+    "invoice_id": "INV-DEV-006",
+    "expected_decision": "HOLD_PAYMENT",
+    "scenario": "unit_price_creep_large"
+  },
+  {
+    "invoice_id": "INV-DEV-007",
+    "expected_decision": "HOLD_PAYMENT",
+    "scenario": "unit_price_creep_subtle"
+  },
+  {
+    "invoice_id": "INV-DEV-008",
+    "expected_decision": "MATCHED",
+    "scenario": "valid_original_for_dup"
+  },
+  {
+    "invoice_id": "INV-DEV-009",
+    "expected_decision": "HOLD_PAYMENT",
+    "scenario": "exact_duplicate_normalized"
+  },
+  {
+    "invoice_id": "INV-DEV-010",
+    "expected_decision": "HOLD_PAYMENT",
+    "scenario": "near_duplicate_within_7_days"
+  },
+  {
+    "invoice_id": "INV-DEV-011",
+    "expected_decision": "HOLD_PAYMENT",
+    "scenario": "gst_drift"
+  },
+  {
+    "invoice_id": "INV-DEV-012",
+    "expected_decision": "HOLD_PAYMENT",
+    "scenario": "arithmetic_total_drift"
+  },
+  {
+    "invoice_id": "INV-DEV-013",
+    "expected_decision": "HOLD_PAYMENT",
+    "scenario": "wrong_tax_split"
+  },
+  {
+    "invoice_id": "INV-DEV-014",
+    "expected_decision": "HOLD_PAYMENT",
+    "scenario": "unapproved_freight"
+  },
+  {
+    "invoice_id": "INV-DEV-015",
+    "expected_decision": "NEEDS_REVIEW",
+    "scenario": "sku_substitution"
+  },
+  {
+    "invoice_id": "INV-DEV-016",
+    "expected_decision": "NEEDS_REVIEW",
+    "scenario": "ambiguous_pack_size"
+  },
+  {
+    "invoice_id": "INV-DEV-017",
+    "expected_decision": "NEEDS_REVIEW",
+    "scenario": "invalid_po"
+  },
+  {
+    "invoice_id": "INV-DEV-018",
+    "expected_decision": "NEEDS_REVIEW",
+    "scenario": "supplier_mismatch"
+  },
+  {
+    "invoice_id": "INV-DEV-019",
+    "expected_decision": "NEEDS_REVIEW",
+    "scenario": "unreadable_document"
+  },
+  {
+    "invoice_id": "INV-DEV-020",
+    "expected_decision": "MATCHED",
+    "scenario": "valid_rounding_within_tolerance"
+  },
+  {
+    "invoice_id": "INV-DEV-021",
+    "expected_decision": "MATCHED",
+    "scenario": "valid_split_grn_sums_correctly"
+  },
+  {
+    "invoice_id": "INV-DEV-022",
+    "expected_decision": "MATCHED",
+    "scenario": "valid_legitimate_repeat_order"
+  },
+  {
+    "invoice_id": "INV-DEV-023",
+    "expected_decision": "MATCHED",
+    "scenario": "valid_high_value_above_1lakh"
+  },
+  {
+    "invoice_id": "INV-DEV-024",
+    "expected_decision": "MATCHED",
+    "scenario": "valid_standard"
+  },
+  {
+    "invoice_id": "INV-DEV-025",
+    "expected_decision": "MATCHED",
+    "scenario": "valid_standard"
+  },
+  {
+    "invoice_id": "INV-DEV-026",
+    "expected_decision": "MATCHED",
+    "scenario": "valid_standard"
+  },
+  {
+    "invoice_id": "INV-DEV-027",
+    "expected_decision": "MATCHED",
+    "scenario": "valid_standard"
+  },
+  {
+    "invoice_id": "INV-DEV-028",
+    "expected_decision": "MATCHED",
+    "scenario": "valid_standard"
+  },
+  {
+    "invoice_id": "INV-DEV-029",
+    "expected_decision": "MATCHED",
+    "scenario": "valid_standard"
+  },
+  {
+    "invoice_id": "INV-DEV-030",
+    "expected_decision": "MATCHED",
+    "scenario": "valid_standard"
+  },
+  {
+    "invoice_id": "INV-DEV-031",
+    "expected_decision": "MATCHED",
+    "scenario": "valid_standard"
+  },
+  {
+    "invoice_id": "INV-DEV-032",
+    "expected_decision": "MATCHED",
+    "scenario": "valid_standard"
+  },
+  {
+    "invoice_id": "INV-DEV-033",
+    "expected_decision": "MATCHED",
+    "scenario": "valid_standard"
+  },
+  {
+    "invoice_id": "INV-DEV-034",
+    "expected_decision": "MATCHED",
+    "scenario": "valid_standard"
+  },
+  {
+    "invoice_id": "INV-DEV-035",
+    "expected_decision": "MATCHED",
+    "scenario": "valid_standard"
+  },
+  {
+    "invoice_id": "INV-DEV-036",
+    "expected_decision": "MATCHED",
+    "scenario": "valid_standard"
+  },
+  {
+    "invoice_id": "INV-DEV-037",
+    "expected_decision": "MATCHED",
+    "scenario": "valid_standard"
+  },
+  {
+    "invoice_id": "INV-DEV-038",
+    "expected_decision": "MATCHED",
+    "scenario": "valid_standard"
+  },
+  {
+    "invoice_id": "INV-DEV-039",
+    "expected_decision": "MATCHED",
+    "scenario": "valid_standard"
+  },
+  {
+    "invoice_id": "INV-DEV-040",
+    "expected_decision": "MATCHED",
+    "scenario": "valid_standard"
+  },
+  {
+    "invoice_id": "INV-DEV-041",
+    "expected_decision": "MATCHED",
+    "scenario": "valid_standard"
+  },
+  {
+    "invoice_id": "INV-DEV-042",
+    "expected_decision": "MATCHED",
+    "scenario": "valid_standard"
+  },
+  {
+    "invoice_id": "INV-DEV-043",
+    "expected_decision": "MATCHED",
+    "scenario": "valid_standard"
+  },
+  {
+    "invoice_id": "INV-DEV-044",
+    "expected_decision": "MATCHED",
+    "scenario": "valid_standard"
+  },
+  {
+    "invoice_id": "INV-DEV-045",
+    "expected_decision": "MATCHED",
+    "scenario": "valid_standard"
+  },
+  {
+    "invoice_id": "INV-DEV-046",
+    "expected_decision": "MATCHED",
+    "scenario": "valid_standard"
+  },
+  {
+    "invoice_id": "INV-DEV-047",
+    "expected_decision": "MATCHED",
+    "scenario": "valid_standard"
+  },
+  {
+    "invoice_id": "INV-DEV-048",
+    "expected_decision": "MATCHED",
+    "scenario": "valid_standard"
+  },
+  {
+    "invoice_id": "INV-DEV-049",
+    "expected_decision": "MATCHED",
+    "scenario": "valid_standard"
+  },
+  {
+    "invoice_id": "INV-DEV-050",
+    "expected_decision": "MATCHED",
+    "scenario": "valid_standard"
+  },
+  {
+    "invoice_id": "INV-DEV-051",
+    "expected_decision": "MATCHED",
+    "scenario": "valid_standard"
+  },
+  {
+    "invoice_id": "INV-DEV-052",
+    "expected_decision": "MATCHED",
+    "scenario": "valid_standard"
+  },
+  {
+    "invoice_id": "INV-DEV-053",
+    "expected_decision": "MATCHED",
+    "scenario": "valid_standard"
+  },
+  {
+    "invoice_id": "INV-DEV-054",
+    "expected_decision": "MATCHED",
+    "scenario": "valid_standard"
+  },
+  {
+    "invoice_id": "INV-DEV-055",
+    "expected_decision": "MATCHED",
+    "scenario": "valid_standard"
+  },
+  {
+    "invoice_id": "INV-DEV-056",
+    "expected_decision": "MATCHED",
+    "scenario": "valid_standard"
+  },
+  {
+    "invoice_id": "INV-DEV-057",
+    "expected_decision": "MATCHED",
+    "scenario": "valid_standard"
+  },
+  {
+    "invoice_id": "INV-DEV-058",
+    "expected_decision": "MATCHED",
+    "scenario": "valid_standard"
+  },
+  {
+    "invoice_id": "INV-DEV-059",
+    "expected_decision": "MATCHED",
+    "scenario": "valid_standard"
+  },
+  {
+    "invoice_id": "INV-DEV-060",
+    "expected_decision": "MATCHED",
+    "scenario": "valid_standard"
+  },
+  {
+    "invoice_id": "INV-DEV-061",
+    "expected_decision": "MATCHED",
+    "scenario": "valid_standard"
+  },
+  {
+    "invoice_id": "INV-DEV-062",
+    "expected_decision": "MATCHED",
+    "scenario": "valid_standard"
+  },
+  {
+    "invoice_id": "INV-DEV-063",
+    "expected_decision": "MATCHED",
+    "scenario": "valid_standard"
+  },
+  {
+    "invoice_id": "INV-DEV-064",
+    "expected_decision": "MATCHED",
+    "scenario": "valid_standard"
+  },
+  {
+    "invoice_id": "INV-DEV-065",
+    "expected_decision": "MATCHED",
+    "scenario": "valid_standard"
+  },
+  {
+    "invoice_id": "INV-DEV-066",
+    "expected_decision": "MATCHED",
+    "scenario": "valid_standard"
+  },
+  {
+    "invoice_id": "INV-DEV-067",
+    "expected_decision": "MATCHED",
+    "scenario": "valid_standard"
+  },
+  {
+    "invoice_id": "INV-DEV-068",
+    "expected_decision": "MATCHED",
+    "scenario": "valid_standard"
+  },
+  {
+    "invoice_id": "INV-DEV-069",
+    "expected_decision": "MATCHED",
+    "scenario": "valid_standard"
+  },
+  {
+    "invoice_id": "INV-DEV-070",
+    "expected_decision": "MATCHED",
+    "scenario": "valid_standard"
+  },
+  {
+    "invoice_id": "INV-DEV-071",
+    "expected_decision": "MATCHED",
+    "scenario": "valid_standard"
+  },
+  {
+    "invoice_id": "INV-DEV-072",
+    "expected_decision": "MATCHED",
+    "scenario": "valid_standard"
+  },
+  {
+    "invoice_id": "INV-DEV-073",
+    "expected_decision": "MATCHED",
+    "scenario": "valid_standard"
+  },
+  {
+    "invoice_id": "INV-DEV-074",
+    "expected_decision": "MATCHED",
+    "scenario": "valid_standard"
+  },
+  {
+    "invoice_id": "INV-DEV-075",
+    "expected_decision": "MATCHED",
+    "scenario": "valid_standard"
+  },
+  {
+    "invoice_id": "INV-DEV-076",
+    "expected_decision": "MATCHED",
+    "scenario": "valid_standard"
+  },
+  {
+    "invoice_id": "INV-DEV-077",
+    "expected_decision": "MATCHED",
+    "scenario": "valid_standard"
+  },
+  {
+    "invoice_id": "INV-DEV-078",
+    "expected_decision": "MATCHED",
+    "scenario": "valid_standard"
+  },
+  {
+    "invoice_id": "INV-DEV-079",
+    "expected_decision": "MATCHED",
+    "scenario": "valid_standard"
+  },
+  {
+    "invoice_id": "INV-DEV-080",
+    "expected_decision": "MATCHED",
+    "scenario": "valid_standard"
+  },
+  {
+    "invoice_id": "INV-DEV-081",
+    "expected_decision": "MATCHED",
+    "scenario": "valid_standard"
+  },
+  {
+    "invoice_id": "INV-DEV-082",
+    "expected_decision": "MATCHED",
+    "scenario": "valid_standard"
+  },
+  {
+    "invoice_id": "INV-DEV-083",
+    "expected_decision": "MATCHED",
+    "scenario": "valid_standard"
+  },
+  {
+    "invoice_id": "INV-DEV-084",
+    "expected_decision": "MATCHED",
+    "scenario": "valid_standard"
+  },
+  {
+    "invoice_id": "INV-DEV-085",
+    "expected_decision": "MATCHED",
+    "scenario": "valid_standard"
+  },
+  {
+    "invoice_id": "INV-DEV-086",
+    "expected_decision": "MATCHED",
+    "scenario": "valid_standard"
+  },
+  {
+    "invoice_id": "INV-DEV-087",
+    "expected_decision": "MATCHED",
+    "scenario": "valid_standard"
+  },
+  {
+    "invoice_id": "INV-DEV-088",
+    "expected_decision": "MATCHED",
+    "scenario": "valid_standard"
+  },
+  {
+    "invoice_id": "INV-DEV-089",
+    "expected_decision": "MATCHED",
+    "scenario": "valid_standard"
+  },
+  {
+    "invoice_id": "INV-DEV-090",
+    "expected_decision": "MATCHED",
+    "scenario": "valid_standard"
+  },
+  {
+    "invoice_id": "INV-DEV-091",
+    "expected_decision": "MATCHED",
+    "scenario": "valid_standard"
+  },
+  {
+    "invoice_id": "INV-DEV-092",
+    "expected_decision": "MATCHED",
+    "scenario": "valid_standard"
+  },
+  {
+    "invoice_id": "INV-DEV-093",
+    "expected_decision": "MATCHED",
+    "scenario": "valid_standard"
+  },
+  {
+    "invoice_id": "INV-DEV-094",
+    "expected_decision": "MATCHED",
+    "scenario": "valid_standard"
+  },
+  {
+    "invoice_id": "INV-DEV-095",
+    "expected_decision": "MATCHED",
+    "scenario": "valid_standard"
+  },
+  {
+    "invoice_id": "INV-DEV-096",
+    "expected_decision": "MATCHED",
+    "scenario": "valid_standard"
+  },
+  {
+    "invoice_id": "INV-DEV-097",
+    "expected_decision": "MATCHED",
+    "scenario": "valid_standard"
+  },
+  {
+    "invoice_id": "INV-DEV-098",
+    "expected_decision": "MATCHED",
+    "scenario": "valid_standard"
+  },
+  {
+    "invoice_id": "INV-DEV-099",
+    "expected_decision": "MATCHED",
+    "scenario": "valid_standard"
+  },
+  {
+    "invoice_id": "INV-DEV-100",
+    "expected_decision": "MATCHED",
+    "scenario": "valid_standard"
+  }
+]

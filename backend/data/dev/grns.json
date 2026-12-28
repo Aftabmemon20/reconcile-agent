@@ -1,0 +1,1685 @@
+[
+  {
+    "grn_no": "GRN-DEV-001",
+    "po_no": "PO-DEV-001",
+    "date": "2026-11-18",
+    "lines": [
+      {
+        "sku": "SKU-101",
+        "description": null,
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "108",
+        "rejected_qty": "0",
+        "remarks": "12 units short on truck 1"
+      }
+    ],
+    "remarks": null
+  },
+  {
+    "grn_no": "GRN-DEV-002",
+    "po_no": "PO-DEV-002",
+    "date": "2026-11-18",
+    "lines": [
+      {
+        "sku": "SKU-101",
+        "description": null,
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "108",
+        "rejected_qty": "0",
+        "remarks": "Final delivery received"
+      }
+    ],
+    "remarks": null
+  },
+  {
+    "grn_no": "GRN-DEV-003A",
+    "po_no": "PO-DEV-003",
+    "date": "2026-12-02",
+    "lines": [
+      {
+        "sku": "SKU-102",
+        "description": null,
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "100",
+        "rejected_qty": "0",
+        "remarks": null
+      }
+    ],
+    "remarks": null
+  },
+  {
+    "grn_no": "GRN-DEV-003B",
+    "po_no": "PO-DEV-003",
+    "date": "2026-12-04",
+    "lines": [
+      {
+        "sku": "SKU-102",
+        "description": null,
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "50",
+        "rejected_qty": "0",
+        "remarks": null
+      }
+    ],
+    "remarks": null
+  },
+  {
+    "grn_no": "GRN-DEV-004",
+    "po_no": "PO-DEV-004",
+    "date": "2026-11-19",
+    "lines": [
+      {
+        "sku": "SKU-103",
+        "description": null,
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "100",
+        "rejected_qty": "10",
+        "remarks": "10 damaged jars"
+      }
+    ],
+    "remarks": null
+  },
+  {
+    "grn_no": "GRN-DEV-005",
+    "po_no": "PO-DEV-005",
+    "date": "2026-11-24",
+    "lines": [
+      {
+        "sku": "SKU-104",
+        "description": null,
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "100",
+        "rejected_qty": "0",
+        "remarks": null
+      }
+    ],
+    "remarks": null
+  },
+  {
+    "grn_no": "GRN-DEV-006",
+    "po_no": "PO-DEV-006",
+    "date": "2026-11-19",
+    "lines": [
+      {
+        "sku": "SKU-101",
+        "description": null,
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "80",
+        "rejected_qty": "0",
+        "remarks": null
+      }
+    ],
+    "remarks": null
+  },
+  {
+    "grn_no": "GRN-DEV-007",
+    "po_no": "PO-DEV-007",
+    "date": "2026-11-19",
+    "lines": [
+      {
+        "sku": "SKU-102",
+        "description": null,
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "50",
+        "rejected_qty": "0",
+        "remarks": null
+      }
+    ],
+    "remarks": null
+  },
+  {
+    "grn_no": "GRN-DEV-008",
+    "po_no": "PO-DEV-008",
+    "date": "2026-11-19",
+    "lines": [
+      {
+        "sku": "SKU-105",
+        "description": null,
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "60",
+        "rejected_qty": "0",
+        "remarks": null
+      }
+    ],
+    "remarks": null
+  },
+  {
+    "grn_no": "GRN-DEV-011",
+    "po_no": "PO-DEV-011",
+    "date": "2026-11-21",
+    "lines": [
+      {
+        "sku": "SKU-103",
+        "description": null,
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "40",
+        "rejected_qty": "0",
+        "remarks": null
+      }
+    ],
+    "remarks": null
+  },
+  {
+    "grn_no": "GRN-DEV-012",
+    "po_no": "PO-DEV-012",
+    "date": "2026-11-21",
+    "lines": [
+      {
+        "sku": "SKU-104",
+        "description": null,
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "90",
+        "rejected_qty": "0",
+        "remarks": null
+      }
+    ],
+    "remarks": null
+  },
+  {
+    "grn_no": "GRN-DEV-013",
+    "po_no": "PO-DEV-013",
+    "date": "2026-11-21",
+    "lines": [
+      {
+        "sku": "SKU-101",
+        "description": null,
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "50",
+        "rejected_qty": "0",
+        "remarks": null
+      }
+    ],
+    "remarks": null
+  },
+  {
+    "grn_no": "GRN-DEV-014",
+    "po_no": "PO-DEV-014",
+    "date": "2026-11-21",
+    "lines": [
+      {
+        "sku": "SKU-106",
+        "description": null,
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "45",
+        "rejected_qty": "0",
+        "remarks": null
+      }
+    ],
+    "remarks": null
+  },
+  {
+    "grn_no": "GRN-DEV-015",
+    "po_no": "PO-DEV-015",
+    "date": "2026-11-21",
+    "lines": [
+      {
+        "sku": "SKU-101",
+        "description": null,
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "60",
+        "rejected_qty": "0",
+        "remarks": null
+      }
+    ],
+    "remarks": null
+  },
+  {
+    "grn_no": "GRN-DEV-016",
+    "po_no": "PO-DEV-016",
+    "date": "2026-11-21",
+    "lines": [
+      {
+        "sku": "SKU-105",
+        "description": null,
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "120",
+        "rejected_qty": "0",
+        "remarks": null
+      }
+    ],
+    "remarks": null
+  },
+  {
+    "grn_no": "GRN-DEV-018",
+    "po_no": "PO-DEV-018",
+    "date": "2026-11-21",
+    "lines": [
+      {
+        "sku": "SKU-103",
+        "description": null,
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "40",
+        "rejected_qty": "0",
+        "remarks": null
+      }
+    ],
+    "remarks": null
+  },
+  {
+    "grn_no": "GRN-DEV-019",
+    "po_no": "PO-DEV-019",
+    "date": "2026-11-21",
+    "lines": [
+      {
+        "sku": "SKU-106",
+        "description": null,
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "25",
+        "rejected_qty": "0",
+        "remarks": null
+      }
+    ],
+    "remarks": null
+  },
+  {
+    "grn_no": "GRN-DEV-020",
+    "po_no": "PO-DEV-020",
+    "date": "2026-11-23",
+    "lines": [
+      {
+        "sku": "SKU-102",
+        "description": null,
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "37",
+        "rejected_qty": "0",
+        "remarks": null
+      }
+    ],
+    "remarks": null
+  },
+  {
+    "grn_no": "GRN-DEV-021A",
+    "po_no": "PO-DEV-021",
+    "date": "2026-11-21",
+    "lines": [
+      {
+        "sku": "SKU-101",
+        "description": null,
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "70",
+        "rejected_qty": "0",
+        "remarks": null
+      }
+    ],
+    "remarks": null
+  },
+  {
+    "grn_no": "GRN-DEV-021B",
+    "po_no": "PO-DEV-021",
+    "date": "2026-11-23",
+    "lines": [
+      {
+        "sku": "SKU-101",
+        "description": null,
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "50",
+        "rejected_qty": "0",
+        "remarks": null
+      }
+    ],
+    "remarks": null
+  },
+  {
+    "grn_no": "GRN-DEV-022",
+    "po_no": "PO-DEV-022",
+    "date": "2026-12-04",
+    "lines": [
+      {
+        "sku": "SKU-105",
+        "description": null,
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "60",
+        "rejected_qty": "0",
+        "remarks": null
+      }
+    ],
+    "remarks": null
+  },
+  {
+    "grn_no": "GRN-DEV-023",
+    "po_no": "PO-DEV-023",
+    "date": "2026-11-25",
+    "lines": [
+      {
+        "sku": "SKU-103",
+        "description": null,
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "400",
+        "rejected_qty": "0",
+        "remarks": null
+      }
+    ],
+    "remarks": null
+  },
+  {
+    "grn_no": "GRN-DEV-024",
+    "po_no": "PO-DEV-024",
+    "date": "2026-11-17",
+    "lines": [
+      {
+        "sku": "SKU-106",
+        "description": null,
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "90",
+        "rejected_qty": "0",
+        "remarks": null
+      }
+    ],
+    "remarks": null
+  },
+  {
+    "grn_no": "GRN-DEV-025",
+    "po_no": "PO-DEV-025",
+    "date": "2026-11-28",
+    "lines": [
+      {
+        "sku": "SKU-106",
+        "description": null,
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "42",
+        "rejected_qty": "0",
+        "remarks": null
+      }
+    ],
+    "remarks": null
+  },
+  {
+    "grn_no": "GRN-DEV-026",
+    "po_no": "PO-DEV-026",
+    "date": "2026-11-17",
+    "lines": [
+      {
+        "sku": "SKU-101",
+        "description": null,
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "75",
+        "rejected_qty": "0",
+        "remarks": null
+      }
+    ],
+    "remarks": null
+  },
+  {
+    "grn_no": "GRN-DEV-027",
+    "po_no": "PO-DEV-027",
+    "date": "2026-11-28",
+    "lines": [
+      {
+        "sku": "SKU-102",
+        "description": null,
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "134",
+        "rejected_qty": "0",
+        "remarks": null
+      }
+    ],
+    "remarks": null
+  },
+  {
+    "grn_no": "GRN-DEV-028",
+    "po_no": "PO-DEV-028",
+    "date": "2026-11-20",
+    "lines": [
+      {
+        "sku": "SKU-106",
+        "description": null,
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "128",
+        "rejected_qty": "0",
+        "remarks": null
+      }
+    ],
+    "remarks": null
+  },
+  {
+    "grn_no": "GRN-DEV-029",
+    "po_no": "PO-DEV-029",
+    "date": "2026-11-12",
+    "lines": [
+      {
+        "sku": "SKU-103",
+        "description": null,
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "46",
+        "rejected_qty": "0",
+        "remarks": null
+      }
+    ],
+    "remarks": null
+  },
+  {
+    "grn_no": "GRN-DEV-030",
+    "po_no": "PO-DEV-030",
+    "date": "2026-12-05",
+    "lines": [
+      {
+        "sku": "SKU-103",
+        "description": null,
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "87",
+        "rejected_qty": "0",
+        "remarks": null
+      }
+    ],
+    "remarks": null
+  },
+  {
+    "grn_no": "GRN-DEV-031",
+    "po_no": "PO-DEV-031",
+    "date": "2026-11-27",
+    "lines": [
+      {
+        "sku": "SKU-104",
+        "description": null,
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "40",
+        "rejected_qty": "0",
+        "remarks": null
+      }
+    ],
+    "remarks": null
+  },
+  {
+    "grn_no": "GRN-DEV-032",
+    "po_no": "PO-DEV-032",
+    "date": "2026-11-11",
+    "lines": [
+      {
+        "sku": "SKU-106",
+        "description": null,
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "37",
+        "rejected_qty": "0",
+        "remarks": null
+      }
+    ],
+    "remarks": null
+  },
+  {
+    "grn_no": "GRN-DEV-033",
+    "po_no": "PO-DEV-033",
+    "date": "2026-11-22",
+    "lines": [
+      {
+        "sku": "SKU-102",
+        "description": null,
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "45",
+        "rejected_qty": "0",
+        "remarks": null
+      }
+    ],
+    "remarks": null
+  },
+  {
+    "grn_no": "GRN-DEV-034",
+    "po_no": "PO-DEV-034",
+    "date": "2026-11-21",
+    "lines": [
+      {
+        "sku": "SKU-102",
+        "description": null,
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "114",
+        "rejected_qty": "0",
+        "remarks": null
+      }
+    ],
+    "remarks": null
+  },
+  {
+    "grn_no": "GRN-DEV-035",
+    "po_no": "PO-DEV-035",
+    "date": "2026-11-27",
+    "lines": [
+      {
+        "sku": "SKU-105",
+        "description": null,
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "63",
+        "rejected_qty": "0",
+        "remarks": null
+      }
+    ],
+    "remarks": null
+  },
+  {
+    "grn_no": "GRN-DEV-036",
+    "po_no": "PO-DEV-036",
+    "date": "2026-12-09",
+    "lines": [
+      {
+        "sku": "SKU-104",
+        "description": null,
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "89",
+        "rejected_qty": "0",
+        "remarks": null
+      }
+    ],
+    "remarks": null
+  },
+  {
+    "grn_no": "GRN-DEV-037",
+    "po_no": "PO-DEV-037",
+    "date": "2026-12-05",
+    "lines": [
+      {
+        "sku": "SKU-102",
+        "description": null,
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "28",
+        "rejected_qty": "0",
+        "remarks": null
+      }
+    ],
+    "remarks": null
+  },
+  {
+    "grn_no": "GRN-DEV-038",
+    "po_no": "PO-DEV-038",
+    "date": "2026-12-09",
+    "lines": [
+      {
+        "sku": "SKU-101",
+        "description": null,
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "74",
+        "rejected_qty": "0",
+        "remarks": null
+      }
+    ],
+    "remarks": null
+  },
+  {
+    "grn_no": "GRN-DEV-039",
+    "po_no": "PO-DEV-039",
+    "date": "2026-11-14",
+    "lines": [
+      {
+        "sku": "SKU-104",
+        "description": null,
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "137",
+        "rejected_qty": "0",
+        "remarks": null
+      }
+    ],
+    "remarks": null
+  },
+  {
+    "grn_no": "GRN-DEV-040",
+    "po_no": "PO-DEV-040",
+    "date": "2026-12-03",
+    "lines": [
+      {
+        "sku": "SKU-106",
+        "description": null,
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "87",
+        "rejected_qty": "0",
+        "remarks": null
+      }
+    ],
+    "remarks": null
+  },
+  {
+    "grn_no": "GRN-DEV-041",
+    "po_no": "PO-DEV-041",
+    "date": "2026-11-26",
+    "lines": [
+      {
+        "sku": "SKU-102",
+        "description": null,
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "55",
+        "rejected_qty": "0",
+        "remarks": null
+      }
+    ],
+    "remarks": null
+  },
+  {
+    "grn_no": "GRN-DEV-042",
+    "po_no": "PO-DEV-042",
+    "date": "2026-11-30",
+    "lines": [
+      {
+        "sku": "SKU-101",
+        "description": null,
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "59",
+        "rejected_qty": "0",
+        "remarks": null
+      }
+    ],
+    "remarks": null
+  },
+  {
+    "grn_no": "GRN-DEV-043",
+    "po_no": "PO-DEV-043",
+    "date": "2026-11-29",
+    "lines": [
+      {
+        "sku": "SKU-104",
+        "description": null,
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "117",
+        "rejected_qty": "0",
+        "remarks": null
+      }
+    ],
+    "remarks": null
+  },
+  {
+    "grn_no": "GRN-DEV-044",
+    "po_no": "PO-DEV-044",
+    "date": "2026-12-01",
+    "lines": [
+      {
+        "sku": "SKU-106",
+        "description": null,
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "49",
+        "rejected_qty": "0",
+        "remarks": null
+      }
+    ],
+    "remarks": null
+  },
+  {
+    "grn_no": "GRN-DEV-045",
+    "po_no": "PO-DEV-045",
+    "date": "2026-11-15",
+    "lines": [
+      {
+        "sku": "SKU-103",
+        "description": null,
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "131",
+        "rejected_qty": "0",
+        "remarks": null
+      }
+    ],
+    "remarks": null
+  },
+  {
+    "grn_no": "GRN-DEV-046",
+    "po_no": "PO-DEV-046",
+    "date": "2026-11-26",
+    "lines": [
+      {
+        "sku": "SKU-105",
+        "description": null,
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "65",
+        "rejected_qty": "0",
+        "remarks": null
+      }
+    ],
+    "remarks": null
+  },
+  {
+    "grn_no": "GRN-DEV-047",
+    "po_no": "PO-DEV-047",
+    "date": "2026-12-04",
+    "lines": [
+      {
+        "sku": "SKU-102",
+        "description": null,
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "115",
+        "rejected_qty": "0",
+        "remarks": null
+      }
+    ],
+    "remarks": null
+  },
+  {
+    "grn_no": "GRN-DEV-048",
+    "po_no": "PO-DEV-048",
+    "date": "2026-11-13",
+    "lines": [
+      {
+        "sku": "SKU-104",
+        "description": null,
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "24",
+        "rejected_qty": "0",
+        "remarks": null
+      }
+    ],
+    "remarks": null
+  },
+  {
+    "grn_no": "GRN-DEV-049",
+    "po_no": "PO-DEV-049",
+    "date": "2026-12-08",
+    "lines": [
+      {
+        "sku": "SKU-101",
+        "description": null,
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "81",
+        "rejected_qty": "0",
+        "remarks": null
+      }
+    ],
+    "remarks": null
+  },
+  {
+    "grn_no": "GRN-DEV-050",
+    "po_no": "PO-DEV-050",
+    "date": "2026-11-14",
+    "lines": [
+      {
+        "sku": "SKU-101",
+        "description": null,
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "52",
+        "rejected_qty": "0",
+        "remarks": null
+      }
+    ],
+    "remarks": null
+  },
+  {
+    "grn_no": "GRN-DEV-051",
+    "po_no": "PO-DEV-051",
+    "date": "2026-12-10",
+    "lines": [
+      {
+        "sku": "SKU-105",
+        "description": null,
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "128",
+        "rejected_qty": "0",
+        "remarks": null
+      }
+    ],
+    "remarks": null
+  },
+  {
+    "grn_no": "GRN-DEV-052",
+    "po_no": "PO-DEV-052",
+    "date": "2026-11-24",
+    "lines": [
+      {
+        "sku": "SKU-104",
+        "description": null,
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "115",
+        "rejected_qty": "0",
+        "remarks": null
+      }
+    ],
+    "remarks": null
+  },
+  {
+    "grn_no": "GRN-DEV-053",
+    "po_no": "PO-DEV-053",
+    "date": "2026-11-20",
+    "lines": [
+      {
+        "sku": "SKU-102",
+        "description": null,
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "36",
+        "rejected_qty": "0",
+        "remarks": null
+      }
+    ],
+    "remarks": null
+  },
+  {
+    "grn_no": "GRN-DEV-054",
+    "po_no": "PO-DEV-054",
+    "date": "2026-12-02",
+    "lines": [
+      {
+        "sku": "SKU-101",
+        "description": null,
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "38",
+        "rejected_qty": "0",
+        "remarks": null
+      }
+    ],
+    "remarks": null
+  },
+  {
+    "grn_no": "GRN-DEV-055",
+    "po_no": "PO-DEV-055",
+    "date": "2026-11-12",
+    "lines": [
+      {
+        "sku": "SKU-101",
+        "description": null,
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "104",
+        "rejected_qty": "0",
+        "remarks": null
+      }
+    ],
+    "remarks": null
+  },
+  {
+    "grn_no": "GRN-DEV-056",
+    "po_no": "PO-DEV-056",
+    "date": "2026-12-03",
+    "lines": [
+      {
+        "sku": "SKU-102",
+        "description": null,
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "53",
+        "rejected_qty": "0",
+        "remarks": null
+      }
+    ],
+    "remarks": null
+  },
+  {
+    "grn_no": "GRN-DEV-057",
+    "po_no": "PO-DEV-057",
+    "date": "2026-11-13",
+    "lines": [
+      {
+        "sku": "SKU-104",
+        "description": null,
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "68",
+        "rejected_qty": "0",
+        "remarks": null
+      }
+    ],
+    "remarks": null
+  },
+  {
+    "grn_no": "GRN-DEV-058",
+    "po_no": "PO-DEV-058",
+    "date": "2026-11-24",
+    "lines": [
+      {
+        "sku": "SKU-104",
+        "description": null,
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "125",
+        "rejected_qty": "0",
+        "remarks": null
+      }
+    ],
+    "remarks": null
+  },
+  {
+    "grn_no": "GRN-DEV-059",
+    "po_no": "PO-DEV-059",
+    "date": "2026-12-05",
+    "lines": [
+      {
+        "sku": "SKU-104",
+        "description": null,
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "106",
+        "rejected_qty": "0",
+        "remarks": null
+      }
+    ],
+    "remarks": null
+  },
+  {
+    "grn_no": "GRN-DEV-060",
+    "po_no": "PO-DEV-060",
+    "date": "2026-11-14",
+    "lines": [
+      {
+        "sku": "SKU-102",
+        "description": null,
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "134",
+        "rejected_qty": "0",
+        "remarks": null
+      }
+    ],
+    "remarks": null
+  },
+  {
+    "grn_no": "GRN-DEV-061",
+    "po_no": "PO-DEV-061",
+    "date": "2026-12-07",
+    "lines": [
+      {
+        "sku": "SKU-104",
+        "description": null,
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "83",
+        "rejected_qty": "0",
+        "remarks": null
+      }
+    ],
+    "remarks": null
+  },
+  {
+    "grn_no": "GRN-DEV-062",
+    "po_no": "PO-DEV-062",
+    "date": "2026-11-12",
+    "lines": [
+      {
+        "sku": "SKU-101",
+        "description": null,
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "23",
+        "rejected_qty": "0",
+        "remarks": null
+      }
+    ],
+    "remarks": null
+  },
+  {
+    "grn_no": "GRN-DEV-063",
+    "po_no": "PO-DEV-063",
+    "date": "2026-11-16",
+    "lines": [
+      {
+        "sku": "SKU-104",
+        "description": null,
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "143",
+        "rejected_qty": "0",
+        "remarks": null
+      }
+    ],
+    "remarks": null
+  },
+  {
+    "grn_no": "GRN-DEV-064",
+    "po_no": "PO-DEV-064",
+    "date": "2026-11-22",
+    "lines": [
+      {
+        "sku": "SKU-104",
+        "description": null,
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "20",
+        "rejected_qty": "0",
+        "remarks": null
+      }
+    ],
+    "remarks": null
+  },
+  {
+    "grn_no": "GRN-DEV-065",
+    "po_no": "PO-DEV-065",
+    "date": "2026-11-14",
+    "lines": [
+      {
+        "sku": "SKU-104",
+        "description": null,
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "144",
+        "rejected_qty": "0",
+        "remarks": null
+      }
+    ],
+    "remarks": null
+  },
+  {
+    "grn_no": "GRN-DEV-066",
+    "po_no": "PO-DEV-066",
+    "date": "2026-12-03",
+    "lines": [
+      {
+        "sku": "SKU-101",
+        "description": null,
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "35",
+        "rejected_qty": "0",
+        "remarks": null
+      }
+    ],
+    "remarks": null
+  },
+  {
+    "grn_no": "GRN-DEV-067",
+    "po_no": "PO-DEV-067",
+    "date": "2026-11-26",
+    "lines": [
+      {
+        "sku": "SKU-105",
+        "description": null,
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "142",
+        "rejected_qty": "0",
+        "remarks": null
+      }
+    ],
+    "remarks": null
+  },
+  {
+    "grn_no": "GRN-DEV-068",
+    "po_no": "PO-DEV-068",
+    "date": "2026-11-29",
+    "lines": [
+      {
+        "sku": "SKU-102",
+        "description": null,
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "37",
+        "rejected_qty": "0",
+        "remarks": null
+      }
+    ],
+    "remarks": null
+  },
+  {
+    "grn_no": "GRN-DEV-069",
+    "po_no": "PO-DEV-069",
+    "date": "2026-11-28",
+    "lines": [
+      {
+        "sku": "SKU-101",
+        "description": null,
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "83",
+        "rejected_qty": "0",
+        "remarks": null
+      }
+    ],
+    "remarks": null
+  },
+  {
+    "grn_no": "GRN-DEV-070",
+    "po_no": "PO-DEV-070",
+    "date": "2026-12-09",
+    "lines": [
+      {
+        "sku": "SKU-106",
+        "description": null,
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "100",
+        "rejected_qty": "0",
+        "remarks": null
+      }
+    ],
+    "remarks": null
+  },
+  {
+    "grn_no": "GRN-DEV-071",
+    "po_no": "PO-DEV-071",
+    "date": "2026-11-22",
+    "lines": [
+      {
+        "sku": "SKU-102",
+        "description": null,
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "87",
+        "rejected_qty": "0",
+        "remarks": null
+      }
+    ],
+    "remarks": null
+  },
+  {
+    "grn_no": "GRN-DEV-072",
+    "po_no": "PO-DEV-072",
+    "date": "2026-11-10",
+    "lines": [
+      {
+        "sku": "SKU-103",
+        "description": null,
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "38",
+        "rejected_qty": "0",
+        "remarks": null
+      }
+    ],
+    "remarks": null
+  },
+  {
+    "grn_no": "GRN-DEV-073",
+    "po_no": "PO-DEV-073",
+    "date": "2026-11-26",
+    "lines": [
+      {
+        "sku": "SKU-105",
+        "description": null,
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "74",
+        "rejected_qty": "0",
+        "remarks": null
+      }
+    ],
+    "remarks": null
+  },
+  {
+    "grn_no": "GRN-DEV-074",
+    "po_no": "PO-DEV-074",
+    "date": "2026-11-21",
+    "lines": [
+      {
+        "sku": "SKU-101",
+        "description": null,
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "82",
+        "rejected_qty": "0",
+        "remarks": null
+      }
+    ],
+    "remarks": null
+  },
+  {
+    "grn_no": "GRN-DEV-075",
+    "po_no": "PO-DEV-075",
+    "date": "2026-11-29",
+    "lines": [
+      {
+        "sku": "SKU-105",
+        "description": null,
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "97",
+        "rejected_qty": "0",
+        "remarks": null
+      }
+    ],
+    "remarks": null
+  },
+  {
+    "grn_no": "GRN-DEV-076",
+    "po_no": "PO-DEV-076",
+    "date": "2026-11-13",
+    "lines": [
+      {
+        "sku": "SKU-102",
+        "description": null,
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "87",
+        "rejected_qty": "0",
+        "remarks": null
+      }
+    ],
+    "remarks": null
+  },
+  {
+    "grn_no": "GRN-DEV-077",
+    "po_no": "PO-DEV-077",
+    "date": "2026-12-02",
+    "lines": [
+      {
+        "sku": "SKU-103",
+        "description": null,
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "73",
+        "rejected_qty": "0",
+        "remarks": null
+      }
+    ],
+    "remarks": null
+  },
+  {
+    "grn_no": "GRN-DEV-078",
+    "po_no": "PO-DEV-078",
+    "date": "2026-11-18",
+    "lines": [
+      {
+        "sku": "SKU-105",
+        "description": null,
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "145",
+        "rejected_qty": "0",
+        "remarks": null
+      }
+    ],
+    "remarks": null
+  },
+  {
+    "grn_no": "GRN-DEV-079",
+    "po_no": "PO-DEV-079",
+    "date": "2026-11-10",
+    "lines": [
+      {
+        "sku": "SKU-103",
+        "description": null,
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "31",
+        "rejected_qty": "0",
+        "remarks": null
+      }
+    ],
+    "remarks": null
+  },
+  {
+    "grn_no": "GRN-DEV-080",
+    "po_no": "PO-DEV-080",
+    "date": "2026-11-27",
+    "lines": [
+      {
+        "sku": "SKU-102",
+        "description": null,
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "133",
+        "rejected_qty": "0",
+        "remarks": null
+      }
+    ],
+    "remarks": null
+  },
+  {
+    "grn_no": "GRN-DEV-081",
+    "po_no": "PO-DEV-081",
+    "date": "2026-11-27",
+    "lines": [
+      {
+        "sku": "SKU-101",
+        "description": null,
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "58",
+        "rejected_qty": "0",
+        "remarks": null
+      }
+    ],
+    "remarks": null
+  },
+  {
+    "grn_no": "GRN-DEV-082",
+    "po_no": "PO-DEV-082",
+    "date": "2026-11-11",
+    "lines": [
+      {
+        "sku": "SKU-104",
+        "description": null,
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "52",
+        "rejected_qty": "0",
+        "remarks": null
+      }
+    ],
+    "remarks": null
+  },
+  {
+    "grn_no": "GRN-DEV-083",
+    "po_no": "PO-DEV-083",
+    "date": "2026-12-01",
+    "lines": [
+      {
+        "sku": "SKU-103",
+        "description": null,
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "73",
+        "rejected_qty": "0",
+        "remarks": null
+      }
+    ],
+    "remarks": null
+  },
+  {
+    "grn_no": "GRN-DEV-084",
+    "po_no": "PO-DEV-084",
+    "date": "2026-11-29",
+    "lines": [
+      {
+        "sku": "SKU-105",
+        "description": null,
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "124",
+        "rejected_qty": "0",
+        "remarks": null
+      }
+    ],
+    "remarks": null
+  },
+  {
+    "grn_no": "GRN-DEV-085",
+    "po_no": "PO-DEV-085",
+    "date": "2026-11-10",
+    "lines": [
+      {
+        "sku": "SKU-102",
+        "description": null,
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "125",
+        "rejected_qty": "0",
+        "remarks": null
+      }
+    ],
+    "remarks": null
+  },
+  {
+    "grn_no": "GRN-DEV-086",
+    "po_no": "PO-DEV-086",
+    "date": "2026-11-18",
+    "lines": [
+      {
+        "sku": "SKU-106",
+        "description": null,
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "83",
+        "rejected_qty": "0",
+        "remarks": null
+      }
+    ],
+    "remarks": null
+  },
+  {
+    "grn_no": "GRN-DEV-087",
+    "po_no": "PO-DEV-087",
+    "date": "2026-11-17",
+    "lines": [
+      {
+        "sku": "SKU-101",
+        "description": null,
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "140",
+        "rejected_qty": "0",
+        "remarks": null
+      }
+    ],
+    "remarks": null
+  },
+  {
+    "grn_no": "GRN-DEV-088",
+    "po_no": "PO-DEV-088",
+    "date": "2026-11-17",
+    "lines": [
+      {
+        "sku": "SKU-103",
+        "description": null,
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "78",
+        "rejected_qty": "0",
+        "remarks": null
+      }
+    ],
+    "remarks": null
+  },
+  {
+    "grn_no": "GRN-DEV-089",
+    "po_no": "PO-DEV-089",
+    "date": "2026-12-07",
+    "lines": [
+      {
+        "sku": "SKU-103",
+        "description": null,
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "91",
+        "rejected_qty": "0",
+        "remarks": null
+      }
+    ],
+    "remarks": null
+  },
+  {
+    "grn_no": "GRN-DEV-090",
+    "po_no": "PO-DEV-090",
+    "date": "2026-11-22",
+    "lines": [
+      {
+        "sku": "SKU-106",
+        "description": null,
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "150",
+        "rejected_qty": "0",
+        "remarks": null
+      }
+    ],
+    "remarks": null
+  },
+  {
+    "grn_no": "GRN-DEV-091",
+    "po_no": "PO-DEV-091",
+    "date": "2026-11-28",
+    "lines": [
+      {
+        "sku": "SKU-103",
+        "description": null,
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "65",
+        "rejected_qty": "0",
+        "remarks": null
+      }
+    ],
+    "remarks": null
+  },
+  {
+    "grn_no": "GRN-DEV-092",
+    "po_no": "PO-DEV-092",
+    "date": "2026-11-21",
+    "lines": [
+      {
+        "sku": "SKU-105",
+        "description": null,
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "131",
+        "rejected_qty": "0",
+        "remarks": null
+      }
+    ],
+    "remarks": null
+  },
+  {
+    "grn_no": "GRN-DEV-093",
+    "po_no": "PO-DEV-093",
+    "date": "2026-11-18",
+    "lines": [
+      {
+        "sku": "SKU-104",
+        "description": null,
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "68",
+        "rejected_qty": "0",
+        "remarks": null
+      }
+    ],
+    "remarks": null
+  },
+  {
+    "grn_no": "GRN-DEV-094",
+    "po_no": "PO-DEV-094",
+    "date": "2026-11-21",
+    "lines": [
+      {
+        "sku": "SKU-105",
+        "description": null,
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "70",
+        "rejected_qty": "0",
+        "remarks": null
+      }
+    ],
+    "remarks": null
+  },
+  {
+    "grn_no": "GRN-DEV-095",
+    "po_no": "PO-DEV-095",
+    "date": "2026-12-01",
+    "lines": [
+      {
+        "sku": "SKU-105",
+        "description": null,
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "100",
+        "rejected_qty": "0",
+        "remarks": null
+      }
+    ],
+    "remarks": null
+  },
+  {
+    "grn_no": "GRN-DEV-096",
+    "po_no": "PO-DEV-096",
+    "date": "2026-11-20",
+    "lines": [
+      {
+        "sku": "SKU-106",
+        "description": null,
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "124",
+        "rejected_qty": "0",
+        "remarks": null
+      }
+    ],
+    "remarks": null
+  },
+  {
+    "grn_no": "GRN-DEV-097",
+    "po_no": "PO-DEV-097",
+    "date": "2026-12-01",
+    "lines": [
+      {
+        "sku": "SKU-102",
+        "description": null,
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "127",
+        "rejected_qty": "0",
+        "remarks": null
+      }
+    ],
+    "remarks": null
+  },
+  {
+    "grn_no": "GRN-DEV-098",
+    "po_no": "PO-DEV-098",
+    "date": "2026-11-19",
+    "lines": [
+      {
+        "sku": "SKU-104",
+        "description": null,
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "20",
+        "rejected_qty": "0",
+        "remarks": null
+      }
+    ],
+    "remarks": null
+  },
+  {
+    "grn_no": "GRN-DEV-099",
+    "po_no": "PO-DEV-099",
+    "date": "2026-11-24",
+    "lines": [
+      {
+        "sku": "SKU-105",
+        "description": null,
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "102",
+        "rejected_qty": "0",
+        "remarks": null
+      }
+    ],
+    "remarks": null
+  },
+  {
+    "grn_no": "GRN-DEV-100",
+    "po_no": "PO-DEV-100",
+    "date": "2026-12-05",
+    "lines": [
+      {
+        "sku": "SKU-105",
+        "description": null,
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "141",
+        "rejected_qty": "0",
+        "remarks": null
+      }
+    ],
+    "remarks": null
+  }
+]
