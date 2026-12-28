@@ -1,0 +1,84 @@
+{
+  "dataset": "data\\dev",
+  "label_tag": "dev",
+  "v2": {
+    "sample_size": 100,
+    "correct": 100,
+    "decision_accuracy": 1.0,
+    "accuracy_lower_bound_95": 0.9705,
+    "claims_99_percent": false,
+    "bad_payouts_missed_count": 0,
+    "bad_payouts_missed_rupees": "0.00",
+    "wrong_count": 0,
+    "error_capture_count": 0,
+    "error_capture_rate": 1.0,
+    "silent_misses_count": 0,
+    "silent_miss_ids": [],
+    "audit_sample_ids": [
+      "INV-DEV-034",
+      "INV-DEV-022"
+    ],
+    "audit_sample_count": 2,
+    "review_queue_count": 19,
+    "review_queue_pct": 19.0,
+    "per_class": {
+      "MATCHED": {
+        "support": 82,
+        "tp": 82,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "HOLD_PAYMENT": {
+        "support": 11,
+        "tp": 11,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "WAIT_SECOND_GRN": {
+        "support": 2,
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "NEEDS_REVIEW": {
+        "support": 5,
+        "tp": 5,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0
+      }
+    },
+    "p95_latency_ms": 0.36,
+    "cost_per_300_usd": "0.0000",
+    "per_brand": {
+      "Kaveri Botanics": {
+        "count": 31,
+        "accuracy": 1.0,
+        "bad_payouts_missed": 0
+      },
+      "Noor Pantry": {
+        "count": 15,
+        "accuracy": 1.0,
+        "bad_payouts_missed": 0
+      },
+      "Solis Homecare": {
+        "count": 25,
+        "accuracy": 1.0,
+        "bad_payouts_missed": 0
+      },
+      "Vanaura Foods": {
+        "count": 29,
+        "accuracy": 1.0,
+        "bad_payouts_missed": 0
+      }
+    },
+    "failures_by_cause": {}
+  }
+}
