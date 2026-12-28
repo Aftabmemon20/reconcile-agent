@@ -16,6 +16,22 @@ import urllib.request
 logger = logging.getLogger(__name__)
 
 DEFAULT_CACHE_DIR = Path(__file__).resolve().parent / ".llm_cache"
+ENV_PATH = Path(__file__).resolve().parent.parent / ".env"
+
+
+def _load_dotenv_if_present() -> None:
+    """Load key=value pairs from repo-root .env into os.environ if not already set."""
+    if not ENV_PATH.exists():
+        return
+    for raw_line in ENV_PATH.read_text(encoding="utf-8").splitlines():
+        line = raw_line.strip()
+        if not line or line.startswith("#") or "=" not in line:
+            continue
+        k, v = line.split("=", 1)
+        os.environ.setdefault(k.strip(), v.strip())
+
+
+_load_dotenv_if_present()
 
 
 @dataclass
