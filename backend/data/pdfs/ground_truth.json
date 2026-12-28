@@ -1,0 +1,1152 @@
+[
+  {
+    "invoice_id": "INV-PDF-001",
+    "pdf_file": "INV-PDF-001.pdf",
+    "layout": "layout_1",
+    "is_image_only": false,
+    "is_two_page": false,
+    "ground_truth": {
+      "id": "INV-PDF-001",
+      "brand": "Vanaura Foods",
+      "supplier": "GreenField Distributors Pvt Ltd",
+      "supplier_gstin": "27AABCG1234F1Z5",
+      "buyer_gstin": "27AAACV9999K1Z2",
+      "invoice_no": "PDF/2026/001",
+      "date": "2026-11-06",
+      "as_of_date": "2026-11-09",
+      "po_no": "PO-PDF-001",
+      "lines": [
+        {
+          "sku": "SKU-102",
+          "description": "Cold Pressed Sesame Oil 500ml",
+          "pack_size": 1,
+          "qty": "22",
+          "unit": "pcs",
+          "unit_price": "220.00",
+          "gst_rate": "5.00",
+          "line_total": "4840.00"
+        },
+        {
+          "sku": "SKU-103",
+          "description": "Roasted Almond Butter 250g",
+          "pack_size": 1,
+          "qty": "44",
+          "unit": "pcs",
+          "unit_price": "340.00",
+          "gst_rate": "12.00",
+          "line_total": "14960.00"
+        },
+        {
+          "sku": "SKU-104",
+          "description": "Himalayan Pink Salt 1kg",
+          "pack_size": 1,
+          "qty": "32",
+          "unit": "pcs",
+          "unit_price": "85.00",
+          "gst_rate": "5.00",
+          "line_total": "2720.00"
+        },
+        {
+          "sku": "SKU-105",
+          "description": "Bamboo Dish Scrub Pack",
+          "pack_size": 1,
+          "qty": "39",
+          "unit": "pcs",
+          "unit_price": "60.00",
+          "gst_rate": "18.00",
+          "line_total": "2340.00"
+        }
+      ],
+      "freight": "0.00",
+      "cgst": "1297.20",
+      "sgst": "1297.20",
+      "igst": "0.00",
+      "subtotal": "24860.00",
+      "total": "27454.40",
+      "is_readable": true
+    }
+  },
+  {
+    "invoice_id": "INV-PDF-002",
+    "pdf_file": "INV-PDF-002.pdf",
+    "layout": "layout_2",
+    "is_image_only": false,
+    "is_two_page": false,
+    "ground_truth": {
+      "id": "INV-PDF-002",
+      "brand": "Kaveri Botanics",
+      "supplier": "Deccan Spice & Grain Co",
+      "supplier_gstin": "29AABCD5678G1Z3",
+      "buyer_gstin": "29AAACK8888M1Z4",
+      "invoice_no": "PDF/2026/002",
+      "date": "2026-11-07",
+      "as_of_date": "2026-11-10",
+      "po_no": "PO-PDF-002",
+      "lines": [
+        {
+          "sku": "SKU-103",
+          "description": "Roasted Almond Butter 250g",
+          "pack_size": 1,
+          "qty": "52",
+          "unit": "pcs",
+          "unit_price": "340.00",
+          "gst_rate": "12.00",
+          "line_total": "17680.00"
+        },
+        {
+          "sku": "SKU-104",
+          "description": "Himalayan Pink Salt 1kg",
+          "pack_size": 1,
+          "qty": "42",
+          "unit": "pcs",
+          "unit_price": "85.00",
+          "gst_rate": "5.00",
+          "line_total": "3570.00"
+        }
+      ],
+      "freight": "350.00",
+      "cgst": "1150.05",
+      "sgst": "1150.05",
+      "igst": "0.00",
+      "subtotal": "21250.00",
+      "total": "23900.10",
+      "is_readable": true
+    }
+  },
+  {
+    "invoice_id": "INV-PDF-003",
+    "pdf_file": "INV-PDF-003.pdf",
+    "layout": "layout_3",
+    "is_image_only": false,
+    "is_two_page": false,
+    "ground_truth": {
+      "id": "INV-PDF-003",
+      "brand": "Solis Homecare",
+      "supplier": "Indus Packaging Works",
+      "supplier_gstin": "07AABCI4321H1Z8",
+      "buyer_gstin": "07AAACS7777P1Z1",
+      "invoice_no": "PDF/2026/003",
+      "date": "2026-11-08",
+      "as_of_date": "2026-11-11",
+      "po_no": "PO-PDF-003",
+      "lines": [
+        {
+          "sku": "SKU-104",
+          "description": "Himalayan Pink Salt 1kg",
+          "pack_size": 1,
+          "qty": "48",
+          "unit": "pcs",
+          "unit_price": "85.00",
+          "gst_rate": "5.00",
+          "line_total": "4080.00"
+        },
+        {
+          "sku": "SKU-105",
+          "description": "Bamboo Dish Scrub Pack",
+          "pack_size": 1,
+          "qty": "24",
+          "unit": "pcs",
+          "unit_price": "60.00",
+          "gst_rate": "18.00",
+          "line_total": "1440.00"
+        }
+      ],
+      "freight": "0.00",
+      "cgst": "231.60",
+      "sgst": "231.60",
+      "igst": "0.00",
+      "subtotal": "5520.00",
+      "total": "5983.20",
+      "is_readable": true
+    }
+  },
+  {
+    "invoice_id": "INV-PDF-004",
+    "pdf_file": "INV-PDF-004.pdf",
+    "layout": "layout_4",
+    "is_image_only": false,
+    "is_two_page": false,
+    "ground_truth": {
+      "id": "INV-PDF-004",
+      "brand": "Noor Pantry",
+      "supplier": "Saffron Ridge Exports",
+      "supplier_gstin": "27AABCS9876J1Z1",
+      "buyer_gstin": "24AAACN6666Q1Z9",
+      "invoice_no": "PDF/2026/004",
+      "date": "2026-11-09",
+      "as_of_date": "2026-11-12",
+      "po_no": "PO-PDF-004",
+      "lines": [
+        {
+          "sku": "SKU-105",
+          "description": "Bamboo Dish Scrub Pack",
+          "pack_size": 1,
+          "qty": "41",
+          "unit": "pcs",
+          "unit_price": "60.00",
+          "gst_rate": "18.00",
+          "line_total": "2460.00"
+        },
+        {
+          "sku": "SKU-106",
+          "description": "Herbal Vetiver Mist 200ml",
+          "pack_size": 1,
+          "qty": "54",
+          "unit": "pcs",
+          "unit_price": "195.00",
+          "gst_rate": "18.00",
+          "line_total": "10530.00"
+        },
+        {
+          "sku": "SKU-101",
+          "description": "Organic Oat Milk 1L",
+          "pack_size": 1,
+          "qty": "60",
+          "unit": "pcs",
+          "unit_price": "100.00",
+          "gst_rate": "12.00",
+          "line_total": "6000.00"
+        }
+      ],
+      "freight": "350.00",
+      "cgst": "0.00",
+      "sgst": "0.00",
+      "igst": "3058.20",
+      "subtotal": "18990.00",
+      "total": "22398.20",
+      "is_readable": true
+    }
+  },
+  {
+    "invoice_id": "INV-PDF-005",
+    "pdf_file": "INV-PDF-005.pdf",
+    "layout": "layout_1",
+    "is_image_only": false,
+    "is_two_page": false,
+    "ground_truth": {
+      "id": "INV-PDF-005",
+      "brand": "Vanaura Foods",
+      "supplier": "GreenField Distributors Pvt Ltd",
+      "supplier_gstin": "27AABCG1234F1Z5",
+      "buyer_gstin": "27AAACV9999K1Z2",
+      "invoice_no": "PDF/2026/005",
+      "date": "2026-11-10",
+      "as_of_date": "2026-11-13",
+      "po_no": "PO-PDF-005",
+      "lines": [
+        {
+          "sku": "SKU-106",
+          "description": "Herbal Vetiver Mist 200ml",
+          "pack_size": 1,
+          "qty": "31",
+          "unit": "pcs",
+          "unit_price": "195.00",
+          "gst_rate": "18.00",
+          "line_total": "6045.00"
+        },
+        {
+          "sku": "SKU-101",
+          "description": "Organic Oat Milk 1L",
+          "pack_size": 1,
+          "qty": "38",
+          "unit": "pcs",
+          "unit_price": "100.00",
+          "gst_rate": "12.00",
+          "line_total": "3800.00"
+        }
+      ],
+      "freight": "0.00",
+      "cgst": "772.05",
+      "sgst": "772.05",
+      "igst": "0.00",
+      "subtotal": "9845.00",
+      "total": "11389.10",
+      "is_readable": true
+    }
+  },
+  {
+    "invoice_id": "INV-PDF-006",
+    "pdf_file": "INV-PDF-006.pdf",
+    "layout": "layout_2",
+    "is_image_only": false,
+    "is_two_page": false,
+    "ground_truth": {
+      "id": "INV-PDF-006",
+      "brand": "Kaveri Botanics",
+      "supplier": "Deccan Spice & Grain Co",
+      "supplier_gstin": "29AABCD5678G1Z3",
+      "buyer_gstin": "29AAACK8888M1Z4",
+      "invoice_no": "PDF/2026/006",
+      "date": "2026-11-11",
+      "as_of_date": "2026-11-14",
+      "po_no": "PO-PDF-006",
+      "lines": [
+        {
+          "sku": "SKU-101",
+          "description": "Organic Oat Milk 1L",
+          "pack_size": 1,
+          "qty": "26",
+          "unit": "pcs",
+          "unit_price": "100.00",
+          "gst_rate": "12.00",
+          "line_total": "2600.00"
+        },
+        {
+          "sku": "SKU-102",
+          "description": "Cold Pressed Sesame Oil 500ml",
+          "pack_size": 1,
+          "qty": "22",
+          "unit": "pcs",
+          "unit_price": "220.00",
+          "gst_rate": "5.00",
+          "line_total": "4840.00"
+        }
+      ],
+      "freight": "350.00",
+      "cgst": "277.00",
+      "sgst": "277.00",
+      "igst": "0.00",
+      "subtotal": "7440.00",
+      "total": "8344.00",
+      "is_readable": true
+    }
+  },
+  {
+    "invoice_id": "INV-PDF-007",
+    "pdf_file": "INV-PDF-007.pdf",
+    "layout": "layout_3",
+    "is_image_only": false,
+    "is_two_page": false,
+    "ground_truth": {
+      "id": "INV-PDF-007",
+      "brand": "Solis Homecare",
+      "supplier": "Indus Packaging Works",
+      "supplier_gstin": "07AABCI4321H1Z8",
+      "buyer_gstin": "07AAACS7777P1Z1",
+      "invoice_no": "PDF/2026/007",
+      "date": "2026-11-12",
+      "as_of_date": "2026-11-15",
+      "po_no": "PO-PDF-007",
+      "lines": [
+        {
+          "sku": "SKU-102",
+          "description": "Cold Pressed Sesame Oil 500ml",
+          "pack_size": 1,
+          "qty": "15",
+          "unit": "pcs",
+          "unit_price": "220.00",
+          "gst_rate": "5.00",
+          "line_total": "3300.00"
+        },
+        {
+          "sku": "SKU-103",
+          "description": "Roasted Almond Butter 250g",
+          "pack_size": 1,
+          "qty": "38",
+          "unit": "pcs",
+          "unit_price": "340.00",
+          "gst_rate": "12.00",
+          "line_total": "12920.00"
+        }
+      ],
+      "freight": "0.00",
+      "cgst": "857.70",
+      "sgst": "857.70",
+      "igst": "0.00",
+      "subtotal": "16220.00",
+      "total": "17935.40",
+      "is_readable": true
+    }
+  },
+  {
+    "invoice_id": "INV-PDF-008",
+    "pdf_file": "INV-PDF-008.pdf",
+    "layout": "layout_4",
+    "is_image_only": false,
+    "is_two_page": false,
+    "ground_truth": {
+      "id": "INV-PDF-008",
+      "brand": "Noor Pantry",
+      "supplier": "Saffron Ridge Exports",
+      "supplier_gstin": "27AABCS9876J1Z1",
+      "buyer_gstin": "24AAACN6666Q1Z9",
+      "invoice_no": "PDF/2026/008",
+      "date": "2026-11-13",
+      "as_of_date": "2026-11-16",
+      "po_no": "PO-PDF-008",
+      "lines": [
+        {
+          "sku": "SKU-103",
+          "description": "Roasted Almond Butter 250g",
+          "pack_size": 1,
+          "qty": "33",
+          "unit": "pcs",
+          "unit_price": "340.00",
+          "gst_rate": "12.00",
+          "line_total": "11220.00"
+        },
+        {
+          "sku": "SKU-104",
+          "description": "Himalayan Pink Salt 1kg",
+          "pack_size": 1,
+          "qty": "22",
+          "unit": "pcs",
+          "unit_price": "85.00",
+          "gst_rate": "5.00",
+          "line_total": "1870.00"
+        },
+        {
+          "sku": "SKU-105",
+          "description": "Bamboo Dish Scrub Pack",
+          "pack_size": 1,
+          "qty": "40",
+          "unit": "pcs",
+          "unit_price": "60.00",
+          "gst_rate": "18.00",
+          "line_total": "2400.00"
+        },
+        {
+          "sku": "SKU-106",
+          "description": "Herbal Vetiver Mist 200ml",
+          "pack_size": 1,
+          "qty": "60",
+          "unit": "pcs",
+          "unit_price": "195.00",
+          "gst_rate": "18.00",
+          "line_total": "11700.00"
+        }
+      ],
+      "freight": "350.00",
+      "cgst": "0.00",
+      "sgst": "0.00",
+      "igst": "3977.90",
+      "subtotal": "27190.00",
+      "total": "31517.90",
+      "is_readable": true
+    }
+  },
+  {
+    "invoice_id": "INV-PDF-009",
+    "pdf_file": "INV-PDF-009.pdf",
+    "layout": "layout_1",
+    "is_image_only": false,
+    "is_two_page": false,
+    "ground_truth": {
+      "id": "INV-PDF-009",
+      "brand": "Vanaura Foods",
+      "supplier": "GreenField Distributors Pvt Ltd",
+      "supplier_gstin": "27AABCG1234F1Z5",
+      "buyer_gstin": "27AAACV9999K1Z2",
+      "invoice_no": "PDF/2026/009",
+      "date": "2026-11-14",
+      "as_of_date": "2026-11-17",
+      "po_no": "PO-PDF-009",
+      "lines": [
+        {
+          "sku": "SKU-104",
+          "description": "Himalayan Pink Salt 1kg",
+          "pack_size": 1,
+          "qty": "25",
+          "unit": "pcs",
+          "unit_price": "85.00",
+          "gst_rate": "5.00",
+          "line_total": "2125.00"
+        },
+        {
+          "sku": "SKU-105",
+          "description": "Bamboo Dish Scrub Pack",
+          "pack_size": 1,
+          "qty": "50",
+          "unit": "pcs",
+          "unit_price": "60.00",
+          "gst_rate": "18.00",
+          "line_total": "3000.00"
+        },
+        {
+          "sku": "SKU-106",
+          "description": "Herbal Vetiver Mist 200ml",
+          "pack_size": 1,
+          "qty": "60",
+          "unit": "pcs",
+          "unit_price": "195.00",
+          "gst_rate": "18.00",
+          "line_total": "11700.00"
+        }
+      ],
+      "freight": "0.00",
+      "cgst": "1376.12",
+      "sgst": "1376.13",
+      "igst": "0.00",
+      "subtotal": "16825.00",
+      "total": "19577.25",
+      "is_readable": true
+    }
+  },
+  {
+    "invoice_id": "INV-PDF-010",
+    "pdf_file": "INV-PDF-010.pdf",
+    "layout": "layout_2",
+    "is_image_only": false,
+    "is_two_page": true,
+    "ground_truth": {
+      "id": "INV-PDF-010",
+      "brand": "Kaveri Botanics",
+      "supplier": "Deccan Spice & Grain Co",
+      "supplier_gstin": "29AABCD5678G1Z3",
+      "buyer_gstin": "29AAACK8888M1Z4",
+      "invoice_no": "PDF/2026/010",
+      "date": "2026-11-15",
+      "as_of_date": "2026-11-18",
+      "po_no": "PO-PDF-010",
+      "lines": [
+        {
+          "sku": "SKU-105",
+          "description": "Bamboo Dish Scrub Pack",
+          "pack_size": 1,
+          "qty": "35",
+          "unit": "pcs",
+          "unit_price": "60.00",
+          "gst_rate": "18.00",
+          "line_total": "2100.00"
+        },
+        {
+          "sku": "SKU-106",
+          "description": "Herbal Vetiver Mist 200ml",
+          "pack_size": 1,
+          "qty": "37",
+          "unit": "pcs",
+          "unit_price": "195.00",
+          "gst_rate": "18.00",
+          "line_total": "7215.00"
+        },
+        {
+          "sku": "SKU-101",
+          "description": "Organic Oat Milk 1L",
+          "pack_size": 1,
+          "qty": "23",
+          "unit": "pcs",
+          "unit_price": "100.00",
+          "gst_rate": "12.00",
+          "line_total": "2300.00"
+        },
+        {
+          "sku": "SKU-102",
+          "description": "Cold Pressed Sesame Oil 500ml",
+          "pack_size": 1,
+          "qty": "14",
+          "unit": "pcs",
+          "unit_price": "220.00",
+          "gst_rate": "5.00",
+          "line_total": "3080.00"
+        },
+        {
+          "sku": "SKU-103",
+          "description": "Roasted Almond Butter 250g",
+          "pack_size": 1,
+          "qty": "37",
+          "unit": "pcs",
+          "unit_price": "340.00",
+          "gst_rate": "12.00",
+          "line_total": "12580.00"
+        },
+        {
+          "sku": "SKU-104",
+          "description": "Himalayan Pink Salt 1kg",
+          "pack_size": 1,
+          "qty": "39",
+          "unit": "pcs",
+          "unit_price": "85.00",
+          "gst_rate": "5.00",
+          "line_total": "3315.00"
+        },
+        {
+          "sku": "SKU-105",
+          "description": "Bamboo Dish Scrub Pack",
+          "pack_size": 1,
+          "qty": "29",
+          "unit": "pcs",
+          "unit_price": "60.00",
+          "gst_rate": "18.00",
+          "line_total": "1740.00"
+        },
+        {
+          "sku": "SKU-106",
+          "description": "Herbal Vetiver Mist 200ml",
+          "pack_size": 1,
+          "qty": "23",
+          "unit": "pcs",
+          "unit_price": "195.00",
+          "gst_rate": "18.00",
+          "line_total": "4485.00"
+        }
+      ],
+      "freight": "350.00",
+      "cgst": "2451.28",
+      "sgst": "2451.27",
+      "igst": "0.00",
+      "subtotal": "36815.00",
+      "total": "42067.55",
+      "is_readable": true
+    }
+  },
+  {
+    "invoice_id": "INV-PDF-011",
+    "pdf_file": "INV-PDF-011.pdf",
+    "layout": "layout_3",
+    "is_image_only": false,
+    "is_two_page": false,
+    "ground_truth": {
+      "id": "INV-PDF-011",
+      "brand": "Solis Homecare",
+      "supplier": "Indus Packaging Works",
+      "supplier_gstin": "07AABCI4321H1Z8",
+      "buyer_gstin": "07AAACS7777P1Z1",
+      "invoice_no": "PDF/2026/011",
+      "date": "2026-11-16",
+      "as_of_date": "2026-11-19",
+      "po_no": "PO-PDF-011",
+      "lines": [
+        {
+          "sku": "SKU-106",
+          "description": "Herbal Vetiver Mist 200ml",
+          "pack_size": 1,
+          "qty": "51",
+          "unit": "pcs",
+          "unit_price": "195.00",
+          "gst_rate": "18.00",
+          "line_total": "9945.00"
+        },
+        {
+          "sku": "SKU-101",
+          "description": "Organic Oat Milk 1L",
+          "pack_size": 1,
+          "qty": "49",
+          "unit": "pcs",
+          "unit_price": "100.00",
+          "gst_rate": "12.00",
+          "line_total": "4900.00"
+        }
+      ],
+      "freight": "0.00",
+      "cgst": "1189.05",
+      "sgst": "1189.05",
+      "igst": "0.00",
+      "subtotal": "14845.00",
+      "total": "17223.10",
+      "is_readable": true
+    }
+  },
+  {
+    "invoice_id": "INV-PDF-012",
+    "pdf_file": "INV-PDF-012.pdf",
+    "layout": "layout_4",
+    "is_image_only": false,
+    "is_two_page": false,
+    "ground_truth": {
+      "id": "INV-PDF-012",
+      "brand": "Noor Pantry",
+      "supplier": "Saffron Ridge Exports",
+      "supplier_gstin": "27AABCS9876J1Z1",
+      "buyer_gstin": "24AAACN6666Q1Z9",
+      "invoice_no": "PDF/2026/012",
+      "date": "2026-11-17",
+      "as_of_date": "2026-11-20",
+      "po_no": "PO-PDF-012",
+      "lines": [
+        {
+          "sku": "SKU-101",
+          "description": "Organic Oat Milk 1L",
+          "pack_size": 1,
+          "qty": "31",
+          "unit": "pcs",
+          "unit_price": "100.00",
+          "gst_rate": "12.00",
+          "line_total": "3100.00"
+        },
+        {
+          "sku": "SKU-102",
+          "description": "Cold Pressed Sesame Oil 500ml",
+          "pack_size": 1,
+          "qty": "52",
+          "unit": "pcs",
+          "unit_price": "220.00",
+          "gst_rate": "5.00",
+          "line_total": "11440.00"
+        },
+        {
+          "sku": "SKU-103",
+          "description": "Roasted Almond Butter 250g",
+          "pack_size": 1,
+          "qty": "27",
+          "unit": "pcs",
+          "unit_price": "340.00",
+          "gst_rate": "12.00",
+          "line_total": "9180.00"
+        },
+        {
+          "sku": "SKU-104",
+          "description": "Himalayan Pink Salt 1kg",
+          "pack_size": 1,
+          "qty": "35",
+          "unit": "pcs",
+          "unit_price": "85.00",
+          "gst_rate": "5.00",
+          "line_total": "2975.00"
+        }
+      ],
+      "freight": "350.00",
+      "cgst": "0.00",
+      "sgst": "0.00",
+      "igst": "2194.35",
+      "subtotal": "26695.00",
+      "total": "29239.35",
+      "is_readable": true
+    }
+  },
+  {
+    "invoice_id": "INV-PDF-013",
+    "pdf_file": "INV-PDF-013.pdf",
+    "layout": "layout_1",
+    "is_image_only": false,
+    "is_two_page": false,
+    "ground_truth": {
+      "id": "INV-PDF-013",
+      "brand": "Vanaura Foods",
+      "supplier": "GreenField Distributors Pvt Ltd",
+      "supplier_gstin": "27AABCG1234F1Z5",
+      "buyer_gstin": "27AAACV9999K1Z2",
+      "invoice_no": "PDF/2026/013",
+      "date": "2026-11-18",
+      "as_of_date": "2026-11-21",
+      "po_no": "PO-PDF-013",
+      "lines": [
+        {
+          "sku": "SKU-102",
+          "description": "Cold Pressed Sesame Oil 500ml",
+          "pack_size": 1,
+          "qty": "24",
+          "unit": "pcs",
+          "unit_price": "220.00",
+          "gst_rate": "5.00",
+          "line_total": "5280.00"
+        },
+        {
+          "sku": "SKU-103",
+          "description": "Roasted Almond Butter 250g",
+          "pack_size": 1,
+          "qty": "37",
+          "unit": "pcs",
+          "unit_price": "340.00",
+          "gst_rate": "12.00",
+          "line_total": "12580.00"
+        },
+        {
+          "sku": "SKU-104",
+          "description": "Himalayan Pink Salt 1kg",
+          "pack_size": 1,
+          "qty": "14",
+          "unit": "pcs",
+          "unit_price": "85.00",
+          "gst_rate": "5.00",
+          "line_total": "1190.00"
+        }
+      ],
+      "freight": "0.00",
+      "cgst": "916.55",
+      "sgst": "916.55",
+      "igst": "0.00",
+      "subtotal": "19050.00",
+      "total": "20883.10",
+      "is_readable": true
+    }
+  },
+  {
+    "invoice_id": "INV-PDF-014",
+    "pdf_file": "INV-PDF-014.pdf",
+    "layout": "layout_2",
+    "is_image_only": false,
+    "is_two_page": false,
+    "ground_truth": {
+      "id": "INV-PDF-014",
+      "brand": "Kaveri Botanics",
+      "supplier": "Deccan Spice & Grain Co",
+      "supplier_gstin": "29AABCD5678G1Z3",
+      "buyer_gstin": "29AAACK8888M1Z4",
+      "invoice_no": "PDF/2026/014",
+      "date": "2026-11-19",
+      "as_of_date": "2026-11-22",
+      "po_no": "PO-PDF-014",
+      "lines": [
+        {
+          "sku": "SKU-103",
+          "description": "Roasted Almond Butter 250g",
+          "pack_size": 1,
+          "qty": "57",
+          "unit": "pcs",
+          "unit_price": "340.00",
+          "gst_rate": "12.00",
+          "line_total": "19380.00"
+        },
+        {
+          "sku": "SKU-104",
+          "description": "Himalayan Pink Salt 1kg",
+          "pack_size": 1,
+          "qty": "52",
+          "unit": "pcs",
+          "unit_price": "85.00",
+          "gst_rate": "5.00",
+          "line_total": "4420.00"
+        },
+        {
+          "sku": "SKU-105",
+          "description": "Bamboo Dish Scrub Pack",
+          "pack_size": 1,
+          "qty": "36",
+          "unit": "pcs",
+          "unit_price": "60.00",
+          "gst_rate": "18.00",
+          "line_total": "2160.00"
+        }
+      ],
+      "freight": "350.00",
+      "cgst": "1467.70",
+      "sgst": "1467.70",
+      "igst": "0.00",
+      "subtotal": "25960.00",
+      "total": "29245.40",
+      "is_readable": true
+    }
+  },
+  {
+    "invoice_id": "INV-PDF-015",
+    "pdf_file": "INV-PDF-015.pdf",
+    "layout": "layout_3",
+    "is_image_only": false,
+    "is_two_page": false,
+    "ground_truth": {
+      "id": "INV-PDF-015",
+      "brand": "Solis Homecare",
+      "supplier": "Indus Packaging Works",
+      "supplier_gstin": "07AABCI4321H1Z8",
+      "buyer_gstin": "07AAACS7777P1Z1",
+      "invoice_no": "PDF/2026/015",
+      "date": "2026-11-20",
+      "as_of_date": "2026-11-23",
+      "po_no": "PO-PDF-015",
+      "lines": [
+        {
+          "sku": "SKU-104",
+          "description": "Himalayan Pink Salt 1kg",
+          "pack_size": 1,
+          "qty": "39",
+          "unit": "pcs",
+          "unit_price": "85.00",
+          "gst_rate": "5.00",
+          "line_total": "3315.00"
+        },
+        {
+          "sku": "SKU-105",
+          "description": "Bamboo Dish Scrub Pack",
+          "pack_size": 1,
+          "qty": "23",
+          "unit": "pcs",
+          "unit_price": "60.00",
+          "gst_rate": "18.00",
+          "line_total": "1380.00"
+        }
+      ],
+      "freight": "0.00",
+      "cgst": "207.08",
+      "sgst": "207.07",
+      "igst": "0.00",
+      "subtotal": "4695.00",
+      "total": "5109.15",
+      "is_readable": true
+    }
+  },
+  {
+    "invoice_id": "INV-PDF-016",
+    "pdf_file": "INV-PDF-016.pdf",
+    "layout": "layout_4",
+    "is_image_only": false,
+    "is_two_page": false,
+    "ground_truth": {
+      "id": "INV-PDF-016",
+      "brand": "Noor Pantry",
+      "supplier": "Saffron Ridge Exports",
+      "supplier_gstin": "27AABCS9876J1Z1",
+      "buyer_gstin": "24AAACN6666Q1Z9",
+      "invoice_no": "PDF/2026/016",
+      "date": "2026-11-21",
+      "as_of_date": "2026-11-24",
+      "po_no": "PO-PDF-016",
+      "lines": [
+        {
+          "sku": "SKU-105",
+          "description": "Bamboo Dish Scrub Pack",
+          "pack_size": 1,
+          "qty": "16",
+          "unit": "pcs",
+          "unit_price": "60.00",
+          "gst_rate": "18.00",
+          "line_total": "960.00"
+        },
+        {
+          "sku": "SKU-106",
+          "description": "Herbal Vetiver Mist 200ml",
+          "pack_size": 1,
+          "qty": "32",
+          "unit": "pcs",
+          "unit_price": "195.00",
+          "gst_rate": "18.00",
+          "line_total": "6240.00"
+        },
+        {
+          "sku": "SKU-101",
+          "description": "Organic Oat Milk 1L",
+          "pack_size": 1,
+          "qty": "60",
+          "unit": "pcs",
+          "unit_price": "100.00",
+          "gst_rate": "12.00",
+          "line_total": "6000.00"
+        },
+        {
+          "sku": "SKU-102",
+          "description": "Cold Pressed Sesame Oil 500ml",
+          "pack_size": 1,
+          "qty": "11",
+          "unit": "pcs",
+          "unit_price": "220.00",
+          "gst_rate": "5.00",
+          "line_total": "2420.00"
+        }
+      ],
+      "freight": "350.00",
+      "cgst": "0.00",
+      "sgst": "0.00",
+      "igst": "2137.00",
+      "subtotal": "15620.00",
+      "total": "18107.00",
+      "is_readable": true
+    }
+  },
+  {
+    "invoice_id": "INV-PDF-017",
+    "pdf_file": "INV-PDF-017.pdf",
+    "layout": "layout_1",
+    "is_image_only": true,
+    "is_two_page": false,
+    "ground_truth": {
+      "id": "INV-PDF-017",
+      "brand": "Vanaura Foods",
+      "supplier": "GreenField Distributors Pvt Ltd",
+      "supplier_gstin": "27AABCG1234F1Z5",
+      "buyer_gstin": "27AAACV9999K1Z2",
+      "invoice_no": "PDF/2026/017",
+      "date": "2026-11-22",
+      "as_of_date": "2026-11-25",
+      "po_no": "PO-PDF-017",
+      "lines": [
+        {
+          "sku": "SKU-106",
+          "description": "Herbal Vetiver Mist 200ml",
+          "pack_size": 1,
+          "qty": "55",
+          "unit": "pcs",
+          "unit_price": "195.00",
+          "gst_rate": "18.00",
+          "line_total": "10725.00"
+        },
+        {
+          "sku": "SKU-101",
+          "description": "Organic Oat Milk 1L",
+          "pack_size": 1,
+          "qty": "33",
+          "unit": "pcs",
+          "unit_price": "100.00",
+          "gst_rate": "12.00",
+          "line_total": "3300.00"
+        },
+        {
+          "sku": "SKU-102",
+          "description": "Cold Pressed Sesame Oil 500ml",
+          "pack_size": 1,
+          "qty": "10",
+          "unit": "pcs",
+          "unit_price": "220.00",
+          "gst_rate": "5.00",
+          "line_total": "2200.00"
+        }
+      ],
+      "freight": "0.00",
+      "cgst": "1218.25",
+      "sgst": "1218.25",
+      "igst": "0.00",
+      "subtotal": "16225.00",
+      "total": "18661.50",
+      "is_readable": true
+    }
+  },
+  {
+    "invoice_id": "INV-PDF-018",
+    "pdf_file": "INV-PDF-018.pdf",
+    "layout": "layout_2",
+    "is_image_only": true,
+    "is_two_page": false,
+    "ground_truth": {
+      "id": "INV-PDF-018",
+      "brand": "Kaveri Botanics",
+      "supplier": "Deccan Spice & Grain Co",
+      "supplier_gstin": "29AABCD5678G1Z3",
+      "buyer_gstin": "29AAACK8888M1Z4",
+      "invoice_no": "PDF/2026/018",
+      "date": "2026-11-23",
+      "as_of_date": "2026-11-26",
+      "po_no": "PO-PDF-018",
+      "lines": [
+        {
+          "sku": "SKU-101",
+          "description": "Organic Oat Milk 1L",
+          "pack_size": 1,
+          "qty": "46",
+          "unit": "pcs",
+          "unit_price": "100.00",
+          "gst_rate": "12.00",
+          "line_total": "4600.00"
+        },
+        {
+          "sku": "SKU-102",
+          "description": "Cold Pressed Sesame Oil 500ml",
+          "pack_size": 1,
+          "qty": "19",
+          "unit": "pcs",
+          "unit_price": "220.00",
+          "gst_rate": "5.00",
+          "line_total": "4180.00"
+        },
+        {
+          "sku": "SKU-103",
+          "description": "Roasted Almond Butter 250g",
+          "pack_size": 1,
+          "qty": "12",
+          "unit": "pcs",
+          "unit_price": "340.00",
+          "gst_rate": "12.00",
+          "line_total": "4080.00"
+        }
+      ],
+      "freight": "350.00",
+      "cgst": "625.30",
+      "sgst": "625.30",
+      "igst": "0.00",
+      "subtotal": "12860.00",
+      "total": "14460.60",
+      "is_readable": true
+    }
+  },
+  {
+    "invoice_id": "INV-PDF-019",
+    "pdf_file": "INV-PDF-019.pdf",
+    "layout": "layout_3",
+    "is_image_only": true,
+    "is_two_page": false,
+    "ground_truth": {
+      "id": "INV-PDF-019",
+      "brand": "Solis Homecare",
+      "supplier": "Indus Packaging Works",
+      "supplier_gstin": "07AABCI4321H1Z8",
+      "buyer_gstin": "07AAACS7777P1Z1",
+      "invoice_no": "PDF/2026/019",
+      "date": "2026-11-24",
+      "as_of_date": "2026-11-27",
+      "po_no": "PO-PDF-019",
+      "lines": [
+        {
+          "sku": "SKU-102",
+          "description": "Cold Pressed Sesame Oil 500ml",
+          "pack_size": 1,
+          "qty": "21",
+          "unit": "pcs",
+          "unit_price": "220.00",
+          "gst_rate": "5.00",
+          "line_total": "4620.00"
+        },
+        {
+          "sku": "SKU-103",
+          "description": "Roasted Almond Butter 250g",
+          "pack_size": 1,
+          "qty": "27",
+          "unit": "pcs",
+          "unit_price": "340.00",
+          "gst_rate": "12.00",
+          "line_total": "9180.00"
+        },
+        {
+          "sku": "SKU-104",
+          "description": "Himalayan Pink Salt 1kg",
+          "pack_size": 1,
+          "qty": "14",
+          "unit": "pcs",
+          "unit_price": "85.00",
+          "gst_rate": "5.00",
+          "line_total": "1190.00"
+        }
+      ],
+      "freight": "0.00",
+      "cgst": "696.05",
+      "sgst": "696.05",
+      "igst": "0.00",
+      "subtotal": "14990.00",
+      "total": "16382.10",
+      "is_readable": true
+    }
+  },
+  {
+    "invoice_id": "INV-PDF-020",
+    "pdf_file": "INV-PDF-020.pdf",
+    "layout": "layout_4",
+    "is_image_only": true,
+    "is_two_page": false,
+    "ground_truth": {
+      "id": "INV-PDF-020",
+      "brand": "Noor Pantry",
+      "supplier": "Saffron Ridge Exports",
+      "supplier_gstin": "27AABCS9876J1Z1",
+      "buyer_gstin": "24AAACN6666Q1Z9",
+      "invoice_no": "PDF/2026/020",
+      "date": "2026-11-25",
+      "as_of_date": "2026-11-28",
+      "po_no": "PO-PDF-020",
+      "lines": [
+        {
+          "sku": "SKU-103",
+          "description": "Roasted Almond Butter 250g",
+          "pack_size": 1,
+          "qty": "35",
+          "unit": "pcs",
+          "unit_price": "340.00",
+          "gst_rate": "12.00",
+          "line_total": "11900.00"
+        },
+        {
+          "sku": "SKU-104",
+          "description": "Himalayan Pink Salt 1kg",
+          "pack_size": 1,
+          "qty": "53",
+          "unit": "pcs",
+          "unit_price": "85.00",
+          "gst_rate": "5.00",
+          "line_total": "4505.00"
+        }
+      ],
+      "freight": "350.00",
+      "cgst": "0.00",
+      "sgst": "0.00",
+      "igst": "1653.25",
+      "subtotal": "16405.00",
+      "total": "18408.25",
+      "is_readable": true
+    }
+  }
+]
