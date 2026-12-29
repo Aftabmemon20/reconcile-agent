@@ -86,6 +86,8 @@ def _load_state() -> dict:
     grns = json.loads((data_dir / "grns.json").read_text(encoding="utf-8"))
     decisions = json.loads(dec_path.read_text(encoding="utf-8")) if dec_path.exists() else []
     eval_summary = json.loads(eval_path.read_text(encoding="utf-8")) if eval_path.exists() else {}
+    pdf_smoke_path = RESULTS_DIR / "pdf_smoke_eval.json"
+    pdf_smoke = json.loads(pdf_smoke_path.read_text(encoding="utf-8")) if pdf_smoke_path.exists() else None
 
     return {
         "dataset_name": dataset_name,
@@ -94,6 +96,7 @@ def _load_state() -> dict:
         "grns_by_po": _group_grns(grns),
         "decisions_by_id": {d["invoice_id"]: d for d in decisions},
         "eval_summary": eval_summary,
+        "pdf_smoke": pdf_smoke,
     }
 
 
@@ -252,6 +255,7 @@ def create_app(db_path: Optional[Path] = None) -> FastAPI:
             "synthetic_data": True,
             "dataset": app.state.data["dataset_name"],
             **summary,
+            "pdf_smoke": app.state.data.get("pdf_smoke"),
         }
 
     @app.get("/pdf/{invoice_id}")

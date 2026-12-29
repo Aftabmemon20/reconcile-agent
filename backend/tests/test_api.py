@@ -27,19 +27,23 @@ def test_api_health_queue_invoice_decision_and_eval(tmp_path):
     risks = [Decimal(x["money_at_risk"]) for x in items]
     assert risks == sorted(risks, reverse=True)
 
-    # /invoice/{id}
-    r_inv = client.get("/invoice/INV-DEV-001")
+    # /invoice/{id} using first queued item (works for both dev and holdout datasets)
+    target_item = next(
+        (x for x in items if x["decision"] == "WAIT_SECOND_GRN"),
+        items[0],
+    )
+    target_id = target_item["invoice_id"]
+    r_inv = client.get(f"/invoice/{target_id}")
     assert r_inv.status_code == 200
     body = r_inv.json()
-    assert body["invoice"]["id"] == "INV-DEV-001"
-    assert body["decision"]["decision"] == "WAIT_SECOND_GRN"
-    assert len(body["grns"]) == 1
+    assert body["invoice"]["id"] == target_id
+    assert body["decision"]["decision"] == target_item["decision"]
 
     # /decision -> writes to SQLite and shows up in history & queue
     r_post = client.post(
         "/decision",
         json={
-            "invoice_id": "INV-DEV-001",
+            "invoice_id": target_id,
             "action": "wait_for_grn",
             "reviewer_note": "Confirmed 12 units on second truck",
         },
@@ -47,7 +51,7 @@ def test_api_health_queue_invoice_decision_and_eval(tmp_path):
     assert r_post.status_code == 200
     assert r_post.json()["action"] == "wait_for_grn"
 
-    r_inv_after = client.get("/invoice/INV-DEV-001")
+    r_inv_after = client.get(f"/invoice/{target_id}")
     assert len(r_inv_after.json()["review_history"]) == 1
     assert r_inv_after.json()["review_history"][0]["reviewer_note"] == "Confirmed 12 units on second truck"
 

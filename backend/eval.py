@@ -80,6 +80,7 @@ def compute_metrics(
         }
 
     latencies = [float(r["latency_ms"]) for r in records]
+    llm_calls_made = sum(int(r.get("llm_calls_made", 0)) for r in records)
     total_cost = sum((Decimal(r["cost_usd"]) for r in records), Decimal("0.000000"))
     cost_per_300 = (total_cost * Decimal("300") / Decimal(n)).quantize(Decimal("0.0001"))
 
@@ -124,10 +125,46 @@ def compute_metrics(
         "review_queue_pct": round((queued_count / n) * 100, 2),
         "per_class": per_class,
         "p95_latency_ms": _p95(latencies),
+        "llm_calls_made": llm_calls_made,
         "cost_per_300_usd": str(cost_per_300),
         "per_brand": per_brand,
         "failures_by_cause": dict(failures_by_cause),
     }
+
+
+def _stratified_subset(
+    invoices: list[Invoice],
+    labels: dict[str, dict],
+    limit: int,
+    seed: int = 42,
+) -> list[Invoice]:
+    """Select a deterministic stratified slice preserving class proportions."""
+    import random
+
+    if limit <= 0 or limit >= len(invoices):
+        return invoices
+    rng = random.Random(seed)
+    by_cls: dict[str, list[Invoice]] = defaultdict(list)
+    for inv in invoices:
+        lbl = labels[inv.id]
+        cls = lbl.get("expected_decision") or lbl["decision"]
+        by_cls[cls].append(inv)
+
+    selected: list[Invoice] = []
+    for cls, group in sorted(by_cls.items()):
+        k = max(1, round(len(group) * limit / len(invoices)))
+        selected.extend(rng.sample(group, min(k, len(group))))
+
+    # Trim or pad deterministically to exact limit
+    selected_ids = {inv.id for inv in selected}
+    if len(selected) > limit:
+        selected = selected[:limit]
+    elif len(selected) < limit:
+        remaining = [inv for inv in invoices if inv.id not in selected_ids]
+        selected.extend(remaining[: limit - len(selected)])
+    order = {inv.id: idx for idx, inv in enumerate(invoices)}
+    selected.sort(key=lambda inv: order[inv.id])
+    return selected
 
 
 def run_eval(
@@ -136,6 +173,8 @@ def run_eval(
     run_v1: bool = True,
     llm_client: Optional[LLMClient] = None,
     label_tag: str = "holdout",
+    v1_limit: Optional[int] = None,
+    v2_use_llm: bool = True,
 ) -> dict:
     """Run v1 (if enabled/LLM available) and v2 on the identical dataset and save results/*.json."""
     results_dir.mkdir(parents=True, exist_ok=True)
@@ -144,19 +183,21 @@ def run_eval(
     invoices = [Invoice.model_validate(x) for x in json.loads((dataset_dir / "invoices.json").read_text(encoding="utf-8"))]
     labels = {x["invoice_id"]: x for x in json.loads((dataset_dir / "labels.json").read_text(encoding="utf-8"))}
 
+    sorted_suppliers = sorted({inv.supplier for inv in invoices})
+    known_count = max(1, round(len(sorted_suppliers) * 0.9))
     router_cfg = RouterConfig(
         amount_threshold=Decimal("100000.00"),
         sku_margin_threshold=Decimal("0.15"),
-        known_suppliers={inv.supplier for inv in invoices[:10]},
+        known_suppliers=set(sorted_suppliers[:known_count]),
     )
 
-    def _run_model(version: str) -> tuple[dict, list[dict]]:
+    def _run_model(version: str, subset: list[Invoice]) -> tuple[dict, list[dict]]:
         records: list[dict] = []
         decisions_dump: list[dict] = []
         prior: list[Invoice] = []
         accepted: list[Invoice] = []
 
-        for inv in invoices:
+        for inv in subset:
             po = pos.get(inv.po_no) if inv.po_no else None
             po_grns = [g for g in grns_list if g.po_no == inv.po_no]
 
@@ -170,7 +211,7 @@ def run_eval(
                     po_grns,
                     prior_invoices=prior,
                     accepted_prior_invoices=accepted,
-                    llm_client=llm_client,
+                    llm_client=llm_client if v2_use_llm else None,
                 )
 
             routed = route_decision(
@@ -194,6 +235,7 @@ def run_eval(
                     "in_review_queue": routed.in_review_queue,
                     "reason_codes": routed.reason_codes,
                     "latency_ms": meta.latency_ms,
+                    "llm_calls_made": meta.llm_calls_made,
                     "cost_usd": str(meta.cost_usd),
                 }
             )
@@ -208,11 +250,15 @@ def run_eval(
 
     summary: dict = {"dataset": str(dataset_dir), "label_tag": label_tag}
     if run_v1 and llm_client is not None:
-        v1_metrics, v1_decs = _run_model("v1")
+        v1_subset = _stratified_subset(invoices, labels, v1_limit) if v1_limit else invoices
+        v1_metrics, v1_decs = _run_model("v1", v1_subset)
+        if v1_limit and v1_limit < len(invoices):
+            v1_metrics["stratified_slice"] = True
+            v1_metrics["full_dataset_size"] = len(invoices)
         summary["v1"] = v1_metrics
         (results_dir / f"{label_tag}_v1_decisions.json").write_text(json.dumps(v1_decs, indent=2), encoding="utf-8")
 
-    v2_metrics, v2_decs = _run_model("v2")
+    v2_metrics, v2_decs = _run_model("v2", invoices)
     summary["v2"] = v2_metrics
     (results_dir / f"{label_tag}_v2_decisions.json").write_text(json.dumps(v2_decs, indent=2), encoding="utf-8")
     (results_dir / f"{label_tag}_eval.json").write_text(json.dumps(summary, indent=2), encoding="utf-8")
@@ -224,8 +270,17 @@ if __name__ == "__main__":
     parser.add_argument("--dataset", type=Path, default=BACKEND_DIR / "data" / "holdout")
     parser.add_argument("--tag", type=str, default="holdout")
     parser.add_argument("--no-v1", action="store_true")
+    parser.add_argument("--v1-limit", type=int, default=None)
+    parser.add_argument("--no-v2-llm", action="store_true")
     args = parser.parse_args()
 
-    client = None if args.no_v1 else LLMClient()
-    res = run_eval(args.dataset, run_v1=not args.no_v1, llm_client=client, label_tag=args.tag)
+    client = None if (args.no_v1 and args.no_v2_llm) else LLMClient()
+    res = run_eval(
+        args.dataset,
+        run_v1=not args.no_v1,
+        llm_client=client,
+        label_tag=args.tag,
+        v1_limit=args.v1_limit,
+        v2_use_llm=not args.no_v2_llm,
+    )
     print(json.dumps(res, indent=2))

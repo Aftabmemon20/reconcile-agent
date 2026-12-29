@@ -118,11 +118,22 @@ export interface EvalModelMetrics {
   review_queue_count: number;
   review_queue_pct: number;
   p95_latency_ms: number;
+  llm_calls_made?: number;
   cost_per_300_usd: string;
+  stratified_slice?: boolean;
+  full_dataset_size?: number;
   per_class: Record<
     string,
     { support: number; precision: number; recall: number }
   >;
+}
+
+export interface PDFSmokeEval {
+  sample_size: number;
+  note: string;
+  field_accuracy: Record<string, number>;
+  verified_count: number;
+  review_queue_count: number;
 }
 
 export interface EvalResponse {
@@ -131,6 +142,7 @@ export interface EvalResponse {
   label_tag?: string;
   v1?: EvalModelMetrics;
   v2?: EvalModelMetrics;
+  pdf_smoke?: PDFSmokeEval | null;
 }
 
 export async function fetchQueue(): Promise<{ dataset: string; items: QueueItem[] }> {

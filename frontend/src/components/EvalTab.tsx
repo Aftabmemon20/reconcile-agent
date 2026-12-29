@@ -51,6 +51,11 @@ export default function EvalTab() {
 
   const rows: Array<{ label: string; v1Val: string; v2Val: string }> = [
     {
+      label: "Sample Size",
+      v1Val: v1 ? (v1.stratified_slice ? `${v1.sample_size} (stratified slice of ${v1.full_dataset_size})` : String(v1.sample_size)) : "— (not run)",
+      v2Val: v2 ? String(v2.sample_size) : "—",
+    },
+    {
       label: "Decision Accuracy",
       v1Val: v1 ? `${pct(v1.decision_accuracy)} (${v1.correct}/${v1.sample_size})` : "— (not run)",
       v2Val: v2 ? `${pct(v2.decision_accuracy)} (${v2.correct}/${v2.sample_size})` : "—",
@@ -89,6 +94,11 @@ export default function EvalTab() {
       label: "p95 Latency (ms)",
       v1Val: v1 ? `${v1.p95_latency_ms} ms` : "—",
       v2Val: v2 ? `${v2.p95_latency_ms} ms` : "—",
+    },
+    {
+      label: "LLM Calls Made",
+      v1Val: v1 ? String(v1.llm_calls_made ?? 0) : "—",
+      v2Val: v2 ? String(v2.llm_calls_made ?? 0) : "—",
     },
     {
       label: "Measured Cost / 300 Invoices",
@@ -154,6 +164,35 @@ export default function EvalTab() {
                   </tr>
                 );
               })}
+            </tbody>
+          </table>
+        </div>
+      )}
+      {data.pdf_smoke && (
+        <div className="overflow-x-auto rounded-lg border border-slate-200 bg-white">
+          <div className="bg-slate-50 px-4 py-2.5 text-xs font-semibold uppercase tracking-wider text-slate-600 border-b border-slate-200 flex flex-wrap justify-between gap-2">
+            <span>20-PDF Extraction Smoke Test (Pass A Text Layer)</span>
+            <span className="normal-case font-normal text-slate-500">{data.pdf_smoke.note}</span>
+          </div>
+          <div className="px-4 py-2.5 text-xs text-slate-600 border-b border-slate-100">
+            Sample: <strong>{data.pdf_smoke.sample_size}</strong> PDFs (16 text-layer + 4 image-only) · Verified:{" "}
+            <strong>{data.pdf_smoke.verified_count}</strong> · Queued for review:{" "}
+            <strong>{data.pdf_smoke.review_queue_count}</strong>
+          </div>
+          <table className="min-w-full divide-y divide-slate-200 text-sm">
+            <thead className="bg-slate-50">
+              <tr>
+                <th className="px-4 py-2 text-left font-semibold text-slate-700">Field</th>
+                <th className="px-4 py-2 text-left font-semibold text-slate-700">Extraction Accuracy</th>
+              </tr>
+            </thead>
+            <tbody className="divide-y divide-slate-100">
+              {Object.entries(data.pdf_smoke.field_accuracy).map(([field, acc]) => (
+                <tr key={field}>
+                  <td className="px-4 py-1.5 font-mono text-xs text-slate-800">{field}</td>
+                  <td className="px-4 py-1.5 font-mono text-slate-700">{pct(acc)}</td>
+                </tr>
+              ))}
             </tbody>
           </table>
         </div>

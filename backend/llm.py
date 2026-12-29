@@ -177,6 +177,15 @@ class LLMClient:
                     latency_ms=latency_ms,
                     cached=False,
                 )
+            except urllib.error.HTTPError as exc:
+                last_exc = exc
+                if attempt < self.config.max_retries:
+                    if exc.code == 429:
+                        retry_after = exc.headers.get("Retry-After") if exc.headers else None
+                        wait_s = float(retry_after) if retry_after and retry_after.isdigit() else 15.0 * (attempt + 1)
+                        time.sleep(wait_s)
+                    else:
+                        time.sleep(0.5 * (2**attempt))
             except (urllib.error.URLError, TimeoutError, RuntimeError, KeyError, json.JSONDecodeError) as exc:
                 last_exc = exc
                 if attempt < self.config.max_retries:

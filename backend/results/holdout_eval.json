@@ -15,12 +15,15 @@
     "silent_misses_count": 0,
     "silent_miss_ids": [],
     "audit_sample_ids": [
-      "INV-HLD-0192",
-      "INV-HLD-0023"
+      "INV-HLD-0202",
+      "INV-HLD-0037",
+      "INV-HLD-0009",
+      "INV-HLD-0231",
+      "INV-HLD-0086"
     ],
-    "audit_sample_count": 2,
-    "review_queue_count": 200,
-    "review_queue_pct": 66.67,
+    "audit_sample_count": 5,
+    "review_queue_count": 103,
+    "review_queue_pct": 34.33,
     "per_class": {
       "MATCHED": {
         "support": 240,
@@ -55,7 +58,8 @@
         "recall": 1.0
       }
     },
-    "p95_latency_ms": 0.46,
+    "p95_latency_ms": 0.43,
+    "llm_calls_made": 0,
     "cost_per_300_usd": "0.0000",
     "per_brand": {
       "Aurelia Crafts": {

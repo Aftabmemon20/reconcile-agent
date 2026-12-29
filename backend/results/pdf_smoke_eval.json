@@ -1,0 +1,1165 @@
+{
+  "sample_size": 20,
+  "note": "20 PDFs is a smoke test, not proof of accuracy.",
+  "field_accuracy": {
+    "supplier": 0.8,
+    "supplier_gstin": 0.8,
+    "invoice_no": 0.8,
+    "date": 0.8,
+    "po_no": 0.8,
+    "freight": 0.8,
+    "cgst": 0.8,
+    "sgst": 0.8,
+    "igst": 0.8,
+    "subtotal": 0.8,
+    "total": 0.8
+  },
+  "verified_count": 0,
+  "review_queue_count": 20,
+  "results": [
+    {
+      "invoice_id": "INV-PDF-001",
+      "is_image_only": false,
+      "pass_a": {
+        "supplier": "GreenField Distributors Pvt Ltd",
+        "supplier_gstin": "27AABCG1234F1Z5",
+        "buyer_gstin": "27AAACV9999K1Z2",
+        "brand": "Vanaura Foods",
+        "invoice_no": "PDF/2026/001",
+        "date": "2026-11-06",
+        "po_no": "PO-PDF-001",
+        "lines": [
+          {
+            "sku": "SKU-102",
+            "description": "Cold Pressed Sesame Oil 500ml",
+            "pack_size": 1,
+            "qty": "22",
+            "unit": "pcs",
+            "unit_price": "220.00",
+            "gst_rate": "5.00",
+            "line_total": "4840.00"
+          },
+          {
+            "sku": "SKU-103",
+            "description": "Roasted Almond Butter 250g",
+            "pack_size": 1,
+            "qty": "44",
+            "unit": "pcs",
+            "unit_price": "340.00",
+            "gst_rate": "12.00",
+            "line_total": "14960.00"
+          },
+          {
+            "sku": "SKU-104",
+            "description": "Himalayan Pink Salt 1kg",
+            "pack_size": 1,
+            "qty": "32",
+            "unit": "pcs",
+            "unit_price": "85.00",
+            "gst_rate": "5.00",
+            "line_total": "2720.00"
+          },
+          {
+            "sku": "SKU-105",
+            "description": "Bamboo Dish Scrub Pack",
+            "pack_size": 1,
+            "qty": "39",
+            "unit": "pcs",
+            "unit_price": "60.00",
+            "gst_rate": "18.00",
+            "line_total": "2340.00"
+          }
+        ],
+        "freight": "0.00",
+        "cgst": "1297.20",
+        "sgst": "1297.20",
+        "igst": "0.00",
+        "subtotal": "24860.00",
+        "total": "27454.40",
+        "snippets": {
+          "supplier": "TAX INVOICE (SYNTHETIC) - GreenField Distributors Pvt Ltd",
+          "supplier_gstin": "Supplier GSTIN: 27AABCG1234F1Z5",
+          "invoice_no": "Invoice No: PDF/2026/001",
+          "date": "Date: 2026-11-06   |",
+          "po_no": "PO No: PO-PDF-001",
+          "subtotal": "Subtotal: 24860.00",
+          "total": "Grand Total (INR): 27454.40"
+        }
+      },
+      "pass_b": null,
+      "verified": false,
+      "in_review_queue": true,
+      "errors": [
+        "PASS_B_UNAVAILABLE:no_vision_model_configured"
+      ],
+      "disagreements": []
+    },
+    {
+      "invoice_id": "INV-PDF-002",
+      "is_image_only": false,
+      "pass_a": {
+        "supplier": "Deccan Spice & Grain Co",
+        "supplier_gstin": "29AABCD5678G1Z3",
+        "buyer_gstin": "29AAACK8888M1Z4",
+        "brand": "Kaveri Botanics",
+        "invoice_no": "PDF/2026/002",
+        "date": "2026-11-07",
+        "po_no": "PO-PDF-002",
+        "lines": [
+          {
+            "sku": "SKU-103",
+            "description": "Roasted Almond Butter 250g",
+            "pack_size": 1,
+            "qty": "52",
+            "unit": "pcs",
+            "unit_price": "340.00",
+            "gst_rate": "12.00",
+            "line_total": "17680.00"
+          },
+          {
+            "sku": "SKU-104",
+            "description": "Himalayan Pink Salt 1kg",
+            "pack_size": 1,
+            "qty": "42",
+            "unit": "pcs",
+            "unit_price": "85.00",
+            "gst_rate": "5.00",
+            "line_total": "3570.00"
+          }
+        ],
+        "freight": "350.00",
+        "cgst": "1150.05",
+        "sgst": "1150.05",
+        "igst": "0.00",
+        "subtotal": "21250.00",
+        "total": "23900.10",
+        "snippets": {
+          "supplier": "TAX INVOICE (SYNTHETIC) - Deccan Spice & Grain Co",
+          "supplier_gstin": "Supplier GSTIN: 29AABCD5678G1Z3",
+          "invoice_no": "Invoice No: PDF/2026/002",
+          "date": "Date: 07/11/2026   |",
+          "po_no": "PO No: PO-PDF-002",
+          "subtotal": "Subtotal: 21250.00",
+          "total": "Grand Total (INR): 23900.10"
+        }
+      },
+      "pass_b": null,
+      "verified": false,
+      "in_review_queue": true,
+      "errors": [
+        "PASS_B_UNAVAILABLE:no_vision_model_configured"
+      ],
+      "disagreements": []
+    },
+    {
+      "invoice_id": "INV-PDF-003",
+      "is_image_only": false,
+      "pass_a": {
+        "supplier": "Indus Packaging Works",
+        "supplier_gstin": "07AABCI4321H1Z8",
+        "buyer_gstin": "07AAACS7777P1Z1",
+        "brand": "Solis Homecare",
+        "invoice_no": "PDF/2026/003",
+        "date": "2026-11-08",
+        "po_no": "PO-PDF-003",
+        "lines": [
+          {
+            "sku": "SKU-104",
+            "description": "Himalayan Pink Salt 1kg",
+            "pack_size": 1,
+            "qty": "48",
+            "unit": "pcs",
+            "unit_price": "85.00",
+            "gst_rate": "5.00",
+            "line_total": "4080.00"
+          },
+          {
+            "sku": "SKU-105",
+            "description": "Bamboo Dish Scrub Pack",
+            "pack_size": 1,
+            "qty": "24",
+            "unit": "pcs",
+            "unit_price": "60.00",
+            "gst_rate": "18.00",
+            "line_total": "1440.00"
+          }
+        ],
+        "freight": "0.00",
+        "cgst": "231.60",
+        "sgst": "231.60",
+        "igst": "0.00",
+        "subtotal": "5520.00",
+        "total": "5983.20",
+        "snippets": {
+          "supplier": "TAX INVOICE (SYNTHETIC) - Indus Packaging Works",
+          "supplier_gstin": "Supplier GSTIN: 07AABCI4321H1Z8",
+          "invoice_no": "Invoice No: PDF/2026/003",
+          "date": "Date: 08-Nov-2026   |",
+          "po_no": "PO No: PO-PDF-003",
+          "subtotal": "Subtotal: 5520.00",
+          "total": "Grand Total (INR): 5983.20"
+        }
+      },
+      "pass_b": null,
+      "verified": false,
+      "in_review_queue": true,
+      "errors": [
+        "PASS_B_UNAVAILABLE:no_vision_model_configured"
+      ],
+      "disagreements": []
+    },
+    {
+      "invoice_id": "INV-PDF-004",
+      "is_image_only": false,
+      "pass_a": {
+        "supplier": "Saffron Ridge Exports",
+        "supplier_gstin": "27AABCS9876J1Z1",
+        "buyer_gstin": "24AAACN6666Q1Z9",
+        "brand": "Noor Pantry",
+        "invoice_no": "PDF/2026/004",
+        "date": "2026-11-09",
+        "po_no": "PO-PDF-004",
+        "lines": [
+          {
+            "sku": "SKU-105",
+            "description": "Bamboo Dish Scrub Pack",
+            "pack_size": 1,
+            "qty": "41",
+            "unit": "pcs",
+            "unit_price": "60.00",
+            "gst_rate": "18.00",
+            "line_total": "2460.00"
+          },
+          {
+            "sku": "SKU-106",
+            "description": "Herbal Vetiver Mist 200ml",
+            "pack_size": 1,
+            "qty": "54",
+            "unit": "pcs",
+            "unit_price": "195.00",
+            "gst_rate": "18.00",
+            "line_total": "10530.00"
+          },
+          {
+            "sku": "SKU-101",
+            "description": "Organic Oat Milk 1L",
+            "pack_size": 1,
+            "qty": "60",
+            "unit": "pcs",
+            "unit_price": "100.00",
+            "gst_rate": "12.00",
+            "line_total": "6000.00"
+          }
+        ],
+        "freight": "350.00",
+        "cgst": "0.00",
+        "sgst": "0.00",
+        "igst": "3058.20",
+        "subtotal": "18990.00",
+        "total": "22398.20",
+        "snippets": {
+          "supplier": "TAX INVOICE (SYNTHETIC) - Saffron Ridge Exports",
+          "supplier_gstin": "Supplier GSTIN: 27AABCS9876J1Z1",
+          "invoice_no": "Invoice No: PDF/2026/004",
+          "date": "Date: Nov 09, 2026   |",
+          "po_no": "PO No: PO-PDF-004",
+          "subtotal": "Subtotal: 18990.00",
+          "total": "Grand Total (INR): 22398.20"
+        }
+      },
+      "pass_b": null,
+      "verified": false,
+      "in_review_queue": true,
+      "errors": [
+        "PASS_B_UNAVAILABLE:no_vision_model_configured"
+      ],
+      "disagreements": []
+    },
+    {
+      "invoice_id": "INV-PDF-005",
+      "is_image_only": false,
+      "pass_a": {
+        "supplier": "GreenField Distributors Pvt Ltd",
+        "supplier_gstin": "27AABCG1234F1Z5",
+        "buyer_gstin": "27AAACV9999K1Z2",
+        "brand": "Vanaura Foods",
+        "invoice_no": "PDF/2026/005",
+        "date": "2026-11-10",
+        "po_no": "PO-PDF-005",
+        "lines": [
+          {
+            "sku": "SKU-106",
+            "description": "Herbal Vetiver Mist 200ml",
+            "pack_size": 1,
+            "qty": "31",
+            "unit": "pcs",
+            "unit_price": "195.00",
+            "gst_rate": "18.00",
+            "line_total": "6045.00"
+          },
+          {
+            "sku": "SKU-101",
+            "description": "Organic Oat Milk 1L",
+            "pack_size": 1,
+            "qty": "38",
+            "unit": "pcs",
+            "unit_price": "100.00",
+            "gst_rate": "12.00",
+            "line_total": "3800.00"
+          }
+        ],
+        "freight": "0.00",
+        "cgst": "772.05",
+        "sgst": "772.05",
+        "igst": "0.00",
+        "subtotal": "9845.00",
+        "total": "11389.10",
+        "snippets": {
+          "supplier": "TAX INVOICE (SYNTHETIC) - GreenField Distributors Pvt Ltd",
+          "supplier_gstin": "Supplier GSTIN: 27AABCG1234F1Z5",
+          "invoice_no": "Invoice No: PDF/2026/005",
+          "date": "Date: 2026-11-10   |",
+          "po_no": "PO No: PO-PDF-005",
+          "subtotal": "Subtotal: 9845.00",
+          "total": "Grand Total (INR): 11389.10"
+        }
+      },
+      "pass_b": null,
+      "verified": false,
+      "in_review_queue": true,
+      "errors": [
+        "PASS_B_UNAVAILABLE:no_vision_model_configured"
+      ],
+      "disagreements": []
+    },
+    {
+      "invoice_id": "INV-PDF-006",
+      "is_image_only": false,
+      "pass_a": {
+        "supplier": "Deccan Spice & Grain Co",
+        "supplier_gstin": "29AABCD5678G1Z3",
+        "buyer_gstin": "29AAACK8888M1Z4",
+        "brand": "Kaveri Botanics",
+        "invoice_no": "PDF/2026/006",
+        "date": "2026-11-11",
+        "po_no": "PO-PDF-006",
+        "lines": [
+          {
+            "sku": "SKU-101",
+            "description": "Organic Oat Milk 1L",
+            "pack_size": 1,
+            "qty": "26",
+            "unit": "pcs",
+            "unit_price": "100.00",
+            "gst_rate": "12.00",
+            "line_total": "2600.00"
+          },
+          {
+            "sku": "SKU-102",
+            "description": "Cold Pressed Sesame Oil 500ml",
+            "pack_size": 1,
+            "qty": "22",
+            "unit": "pcs",
+            "unit_price": "220.00",
+            "gst_rate": "5.00",
+            "line_total": "4840.00"
+          }
+        ],
+        "freight": "350.00",
+        "cgst": "277.00",
+        "sgst": "277.00",
+        "igst": "0.00",
+        "subtotal": "7440.00",
+        "total": "8344.00",
+        "snippets": {
+          "supplier": "TAX INVOICE (SYNTHETIC) - Deccan Spice & Grain Co",
+          "supplier_gstin": "Supplier GSTIN: 29AABCD5678G1Z3",
+          "invoice_no": "Invoice No: PDF/2026/006",
+          "date": "Date: 11/11/2026   |",
+          "po_no": "PO No: PO-PDF-006",
+          "subtotal": "Subtotal: 7440.00",
+          "total": "Grand Total (INR): 8344.00"
+        }
+      },
+      "pass_b": null,
+      "verified": false,
+      "in_review_queue": true,
+      "errors": [
+        "PASS_B_UNAVAILABLE:no_vision_model_configured"
+      ],
+      "disagreements": []
+    },
+    {
+      "invoice_id": "INV-PDF-007",
+      "is_image_only": false,
+      "pass_a": {
+        "supplier": "Indus Packaging Works",
+        "supplier_gstin": "07AABCI4321H1Z8",
+        "buyer_gstin": "07AAACS7777P1Z1",
+        "brand": "Solis Homecare",
+        "invoice_no": "PDF/2026/007",
+        "date": "2026-11-12",
+        "po_no": "PO-PDF-007",
+        "lines": [
+          {
+            "sku": "SKU-102",
+            "description": "Cold Pressed Sesame Oil 500ml",
+            "pack_size": 1,
+            "qty": "15",
+            "unit": "pcs",
+            "unit_price": "220.00",
+            "gst_rate": "5.00",
+            "line_total": "3300.00"
+          },
+          {
+            "sku": "SKU-103",
+            "description": "Roasted Almond Butter 250g",
+            "pack_size": 1,
+            "qty": "38",
+            "unit": "pcs",
+            "unit_price": "340.00",
+            "gst_rate": "12.00",
+            "line_total": "12920.00"
+          }
+        ],
+        "freight": "0.00",
+        "cgst": "857.70",
+        "sgst": "857.70",
+        "igst": "0.00",
+        "subtotal": "16220.00",
+        "total": "17935.40",
+        "snippets": {
+          "supplier": "TAX INVOICE (SYNTHETIC) - Indus Packaging Works",
+          "supplier_gstin": "Supplier GSTIN: 07AABCI4321H1Z8",
+          "invoice_no": "Invoice No: PDF/2026/007",
+          "date": "Date: 12-Nov-2026   |",
+          "po_no": "PO No: PO-PDF-007",
+          "subtotal": "Subtotal: 16220.00",
+          "total": "Grand Total (INR): 17935.40"
+        }
+      },
+      "pass_b": null,
+      "verified": false,
+      "in_review_queue": true,
+      "errors": [
+        "PASS_B_UNAVAILABLE:no_vision_model_configured"
+      ],
+      "disagreements": []
+    },
+    {
+      "invoice_id": "INV-PDF-008",
+      "is_image_only": false,
+      "pass_a": {
+        "supplier": "Saffron Ridge Exports",
+        "supplier_gstin": "27AABCS9876J1Z1",
+        "buyer_gstin": "24AAACN6666Q1Z9",
+        "brand": "Noor Pantry",
+        "invoice_no": "PDF/2026/008",
+        "date": "2026-11-13",
+        "po_no": "PO-PDF-008",
+        "lines": [
+          {
+            "sku": "SKU-103",
+            "description": "Roasted Almond Butter 250g",
+            "pack_size": 1,
+            "qty": "33",
+            "unit": "pcs",
+            "unit_price": "340.00",
+            "gst_rate": "12.00",
+            "line_total": "11220.00"
+          },
+          {
+            "sku": "SKU-104",
+            "description": "Himalayan Pink Salt 1kg",
+            "pack_size": 1,
+            "qty": "22",
+            "unit": "pcs",
+            "unit_price": "85.00",
+            "gst_rate": "5.00",
+            "line_total": "1870.00"
+          },
+          {
+            "sku": "SKU-105",
+            "description": "Bamboo Dish Scrub Pack",
+            "pack_size": 1,
+            "qty": "40",
+            "unit": "pcs",
+            "unit_price": "60.00",
+            "gst_rate": "18.00",
+            "line_total": "2400.00"
+          },
+          {
+            "sku": "SKU-106",
+            "description": "Herbal Vetiver Mist 200ml",
+            "pack_size": 1,
+            "qty": "60",
+            "unit": "pcs",
+            "unit_price": "195.00",
+            "gst_rate": "18.00",
+            "line_total": "11700.00"
+          }
+        ],
+        "freight": "350.00",
+        "cgst": "0.00",
+        "sgst": "0.00",
+        "igst": "3977.90",
+        "subtotal": "27190.00",
+        "total": "31517.90",
+        "snippets": {
+          "supplier": "TAX INVOICE (SYNTHETIC) - Saffron Ridge Exports",
+          "supplier_gstin": "Supplier GSTIN: 27AABCS9876J1Z1",
+          "invoice_no": "Invoice No: PDF/2026/008",
+          "date": "Date: Nov 13, 2026   |",
+          "po_no": "PO No: PO-PDF-008",
+          "subtotal": "Subtotal: 27190.00",
+          "total": "Grand Total (INR): 31517.90"
+        }
+      },
+      "pass_b": null,
+      "verified": false,
+      "in_review_queue": true,
+      "errors": [
+        "PASS_B_UNAVAILABLE:no_vision_model_configured"
+      ],
+      "disagreements": []
+    },
+    {
+      "invoice_id": "INV-PDF-009",
+      "is_image_only": false,
+      "pass_a": {
+        "supplier": "GreenField Distributors Pvt Ltd",
+        "supplier_gstin": "27AABCG1234F1Z5",
+        "buyer_gstin": "27AAACV9999K1Z2",
+        "brand": "Vanaura Foods",
+        "invoice_no": "PDF/2026/009",
+        "date": "2026-11-14",
+        "po_no": "PO-PDF-009",
+        "lines": [
+          {
+            "sku": "SKU-104",
+            "description": "Himalayan Pink Salt 1kg",
+            "pack_size": 1,
+            "qty": "25",
+            "unit": "pcs",
+            "unit_price": "85.00",
+            "gst_rate": "5.00",
+            "line_total": "2125.00"
+          },
+          {
+            "sku": "SKU-105",
+            "description": "Bamboo Dish Scrub Pack",
+            "pack_size": 1,
+            "qty": "50",
+            "unit": "pcs",
+            "unit_price": "60.00",
+            "gst_rate": "18.00",
+            "line_total": "3000.00"
+          },
+          {
+            "sku": "SKU-106",
+            "description": "Herbal Vetiver Mist 200ml",
+            "pack_size": 1,
+            "qty": "60",
+            "unit": "pcs",
+            "unit_price": "195.00",
+            "gst_rate": "18.00",
+            "line_total": "11700.00"
+          }
+        ],
+        "freight": "0.00",
+        "cgst": "1376.12",
+        "sgst": "1376.13",
+        "igst": "0.00",
+        "subtotal": "16825.00",
+        "total": "19577.25",
+        "snippets": {
+          "supplier": "TAX INVOICE (SYNTHETIC) - GreenField Distributors Pvt Ltd",
+          "supplier_gstin": "Supplier GSTIN: 27AABCG1234F1Z5",
+          "invoice_no": "Invoice No: PDF/2026/009",
+          "date": "Date: 2026-11-14   |",
+          "po_no": "PO No: PO-PDF-009",
+          "subtotal": "Subtotal: 16825.00",
+          "total": "Grand Total (INR): 19577.25"
+        }
+      },
+      "pass_b": null,
+      "verified": false,
+      "in_review_queue": true,
+      "errors": [
+        "PASS_B_UNAVAILABLE:no_vision_model_configured"
+      ],
+      "disagreements": []
+    },
+    {
+      "invoice_id": "INV-PDF-010",
+      "is_image_only": false,
+      "pass_a": {
+        "supplier": "Deccan Spice & Grain Co",
+        "supplier_gstin": "29AABCD5678G1Z3",
+        "buyer_gstin": "29AAACK8888M1Z4",
+        "brand": "Kaveri Botanics",
+        "invoice_no": "PDF/2026/010",
+        "date": "2026-11-15",
+        "po_no": "PO-PDF-010",
+        "lines": [
+          {
+            "sku": "SKU-105",
+            "description": "Bamboo Dish Scrub Pack",
+            "pack_size": 1,
+            "qty": "35",
+            "unit": "pcs",
+            "unit_price": "60.00",
+            "gst_rate": "18.00",
+            "line_total": "2100.00"
+          },
+          {
+            "sku": "SKU-106",
+            "description": "Herbal Vetiver Mist 200ml",
+            "pack_size": 1,
+            "qty": "37",
+            "unit": "pcs",
+            "unit_price": "195.00",
+            "gst_rate": "18.00",
+            "line_total": "7215.00"
+          },
+          {
+            "sku": "SKU-101",
+            "description": "Organic Oat Milk 1L",
+            "pack_size": 1,
+            "qty": "23",
+            "unit": "pcs",
+            "unit_price": "100.00",
+            "gst_rate": "12.00",
+            "line_total": "2300.00"
+          },
+          {
+            "sku": "SKU-102",
+            "description": "Cold Pressed Sesame Oil 500ml",
+            "pack_size": 1,
+            "qty": "14",
+            "unit": "pcs",
+            "unit_price": "220.00",
+            "gst_rate": "5.00",
+            "line_total": "3080.00"
+          },
+          {
+            "sku": "SKU-103",
+            "description": "Roasted Almond Butter 250g",
+            "pack_size": 1,
+            "qty": "37",
+            "unit": "pcs",
+            "unit_price": "340.00",
+            "gst_rate": "12.00",
+            "line_total": "12580.00"
+          },
+          {
+            "sku": "SKU-104",
+            "description": "Himalayan Pink Salt 1kg",
+            "pack_size": 1,
+            "qty": "39",
+            "unit": "pcs",
+            "unit_price": "85.00",
+            "gst_rate": "5.00",
+            "line_total": "3315.00"
+          },
+          {
+            "sku": "SKU-105",
+            "description": "Bamboo Dish Scrub Pack",
+            "pack_size": 1,
+            "qty": "29",
+            "unit": "pcs",
+            "unit_price": "60.00",
+            "gst_rate": "18.00",
+            "line_total": "1740.00"
+          },
+          {
+            "sku": "SKU-106",
+            "description": "Herbal Vetiver Mist 200ml",
+            "pack_size": 1,
+            "qty": "23",
+            "unit": "pcs",
+            "unit_price": "195.00",
+            "gst_rate": "18.00",
+            "line_total": "4485.00"
+          }
+        ],
+        "freight": "350.00",
+        "cgst": "2451.28",
+        "sgst": "2451.27",
+        "igst": "0.00",
+        "subtotal": "36815.00",
+        "total": "42067.55",
+        "snippets": {
+          "supplier": "TAX INVOICE (SYNTHETIC) - Deccan Spice & Grain Co",
+          "supplier_gstin": "Supplier GSTIN: 29AABCD5678G1Z3",
+          "invoice_no": "Invoice No: PDF/2026/010",
+          "date": "Date: 15/11/2026   |",
+          "po_no": "PO No: PO-PDF-010",
+          "subtotal": "Subtotal: 36815.00",
+          "total": "Grand Total (INR): 42067.55"
+        }
+      },
+      "pass_b": null,
+      "verified": false,
+      "in_review_queue": true,
+      "errors": [
+        "PASS_B_UNAVAILABLE:no_vision_model_configured"
+      ],
+      "disagreements": []
+    },
+    {
+      "invoice_id": "INV-PDF-011",
+      "is_image_only": false,
+      "pass_a": {
+        "supplier": "Indus Packaging Works",
+        "supplier_gstin": "07AABCI4321H1Z8",
+        "buyer_gstin": "07AAACS7777P1Z1",
+        "brand": "Solis Homecare",
+        "invoice_no": "PDF/2026/011",
+        "date": "2026-11-16",
+        "po_no": "PO-PDF-011",
+        "lines": [
+          {
+            "sku": "SKU-106",
+            "description": "Herbal Vetiver Mist 200ml",
+            "pack_size": 1,
+            "qty": "51",
+            "unit": "pcs",
+            "unit_price": "195.00",
+            "gst_rate": "18.00",
+            "line_total": "9945.00"
+          },
+          {
+            "sku": "SKU-101",
+            "description": "Organic Oat Milk 1L",
+            "pack_size": 1,
+            "qty": "49",
+            "unit": "pcs",
+            "unit_price": "100.00",
+            "gst_rate": "12.00",
+            "line_total": "4900.00"
+          }
+        ],
+        "freight": "0.00",
+        "cgst": "1189.05",
+        "sgst": "1189.05",
+        "igst": "0.00",
+        "subtotal": "14845.00",
+        "total": "17223.10",
+        "snippets": {
+          "supplier": "TAX INVOICE (SYNTHETIC) - Indus Packaging Works",
+          "supplier_gstin": "Supplier GSTIN: 07AABCI4321H1Z8",
+          "invoice_no": "Invoice No: PDF/2026/011",
+          "date": "Date: 16-Nov-2026   |",
+          "po_no": "PO No: PO-PDF-011",
+          "subtotal": "Subtotal: 14845.00",
+          "total": "Grand Total (INR): 17223.10"
+        }
+      },
+      "pass_b": null,
+      "verified": false,
+      "in_review_queue": true,
+      "errors": [
+        "PASS_B_UNAVAILABLE:no_vision_model_configured"
+      ],
+      "disagreements": []
+    },
+    {
+      "invoice_id": "INV-PDF-012",
+      "is_image_only": false,
+      "pass_a": {
+        "supplier": "Saffron Ridge Exports",
+        "supplier_gstin": "27AABCS9876J1Z1",
+        "buyer_gstin": "24AAACN6666Q1Z9",
+        "brand": "Noor Pantry",
+        "invoice_no": "PDF/2026/012",
+        "date": "2026-11-17",
+        "po_no": "PO-PDF-012",
+        "lines": [
+          {
+            "sku": "SKU-101",
+            "description": "Organic Oat Milk 1L",
+            "pack_size": 1,
+            "qty": "31",
+            "unit": "pcs",
+            "unit_price": "100.00",
+            "gst_rate": "12.00",
+            "line_total": "3100.00"
+          },
+          {
+            "sku": "SKU-102",
+            "description": "Cold Pressed Sesame Oil 500ml",
+            "pack_size": 1,
+            "qty": "52",
+            "unit": "pcs",
+            "unit_price": "220.00",
+            "gst_rate": "5.00",
+            "line_total": "11440.00"
+          },
+          {
+            "sku": "SKU-103",
+            "description": "Roasted Almond Butter 250g",
+            "pack_size": 1,
+            "qty": "27",
+            "unit": "pcs",
+            "unit_price": "340.00",
+            "gst_rate": "12.00",
+            "line_total": "9180.00"
+          },
+          {
+            "sku": "SKU-104",
+            "description": "Himalayan Pink Salt 1kg",
+            "pack_size": 1,
+            "qty": "35",
+            "unit": "pcs",
+            "unit_price": "85.00",
+            "gst_rate": "5.00",
+            "line_total": "2975.00"
+          }
+        ],
+        "freight": "350.00",
+        "cgst": "0.00",
+        "sgst": "0.00",
+        "igst": "2194.35",
+        "subtotal": "26695.00",
+        "total": "29239.35",
+        "snippets": {
+          "supplier": "TAX INVOICE (SYNTHETIC) - Saffron Ridge Exports",
+          "supplier_gstin": "Supplier GSTIN: 27AABCS9876J1Z1",
+          "invoice_no": "Invoice No: PDF/2026/012",
+          "date": "Date: Nov 17, 2026   |",
+          "po_no": "PO No: PO-PDF-012",
+          "subtotal": "Subtotal: 26695.00",
+          "total": "Grand Total (INR): 29239.35"
+        }
+      },
+      "pass_b": null,
+      "verified": false,
+      "in_review_queue": true,
+      "errors": [
+        "PASS_B_UNAVAILABLE:no_vision_model_configured"
+      ],
+      "disagreements": []
+    },
+    {
+      "invoice_id": "INV-PDF-013",
+      "is_image_only": false,
+      "pass_a": {
+        "supplier": "GreenField Distributors Pvt Ltd",
+        "supplier_gstin": "27AABCG1234F1Z5",
+        "buyer_gstin": "27AAACV9999K1Z2",
+        "brand": "Vanaura Foods",
+        "invoice_no": "PDF/2026/013",
+        "date": "2026-11-18",
+        "po_no": "PO-PDF-013",
+        "lines": [
+          {
+            "sku": "SKU-102",
+            "description": "Cold Pressed Sesame Oil 500ml",
+            "pack_size": 1,
+            "qty": "24",
+            "unit": "pcs",
+            "unit_price": "220.00",
+            "gst_rate": "5.00",
+            "line_total": "5280.00"
+          },
+          {
+            "sku": "SKU-103",
+            "description": "Roasted Almond Butter 250g",
+            "pack_size": 1,
+            "qty": "37",
+            "unit": "pcs",
+            "unit_price": "340.00",
+            "gst_rate": "12.00",
+            "line_total": "12580.00"
+          },
+          {
+            "sku": "SKU-104",
+            "description": "Himalayan Pink Salt 1kg",
+            "pack_size": 1,
+            "qty": "14",
+            "unit": "pcs",
+            "unit_price": "85.00",
+            "gst_rate": "5.00",
+            "line_total": "1190.00"
+          }
+        ],
+        "freight": "0.00",
+        "cgst": "916.55",
+        "sgst": "916.55",
+        "igst": "0.00",
+        "subtotal": "19050.00",
+        "total": "20883.10",
+        "snippets": {
+          "supplier": "TAX INVOICE (SYNTHETIC) - GreenField Distributors Pvt Ltd",
+          "supplier_gstin": "Supplier GSTIN: 27AABCG1234F1Z5",
+          "invoice_no": "Invoice No: PDF/2026/013",
+          "date": "Date: 2026-11-18   |",
+          "po_no": "PO No: PO-PDF-013",
+          "subtotal": "Subtotal: 19050.00",
+          "total": "Grand Total (INR): 20883.10"
+        }
+      },
+      "pass_b": null,
+      "verified": false,
+      "in_review_queue": true,
+      "errors": [
+        "PASS_B_UNAVAILABLE:no_vision_model_configured"
+      ],
+      "disagreements": []
+    },
+    {
+      "invoice_id": "INV-PDF-014",
+      "is_image_only": false,
+      "pass_a": {
+        "supplier": "Deccan Spice & Grain Co",
+        "supplier_gstin": "29AABCD5678G1Z3",
+        "buyer_gstin": "29AAACK8888M1Z4",
+        "brand": "Kaveri Botanics",
+        "invoice_no": "PDF/2026/014",
+        "date": "2026-11-19",
+        "po_no": "PO-PDF-014",
+        "lines": [
+          {
+            "sku": "SKU-103",
+            "description": "Roasted Almond Butter 250g",
+            "pack_size": 1,
+            "qty": "57",
+            "unit": "pcs",
+            "unit_price": "340.00",
+            "gst_rate": "12.00",
+            "line_total": "19380.00"
+          },
+          {
+            "sku": "SKU-104",
+            "description": "Himalayan Pink Salt 1kg",
+            "pack_size": 1,
+            "qty": "52",
+            "unit": "pcs",
+            "unit_price": "85.00",
+            "gst_rate": "5.00",
+            "line_total": "4420.00"
+          },
+          {
+            "sku": "SKU-105",
+            "description": "Bamboo Dish Scrub Pack",
+            "pack_size": 1,
+            "qty": "36",
+            "unit": "pcs",
+            "unit_price": "60.00",
+            "gst_rate": "18.00",
+            "line_total": "2160.00"
+          }
+        ],
+        "freight": "350.00",
+        "cgst": "1467.70",
+        "sgst": "1467.70",
+        "igst": "0.00",
+        "subtotal": "25960.00",
+        "total": "29245.40",
+        "snippets": {
+          "supplier": "TAX INVOICE (SYNTHETIC) - Deccan Spice & Grain Co",
+          "supplier_gstin": "Supplier GSTIN: 29AABCD5678G1Z3",
+          "invoice_no": "Invoice No: PDF/2026/014",
+          "date": "Date: 19/11/2026   |",
+          "po_no": "PO No: PO-PDF-014",
+          "subtotal": "Subtotal: 25960.00",
+          "total": "Grand Total (INR): 29245.40"
+        }
+      },
+      "pass_b": null,
+      "verified": false,
+      "in_review_queue": true,
+      "errors": [
+        "PASS_B_UNAVAILABLE:no_vision_model_configured"
+      ],
+      "disagreements": []
+    },
+    {
+      "invoice_id": "INV-PDF-015",
+      "is_image_only": false,
+      "pass_a": {
+        "supplier": "Indus Packaging Works",
+        "supplier_gstin": "07AABCI4321H1Z8",
+        "buyer_gstin": "07AAACS7777P1Z1",
+        "brand": "Solis Homecare",
+        "invoice_no": "PDF/2026/015",
+        "date": "2026-11-20",
+        "po_no": "PO-PDF-015",
+        "lines": [
+          {
+            "sku": "SKU-104",
+            "description": "Himalayan Pink Salt 1kg",
+            "pack_size": 1,
+            "qty": "39",
+            "unit": "pcs",
+            "unit_price": "85.00",
+            "gst_rate": "5.00",
+            "line_total": "3315.00"
+          },
+          {
+            "sku": "SKU-105",
+            "description": "Bamboo Dish Scrub Pack",
+            "pack_size": 1,
+            "qty": "23",
+            "unit": "pcs",
+            "unit_price": "60.00",
+            "gst_rate": "18.00",
+            "line_total": "1380.00"
+          }
+        ],
+        "freight": "0.00",
+        "cgst": "207.08",
+        "sgst": "207.07",
+        "igst": "0.00",
+        "subtotal": "4695.00",
+        "total": "5109.15",
+        "snippets": {
+          "supplier": "TAX INVOICE (SYNTHETIC) - Indus Packaging Works",
+          "supplier_gstin": "Supplier GSTIN: 07AABCI4321H1Z8",
+          "invoice_no": "Invoice No: PDF/2026/015",
+          "date": "Date: 20-Nov-2026   |",
+          "po_no": "PO No: PO-PDF-015",
+          "subtotal": "Subtotal: 4695.00",
+          "total": "Grand Total (INR): 5109.15"
+        }
+      },
+      "pass_b": null,
+      "verified": false,
+      "in_review_queue": true,
+      "errors": [
+        "PASS_B_UNAVAILABLE:no_vision_model_configured"
+      ],
+      "disagreements": []
+    },
+    {
+      "invoice_id": "INV-PDF-016",
+      "is_image_only": false,
+      "pass_a": {
+        "supplier": "Saffron Ridge Exports",
+        "supplier_gstin": "27AABCS9876J1Z1",
+        "buyer_gstin": "24AAACN6666Q1Z9",
+        "brand": "Noor Pantry",
+        "invoice_no": "PDF/2026/016",
+        "date": "2026-11-21",
+        "po_no": "PO-PDF-016",
+        "lines": [
+          {
+            "sku": "SKU-105",
+            "description": "Bamboo Dish Scrub Pack",
+            "pack_size": 1,
+            "qty": "16",
+            "unit": "pcs",
+            "unit_price": "60.00",
+            "gst_rate": "18.00",
+            "line_total": "960.00"
+          },
+          {
+            "sku": "SKU-106",
+            "description": "Herbal Vetiver Mist 200ml",
+            "pack_size": 1,
+            "qty": "32",
+            "unit": "pcs",
+            "unit_price": "195.00",
+            "gst_rate": "18.00",
+            "line_total": "6240.00"
+          },
+          {
+            "sku": "SKU-101",
+            "description": "Organic Oat Milk 1L",
+            "pack_size": 1,
+            "qty": "60",
+            "unit": "pcs",
+            "unit_price": "100.00",
+            "gst_rate": "12.00",
+            "line_total": "6000.00"
+          },
+          {
+            "sku": "SKU-102",
+            "description": "Cold Pressed Sesame Oil 500ml",
+            "pack_size": 1,
+            "qty": "11",
+            "unit": "pcs",
+            "unit_price": "220.00",
+            "gst_rate": "5.00",
+            "line_total": "2420.00"
+          }
+        ],
+        "freight": "350.00",
+        "cgst": "0.00",
+        "sgst": "0.00",
+        "igst": "2137.00",
+        "subtotal": "15620.00",
+        "total": "18107.00",
+        "snippets": {
+          "supplier": "TAX INVOICE (SYNTHETIC) - Saffron Ridge Exports",
+          "supplier_gstin": "Supplier GSTIN: 27AABCS9876J1Z1",
+          "invoice_no": "Invoice No: PDF/2026/016",
+          "date": "Date: Nov 21, 2026   |",
+          "po_no": "PO No: PO-PDF-016",
+          "subtotal": "Subtotal: 15620.00",
+          "total": "Grand Total (INR): 18107.00"
+        }
+      },
+      "pass_b": null,
+      "verified": false,
+      "in_review_queue": true,
+      "errors": [
+        "PASS_B_UNAVAILABLE:no_vision_model_configured"
+      ],
+      "disagreements": []
+    },
+    {
+      "invoice_id": "INV-PDF-017",
+      "is_image_only": true,
+      "pass_a": null,
+      "pass_b": null,
+      "verified": false,
+      "in_review_queue": true,
+      "errors": [
+        "PASS_A_OCR_ERROR:OCR unavailable: pytesseract is not installed",
+        "PASS_B_UNAVAILABLE:no_vision_model_configured"
+      ],
+      "disagreements": []
+    },
+    {
+      "invoice_id": "INV-PDF-018",
+      "is_image_only": true,
+      "pass_a": null,
+      "pass_b": null,
+      "verified": false,
+      "in_review_queue": true,
+      "errors": [
+        "PASS_A_OCR_ERROR:OCR unavailable: pytesseract is not installed",
+        "PASS_B_UNAVAILABLE:no_vision_model_configured"
+      ],
+      "disagreements": []
+    },
+    {
+      "invoice_id": "INV-PDF-019",
+      "is_image_only": true,
+      "pass_a": null,
+      "pass_b": null,
+      "verified": false,
+      "in_review_queue": true,
+      "errors": [
+        "PASS_A_OCR_ERROR:OCR unavailable: pytesseract is not installed",
+        "PASS_B_UNAVAILABLE:no_vision_model_configured"
+      ],
+      "disagreements": []
+    },
+    {
+      "invoice_id": "INV-PDF-020",
+      "is_image_only": true,
+      "pass_a": null,
+      "pass_b": null,
+      "verified": false,
+      "in_review_queue": true,
+      "errors": [
+        "PASS_A_OCR_ERROR:OCR unavailable: pytesseract is not installed",
+        "PASS_B_UNAVAILABLE:no_vision_model_configured"
+      ],
+      "disagreements": []
+    }
+  ]
+}

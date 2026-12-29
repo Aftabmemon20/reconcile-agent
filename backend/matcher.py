@@ -52,6 +52,7 @@ class MatchMetadata:
     rule_failed: bool = False
     passes_disagree: bool = False
     sku_margin: Optional[Decimal] = None
+    llm_calls_made: int = 0
     input_tokens: int = 0
     output_tokens: int = 0
     cost_usd: Decimal = Decimal("0.000000")
@@ -108,6 +109,7 @@ def match_v1(
         return MatchMetadata(
             decision=decision,
             rule_failed=parsed.decision != DecisionType.MATCHED,
+            llm_calls_made=1,
             input_tokens=resp.input_tokens,
             output_tokens=resp.output_tokens,
             cost_usd=resp.cost_usd,
@@ -126,6 +128,7 @@ def match_v1(
         return MatchMetadata(
             decision=fallback,
             rule_failed=True,
+            llm_calls_made=1,
             latency_ms=round((time.perf_counter() - start) * 1000, 2),
         )
 
@@ -201,6 +204,7 @@ def match_v2(
 ) -> MatchMetadata:
     """v2: deterministic rules first; LLM only for unresolved SKU mapping and GRN free-text remarks (2 passes)."""
     start = time.perf_counter()
+    llm_calls = 0
     in_tok = 0
     out_tok = 0
     cost = Decimal("0.000000")
@@ -218,6 +222,7 @@ def match_v2(
             for line in invoice.lines:
                 if line.sku not in po_skus:
                     try:
+                        llm_calls += 2
                         mapped, margin, disagree, t_in, t_out, c = _two_pass_sku_map(
                             line.description, line.sku, po, llm_client
                         )
@@ -250,6 +255,7 @@ def match_v2(
                 remarks.append(gl.remarks)
     if remarks and llm_client is not None:
         try:
+            llm_calls += 2
             rem_disagree, t_in, t_out, c = _two_pass_grn_remarks(remarks, llm_client, invoice.id)
             in_tok += t_in
             out_tok += t_out
@@ -273,6 +279,7 @@ def match_v2(
         rule_failed=bool(decision.reason_codes),
         passes_disagree=passes_disagree,
         sku_margin=min_sku_margin,
+        llm_calls_made=llm_calls,
         input_tokens=in_tok,
         output_tokens=out_tok,
         cost_usd=cost,
