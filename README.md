@@ -38,27 +38,28 @@ Example demo case (**120 billed vs 108 received**):
 
 ## Measured Results
 
-Results below come directly from [backend/results/holdout_eval.json](backend/results/holdout_eval.json) (`eval.py --dataset data/holdout --tag holdout --no-v1` on the 300-invoice unseen holdout).
+Results below come directly from [backend/results/holdout_eval.json](backend/results/holdout_eval.json) (`eval.py --dataset data/holdout --tag holdout --v1-limit 60 --no-v2-llm` on the 300-invoice unseen holdout; `v1` ran on a stratified 60-invoice slice using `gemini-3.5-flash-lite`, `v2` ran on all 300).
 
-| Metric | v1 (Single-Call LLM) | v2 (Rules-First + 2-Pass) |
+| Metric | v1 (Single-Call LLM, n=60 slice) | v2 (Rules-First + 2-Pass, n=300) |
 | --- | --- | --- |
-| Sample Size | Not completed (Gemini free-tier `429` RPM limit) | `300` |
-| Decision Accuracy | — | `99.67%` (`299/300`) |
-| 95% Clopper-Pearson Lower Bound | — | `98.43%` (`claims_99_percent: false`) |
-| Bad Payouts Missed | — | `0` (`Rs 0.00`) |
-| Error Capture Rate | — | `100.00%` (`1/1` wrong) |
-| Silent Misses | — | `0` |
-| Review Queue % | — | `66.67%` (`200` invoices; `NEW_SUPPLIER` flagged after first 10) |
-| 2.5% Seeded Audit Sample | — | `2` invoices (`INV-HLD-0192`, `INV-HLD-0023`) |
-| p95 Latency | — | `0.46 ms` |
-| Cost / 300 Invoices | — | `$0.0000` |
+| Sample Size | `60` (stratified slice of `300`) | `300` |
+| Decision Accuracy | `75.00%` (`45/60`) | `99.67%` (`299/300`) |
+| 95% Clopper-Pearson Lower Bound | `64.15%` | `98.43%` (`claims_99_percent: false`) |
+| Bad Payouts Missed | `5` (`Rs 96,762.49`) | `0` (`Rs 0.00`) |
+| Error Capture Rate | `60.00%` (`9/15` wrong) | `100.00%` (`1/1` wrong) |
+| Silent Misses | `6` | `0` |
+| Review Queue % | `43.33%` (`26/60`) | `34.33%` (`103/300`) |
+| 2.5% Seeded Audit Sample | `1` invoice | `5` invoices |
+| p95 Latency | `13,964.73 ms` | `0.42 ms` |
+| LLM Calls Made | `60` | `0` |
+| Cost / 300 Invoices | `$0.1219` | `$0.0000` |
 
 > **Public Demo Note:** Public demo serves precomputed outputs from `eval.py` (synthetic data); full runnable LLM pipeline is in the repo.
 
 ## What Failed / Open Gaps
 
-- **1 holdout failure (`299/300`):** 1 `HOLD_PAYMENT` invoice was classified as `NEEDS_REVIEW` (`AMBIGUOUS_SKU_OR_PACK_SIZE`) — it was still captured in the review queue (`error_capture_rate: 1.0`, `0` bad payouts missed). Because the 95% Clopper-Pearson lower bound is `98.43%` (`< 99.0%`), we do **not** claim 99%.
-- **`v1` baseline on 300 holdout:** Gemini free-tier rate limits (`HTTP 429 Too Many Requests`) prevented completing all 300 sequential `v1` calls in one run.
+- **`v1` baseline (`45/60` = `75.00%`):** Missed `5` bad payouts totaling `Rs 96,762.49` with `6` silent misses (`60%` error capture), failing primarily on GST drift/split arithmetic, delivery-window date checks, and `3` LLM/schema errors.
+- **1 `v2` holdout failure (`299/300` = `99.67%`):** 1 `HOLD_PAYMENT` invoice was classified as `NEEDS_REVIEW` (`AMBIGUOUS_SKU_OR_PACK_SIZE`) — it was still captured in the review queue (`error_capture_rate: 1.0`, `0` bad payouts missed). Because the 95% Clopper-Pearson lower bound is `98.43%` (`< 99.0%`), we do **not** claim 99%.
 - **Image-only PDFs:** Local `tesseract` is not installed in this environment, so the 4 scanned/rotated PDFs trigger `PASS_A_OCR_ERROR` and route safely to the review queue rather than failing silently.
 
 ## Limitations

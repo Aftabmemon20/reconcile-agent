@@ -1,6 +1,124 @@
 {
   "dataset": "data\\holdout",
   "label_tag": "holdout",
+  "v1": {
+    "sample_size": 60,
+    "correct": 45,
+    "decision_accuracy": 0.75,
+    "accuracy_lower_bound_95": 0.6415,
+    "claims_99_percent": false,
+    "bad_payouts_missed_count": 5,
+    "bad_payouts_missed_rupees": "96762.49",
+    "wrong_count": 15,
+    "error_capture_count": 9,
+    "error_capture_rate": 0.6,
+    "silent_misses_count": 6,
+    "silent_miss_ids": [
+      "INV-HLD-0259",
+      "INV-HLD-0260",
+      "INV-HLD-0267",
+      "INV-HLD-0268",
+      "INV-HLD-0270",
+      "INV-HLD-0285"
+    ],
+    "audit_sample_ids": [
+      "INV-HLD-0087"
+    ],
+    "audit_sample_count": 1,
+    "review_queue_count": 26,
+    "review_queue_pct": 43.33,
+    "per_class": {
+      "MATCHED": {
+        "support": 48,
+        "tp": 40,
+        "fp": 6,
+        "fn": 8,
+        "precision": 0.8696,
+        "recall": 0.8333
+      },
+      "HOLD_PAYMENT": {
+        "support": 8,
+        "tp": 2,
+        "fp": 3,
+        "fn": 6,
+        "precision": 0.4,
+        "recall": 0.25
+      },
+      "WAIT_SECOND_GRN": {
+        "support": 0,
+        "tp": 0,
+        "fp": 3,
+        "fn": 0,
+        "precision": 0.0,
+        "recall": 0.0
+      },
+      "NEEDS_REVIEW": {
+        "support": 4,
+        "tp": 3,
+        "fp": 3,
+        "fn": 1,
+        "precision": 0.5,
+        "recall": 0.75
+      }
+    },
+    "p95_latency_ms": 13964.73,
+    "llm_calls_made": 60,
+    "cost_per_300_usd": "0.1219",
+    "per_brand": {
+      "Aurelia Crafts": {
+        "count": 7,
+        "accuracy": 0.8571,
+        "bad_payouts_missed": 1
+      },
+      "Kaveri Botanics": {
+        "count": 6,
+        "accuracy": 0.5,
+        "bad_payouts_missed": 1
+      },
+      "Nakshatra Homeware": {
+        "count": 3,
+        "accuracy": 0.3333,
+        "bad_payouts_missed": 1
+      },
+      "PranaCare Labs": {
+        "count": 4,
+        "accuracy": 0.75,
+        "bad_payouts_missed": 1
+      },
+      "Solstice Apparel": {
+        "count": 11,
+        "accuracy": 1.0,
+        "bad_payouts_missed": 0
+      },
+      "Taruver Agro": {
+        "count": 10,
+        "accuracy": 0.8,
+        "bad_payouts_missed": 0
+      },
+      "Veloce Nutrition": {
+        "count": 15,
+        "accuracy": 0.7333,
+        "bad_payouts_missed": 0
+      },
+      "Zestora Beverages": {
+        "count": 4,
+        "accuracy": 0.5,
+        "bad_payouts_missed": 1
+      }
+    },
+    "failures_by_cause": {
+      "BILLED_TOTAL_GREATER_THAN_ACCEPTED_AND_WINDOW_OPEN": 1,
+      "GST_SPLIT_ERROR": 1,
+      "PARTIAL_RECEIPT_WAIT_GRN": 1,
+      "BILLED_TOTAL_EXCEEDS_ACCEPTED_WINDOW_OPEN": 1,
+      "V1_LLM_OR_SCHEMA_ERROR": 3,
+      "GST_AMOUNT_DRIFT": 1,
+      "SHORT_SHIPMENT_WINDOW_OPEN": 1,
+      "UNKNOWN": 6
+    },
+    "stratified_slice": true,
+    "full_dataset_size": 300
+  },
   "v2": {
     "sample_size": 300,
     "correct": 299,
@@ -58,7 +176,7 @@
         "recall": 1.0
       }
     },
-    "p95_latency_ms": 0.43,
+    "p95_latency_ms": 0.42,
     "llm_calls_made": 0,
     "cost_per_300_usd": "0.0000",
     "per_brand": {

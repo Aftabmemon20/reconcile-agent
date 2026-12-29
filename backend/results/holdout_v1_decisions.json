@@ -1,0 +1,793 @@
+[
+  {
+    "invoice_id": "INV-HLD-0002",
+    "decision": "WAIT_SECOND_GRN",
+    "reason_codes": [
+      "BILLED_TOTAL_GREATER_THAN_ACCEPTED_AND_WINDOW_OPEN"
+    ],
+    "evidence": [
+      {
+        "document": "invoice",
+        "field": "lines[0].qty",
+        "expected": "100",
+        "actual": "60",
+        "snippet": null
+      }
+    ],
+    "money_at_risk": "60480.00",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "DECISION_WAIT_SECOND_GRN",
+      "RULE_FAILED"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0007",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "NEW_SUPPLIER"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0008",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "NEW_SUPPLIER"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0009",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": false,
+    "queue_reasons": []
+  },
+  {
+    "invoice_id": "INV-HLD-0012",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "NEW_SUPPLIER"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0023",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": false,
+    "queue_reasons": []
+  },
+  {
+    "invoice_id": "INV-HLD-0024",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "NEW_SUPPLIER"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0025",
+    "decision": "HOLD_PAYMENT",
+    "reason_codes": [
+      "GST_SPLIT_ERROR"
+    ],
+    "evidence": [
+      {
+        "document": "invoice",
+        "field": "igst",
+        "expected": "0.00",
+        "actual": "1439.10",
+        "snippet": null
+      }
+    ],
+    "money_at_risk": "9434.10",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "DECISION_HOLD_PAYMENT",
+      "RULE_FAILED"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0027",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": false,
+    "queue_reasons": []
+  },
+  {
+    "invoice_id": "INV-HLD-0040",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": false,
+    "queue_reasons": []
+  },
+  {
+    "invoice_id": "INV-HLD-0041",
+    "decision": "WAIT_SECOND_GRN",
+    "reason_codes": [
+      "PARTIAL_RECEIPT_WAIT_GRN"
+    ],
+    "evidence": [
+      {
+        "document": "purchase_order",
+        "field": "lines[SKU-KVR-201].qty",
+        "expected": "145",
+        "actual": "145",
+        "snippet": null
+      },
+      {
+        "document": "grns",
+        "field": "grns[0].lines[SKU-KVR-201].accepted_qty",
+        "expected": "145",
+        "actual": "141",
+        "snippet": null
+      },
+      {
+        "document": "invoice",
+        "field": "lines[SKU-KVR-201].qty",
+        "expected": "141",
+        "actual": "145",
+        "snippet": null
+      }
+    ],
+    "money_at_risk": "33364.50",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "DECISION_WAIT_SECOND_GRN",
+      "RULE_FAILED"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0051",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "HIGH_AMOUNT"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0056",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": false,
+    "queue_reasons": []
+  },
+  {
+    "invoice_id": "INV-HLD-0057",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": false,
+    "queue_reasons": []
+  },
+  {
+    "invoice_id": "INV-HLD-0060",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "NEW_SUPPLIER"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0068",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": false,
+    "queue_reasons": []
+  },
+  {
+    "invoice_id": "INV-HLD-0072",
+    "decision": "WAIT_SECOND_GRN",
+    "reason_codes": [
+      "BILLED_TOTAL_EXCEEDS_ACCEPTED_WINDOW_OPEN"
+    ],
+    "evidence": [
+      {
+        "document": "invoice",
+        "field": "as_of_date",
+        "expected": "<= 2026-10-22",
+        "actual": "2026-10-13",
+        "snippet": null
+      },
+      {
+        "document": "purchase_order",
+        "field": "delivery_window_end",
+        "expected": "2026-10-22",
+        "actual": "2026-10-22",
+        "snippet": null
+      },
+      {
+        "document": "grns",
+        "field": "received_qty",
+        "expected": "33",
+        "actual": "16",
+        "snippet": null
+      }
+    ],
+    "money_at_risk": "70349.25",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "DECISION_WAIT_SECOND_GRN",
+      "RULE_FAILED",
+      "NEW_SUPPLIER"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0087",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": false,
+    "queue_reasons": []
+  },
+  {
+    "invoice_id": "INV-HLD-0088",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": false,
+    "queue_reasons": []
+  },
+  {
+    "invoice_id": "INV-HLD-0089",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": false,
+    "queue_reasons": []
+  },
+  {
+    "invoice_id": "INV-HLD-0092",
+    "decision": "NEEDS_REVIEW",
+    "reason_codes": [
+      "V1_LLM_OR_SCHEMA_ERROR"
+    ],
+    "evidence": [
+      {
+        "document": "INV-HLD-0092",
+        "field": "llm_output",
+        "expected": "valid JSON",
+        "actual": "2 validation errors for V1LLMOutput\nin_review_queue\n  Extra inputs are not permitted [type=extra_forbidden, input_value=False, input_type=bool]\n    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden\nmoney_at_risk\n  Extra inputs are not permitted [type=extra_forbidden, input_value='0.00', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden",
+        "snippet": null
+      }
+    ],
+    "money_at_risk": "50308.20",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "DECISION_NEEDS_REVIEW",
+      "RULE_FAILED"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0098",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": false,
+    "queue_reasons": []
+  },
+  {
+    "invoice_id": "INV-HLD-0108",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "NEW_SUPPLIER"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0109",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": false,
+    "queue_reasons": []
+  },
+  {
+    "invoice_id": "INV-HLD-0115",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": false,
+    "queue_reasons": []
+  },
+  {
+    "invoice_id": "INV-HLD-0130",
+    "decision": "HOLD_PAYMENT",
+    "reason_codes": [
+      "GST_AMOUNT_DRIFT"
+    ],
+    "evidence": [
+      {
+        "document": "invoice",
+        "field": "cgst",
+        "expected": "1201.005",
+        "actual": "1201.01",
+        "snippet": null
+      }
+    ],
+    "money_at_risk": "16946.51",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "DECISION_HOLD_PAYMENT",
+      "RULE_FAILED"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0140",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": false,
+    "queue_reasons": []
+  },
+  {
+    "invoice_id": "INV-HLD-0144",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "NEW_SUPPLIER"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0151",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": false,
+    "queue_reasons": []
+  },
+  {
+    "invoice_id": "INV-HLD-0152",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "HIGH_AMOUNT"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0155",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": false,
+    "queue_reasons": []
+  },
+  {
+    "invoice_id": "INV-HLD-0167",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": false,
+    "queue_reasons": []
+  },
+  {
+    "invoice_id": "INV-HLD-0179",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": false,
+    "queue_reasons": []
+  },
+  {
+    "invoice_id": "INV-HLD-0180",
+    "decision": "NEEDS_REVIEW",
+    "reason_codes": [
+      "V1_LLM_OR_SCHEMA_ERROR"
+    ],
+    "evidence": [
+      {
+        "document": "INV-HLD-0180",
+        "field": "llm_output",
+        "expected": "valid JSON",
+        "actual": "LLM call failed after 3 attempts: HTTP Error 429: Too Many Requests",
+        "snippet": null
+      }
+    ],
+    "money_at_risk": "29734.00",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "DECISION_NEEDS_REVIEW",
+      "RULE_FAILED",
+      "NEW_SUPPLIER"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0184",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": false,
+    "queue_reasons": []
+  },
+  {
+    "invoice_id": "INV-HLD-0187",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": false,
+    "queue_reasons": []
+  },
+  {
+    "invoice_id": "INV-HLD-0190",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": false,
+    "queue_reasons": []
+  },
+  {
+    "invoice_id": "INV-HLD-0195",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": false,
+    "queue_reasons": []
+  },
+  {
+    "invoice_id": "INV-HLD-0196",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": false,
+    "queue_reasons": []
+  },
+  {
+    "invoice_id": "INV-HLD-0207",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": false,
+    "queue_reasons": []
+  },
+  {
+    "invoice_id": "INV-HLD-0208",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": false,
+    "queue_reasons": []
+  },
+  {
+    "invoice_id": "INV-HLD-0216",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "NEW_SUPPLIER"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0228",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "NEW_SUPPLIER"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0229",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": false,
+    "queue_reasons": []
+  },
+  {
+    "invoice_id": "INV-HLD-0231",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": false,
+    "queue_reasons": []
+  },
+  {
+    "invoice_id": "INV-HLD-0232",
+    "decision": "HOLD_PAYMENT",
+    "reason_codes": [
+      "SHORT_SHIPMENT_WINDOW_OPEN"
+    ],
+    "evidence": [
+      {
+        "document": "grns",
+        "field": "received_qty - rejected_qty",
+        "expected": "SKU-NKS-301: 64",
+        "actual": "SKU-NKS-301: 60",
+        "snippet": null
+      },
+      {
+        "document": "invoice",
+        "field": "qty",
+        "expected": "SKU-NKS-301 accepted: 60",
+        "actual": "SKU-NKS-301 billed: 64",
+        "snippet": null
+      }
+    ],
+    "money_at_risk": "12717.98",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "DECISION_HOLD_PAYMENT",
+      "RULE_FAILED"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0235",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": false,
+    "queue_reasons": []
+  },
+  {
+    "invoice_id": "INV-HLD-0238",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "HIGH_AMOUNT"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0242",
+    "decision": "NEEDS_REVIEW",
+    "reason_codes": [
+      "V1_LLM_OR_SCHEMA_ERROR"
+    ],
+    "evidence": [
+      {
+        "document": "INV-HLD-0242",
+        "field": "llm_output",
+        "expected": "valid JSON",
+        "actual": "2 validation errors for V1LLMOutput\nevidence.0.expected\n  Input should be a valid string [type=string_type, input_value=True, input_type=bool]\n    For further information visit https://errors.pydantic.dev/2.12/v/string_type\nevidence.0.actual\n  Input should be a valid string [type=string_type, input_value=False, input_type=bool]\n    For further information visit https://errors.pydantic.dev/2.12/v/string_type",
+        "snippet": null
+      }
+    ],
+    "money_at_risk": "0.00",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "DECISION_NEEDS_REVIEW",
+      "RULE_FAILED"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0244",
+    "decision": "NEEDS_REVIEW",
+    "reason_codes": [
+      "V1_LLM_OR_SCHEMA_ERROR"
+    ],
+    "evidence": [
+      {
+        "document": "INV-HLD-0244",
+        "field": "llm_output",
+        "expected": "valid JSON",
+        "actual": "1 validation error for V1LLMOutput\nevidence.0.actual\n  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]\n    For further information visit https://errors.pydantic.dev/2.12/v/string_type",
+        "snippet": null
+      }
+    ],
+    "money_at_risk": "17660.00",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "DECISION_NEEDS_REVIEW",
+      "RULE_FAILED",
+      "NEW_SUPPLIER"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0254",
+    "decision": "HOLD_PAYMENT",
+    "reason_codes": [
+      "EXACT_DUPLICATE_INVOICE"
+    ],
+    "evidence": [
+      {
+        "document": "invoice",
+        "field": "invoice_no",
+        "expected": "INV-HLD-0002",
+        "actual": "HLD 2026 0002",
+        "snippet": null
+      },
+      {
+        "document": "prior_invoices_summary",
+        "field": "invoice_no",
+        "expected": "HLD/2026/0002",
+        "actual": "HLD 2026 0002",
+        "snippet": null
+      }
+    ],
+    "money_at_risk": "60480.00",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "DECISION_HOLD_PAYMENT",
+      "RULE_FAILED"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0259",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": false,
+    "queue_reasons": []
+  },
+  {
+    "invoice_id": "INV-HLD-0260",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": false,
+    "queue_reasons": []
+  },
+  {
+    "invoice_id": "INV-HLD-0261",
+    "decision": "HOLD_PAYMENT",
+    "reason_codes": [
+      "LINE_TOTAL_MISMATCH"
+    ],
+    "evidence": [
+      {
+        "document": "invoice",
+        "field": "lines[0].line_total",
+        "expected": "42500.00",
+        "actual": "42545.00",
+        "snippet": null
+      }
+    ],
+    "money_at_risk": "50503.10",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "DECISION_HOLD_PAYMENT",
+      "RULE_FAILED"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0267",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": false,
+    "queue_reasons": []
+  },
+  {
+    "invoice_id": "INV-HLD-0268",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": false,
+    "queue_reasons": []
+  },
+  {
+    "invoice_id": "INV-HLD-0270",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": false,
+    "queue_reasons": []
+  },
+  {
+    "invoice_id": "INV-HLD-0274",
+    "decision": "NEEDS_REVIEW",
+    "reason_codes": [
+      "V1_LLM_OR_SCHEMA_ERROR"
+    ],
+    "evidence": [
+      {
+        "document": "INV-HLD-0274",
+        "field": "llm_output",
+        "expected": "valid JSON",
+        "actual": "2 validation errors for V1LLMOutput\nmoney_at_risk\n  Extra inputs are not permitted [type=extra_forbidden, input_value='1421.00', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden\nin_review_queue\n  Extra inputs are not permitted [type=extra_forbidden, input_value=False, input_type=bool]\n    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden",
+        "snippet": null
+      }
+    ],
+    "money_at_risk": "1421.00",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "DECISION_NEEDS_REVIEW",
+      "RULE_FAILED"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0283",
+    "decision": "NEEDS_REVIEW",
+    "reason_codes": [
+      "AMBIGUOUS_SKU_OR_PACK_SIZE_MAPPING"
+    ],
+    "evidence": [
+      {
+        "document": "invoice",
+        "field": "lines[0].sku",
+        "expected": "SKU-SLS-401",
+        "actual": "SKU-UNMAPPED-900",
+        "snippet": null
+      }
+    ],
+    "money_at_risk": "10012.50",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "DECISION_NEEDS_REVIEW",
+      "RULE_FAILED"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0285",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": false,
+    "queue_reasons": []
+  }
+]
