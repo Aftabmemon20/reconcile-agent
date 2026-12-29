@@ -38,24 +38,27 @@ Example demo case (**120 billed vs 108 received**):
 
 ## Measured Results
 
-Results below come directly from [backend/results/dev_eval.json](backend/results/dev_eval.json) (`eval.py --dataset data/dev --tag dev --no-v1`).
+Results below come directly from [backend/results/holdout_eval.json](backend/results/holdout_eval.json) (`eval.py --dataset data/holdout --tag holdout --no-v1` on the 300-invoice unseen holdout).
 
 | Metric | v1 (Single-Call LLM) | v2 (Rules-First + 2-Pass) |
 | --- | --- | --- |
-| Sample Size | Not yet run (requires live LLM env) | `100` |
-| Decision Accuracy | — | `100.00%` (`100/100`) |
-| 95% Clopper-Pearson Lower Bound | — | `97.05%` (`claims_99_percent: false`) |
+| Sample Size | Not completed (Gemini free-tier `429` RPM limit) | `300` |
+| Decision Accuracy | — | `99.67%` (`299/300`) |
+| 95% Clopper-Pearson Lower Bound | — | `98.43%` (`claims_99_percent: false`) |
 | Bad Payouts Missed | — | `0` (`Rs 0.00`) |
-| Error Capture Rate | — | `100.00%` (`0/0` wrong) |
+| Error Capture Rate | — | `100.00%` (`1/1` wrong) |
 | Silent Misses | — | `0` |
-| Review Queue % | — | `19.0%` (`19` invoices) |
-| 2.5% Seeded Audit Sample | — | `2` invoices (`INV-DEV-034`, `INV-DEV-022`) |
-| p95 Latency | — | `0.36 ms` |
+| Review Queue % | — | `66.67%` (`200` invoices; `NEW_SUPPLIER` flagged after first 10) |
+| 2.5% Seeded Audit Sample | — | `2` invoices (`INV-HLD-0192`, `INV-HLD-0023`) |
+| p95 Latency | — | `0.46 ms` |
 | Cost / 300 Invoices | — | `$0.0000` |
+
+> **Public Demo Note:** Public demo serves precomputed outputs from `eval.py` (synthetic data); full runnable LLM pipeline is in the repo.
 
 ## What Failed / Open Gaps
 
-- **300-invoice unseen holdout + `v1` baseline:** Not yet executed. Per policy, the holdout must be generated in a fresh conversation reading only `policy.md` and `schemas.py`, and `99%` cannot be claimed until the 95% lower bound on that holdout is `>= 99.0%`.
+- **1 holdout failure (`299/300`):** 1 `HOLD_PAYMENT` invoice was classified as `NEEDS_REVIEW` (`AMBIGUOUS_SKU_OR_PACK_SIZE`) — it was still captured in the review queue (`error_capture_rate: 1.0`, `0` bad payouts missed). Because the 95% Clopper-Pearson lower bound is `98.43%` (`< 99.0%`), we do **not** claim 99%.
+- **`v1` baseline on 300 holdout:** Gemini free-tier rate limits (`HTTP 429 Too Many Requests`) prevented completing all 300 sequential `v1` calls in one run.
 - **Image-only PDFs:** Local `tesseract` is not installed in this environment, so the 4 scanned/rotated PDFs trigger `PASS_A_OCR_ERROR` and route safely to the review queue rather than failing silently.
 
 ## Limitations

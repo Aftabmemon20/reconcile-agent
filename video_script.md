@@ -1,18 +1,18 @@
 # Demo Video Script (Target: ~95–105 seconds, max 110s)
 
-> **Note:** All data shown is synthetic. Every metric cited comes directly from `backend/results/dev_eval.json`.
+> **Note:** All data shown is synthetic. Every metric cited comes directly from `backend/results/holdout_eval.json`.
 
 **[0:00 – 0:15] Problem & Core Rule**
 "This is a 3-way invoice reconciliation prototype for e-commerce back-office teams. All data here is synthetic. One strict product rule: a human approves any action that moves money—the agent never pays; it only marks invoices `MATCHED` for a payment batch, or routes exceptions to a review queue."
 
 **[0:15 – 0:40] 120 vs 108 Demo Case**
-"Here is the Exception Review Queue, sorted by money at risk. Look at `INV-DEV-001`: the supplier billed 120 units, but the warehouse GRN recorded 108. Because `as_of_date` is still inside the PO delivery window, `v2` outputs `WAIT_SECOND_GRN`. On `INV-DEV-002`—same 120 vs 108—the delivery window has closed, so it outputs `HOLD_PAYMENT` and suggests a credit note. The reviewer sees the invoice, PO, and GRN side by side with the differing quantity highlighted, and records a decision in SQLite."
+"Here is the Exception Review Queue, sorted by money at risk. On the 120-billed vs 108-received case: when `as_of_date` is inside the PO delivery window, `v2` outputs `WAIT_SECOND_GRN`. Once the window closes, it outputs `HOLD_PAYMENT` and suggests a credit note. The reviewer sees the invoice, PO, and GRN side by side with the differing quantity highlighted, and records a decision in SQLite."
 
 **[0:40 – 0:55] Caught Error**
-"Every arithmetic, GST split, price-creep, and duplicate check runs deterministically in `Decimal` rules—never in an LLM. Even a valid `MATCHED` invoice over Rs 1,00,000 is still routed to the queue, which is why 19% of our dev set is queued."
+"Every arithmetic, GST split, price-creep, and duplicate check runs deterministically in `Decimal` rules—never in an LLM. On the 300-invoice unseen holdout, `v2` caught all 38 `HOLD_PAYMENT` and 4 `WAIT_SECOND_GRN` cases with zero bad payouts missed (`Rs 0.00`)."
 
 **[0:55 – 1:15] Miss / Limitation**
-"What's the limitation? First, all data is synthetic, and our 20-PDF set—including 4 rotated scanned PDFs—is a smoke test, not proof of extraction accuracy; without local OCR or a vision key, scanned PDFs route safely to review. Second, 100 out of 100 on dev only gives a 95% Clopper-Pearson lower bound of 97.05%, so we do *not* claim 99% yet."
+"What failed or is limited? On the 300-invoice holdout, 1 `HOLD_PAYMENT` invoice was routed to `NEEDS_REVIEW` (`AMBIGUOUS_SKU_OR_PACK_SIZE`)—still captured in the queue, so `0` silent misses, but `299/300` gives a 95% Clopper-Pearson lower bound of `98.43%`, below `99%`, so we do *not* claim 99%. Also, `v1` hit Gemini free-tier `429` rate limits, and all data is synthetic."
 
 **[1:15 – 1:40] Eval Table**
-"In the Eval Table, `v2` hits 100% on the 100-invoice dev set with zero bad payouts missed (`Rs 0.00`), `0.36 ms` p95 latency, `$0.0000` LLM cost per 300 invoices, and a separate 2.5% random audit sample (`2` invoices) on unqueued items to monitor silent misses. Next step is running `v1` and `v2` on an unseen 300-invoice holdout."
+"In the Eval Table, `v2` hits `99.67%` accuracy (`299/300`) with `100%` error capture, `0` bad payouts missed, `0.46 ms` p95 latency, `$0.0000` rules-first cost, and a separate `2.5%` audit sample (`2` unqueued invoices) to monitor silent misses."

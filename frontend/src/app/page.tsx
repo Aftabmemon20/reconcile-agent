@@ -47,6 +47,10 @@ export default function HomePage() {
       <main className="mx-auto w-full max-w-7xl flex-1 px-4 py-6 sm:px-6">
         {tab === "queue" ? <QueueTab /> : <EvalTab />}
       </main>
+
+      <footer className="border-t border-slate-200 bg-white px-4 py-3 text-center text-xs text-slate-500">
+        Public demo serves precomputed outputs from <code>eval.py</code> (synthetic data); full runnable LLM pipeline is in the repo.
+      </footer>
     </div>
   );
 }

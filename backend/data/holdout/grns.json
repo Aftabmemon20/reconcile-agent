@@ -1,0 +1,6108 @@
+[
+  {
+    "grn_no": "GRN-HLD-2026-0001",
+    "po_no": "PO-HLD-2026-0001",
+    "date": "2026-09-18",
+    "lines": [
+      {
+        "sku": "SKU-VLC-101",
+        "description": "Whey Isolate Standup Pouch 1kg",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "100",
+        "rejected_qty": "0",
+        "remarks": "recvd w/o packing list, matched against PO printout"
+      }
+    ],
+    "remarks": "Count verified manually at dock B; driver arrived 40 mins past slot"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0002",
+    "po_no": "PO-HLD-2026-0002",
+    "date": "2026-10-10",
+    "lines": [
+      {
+        "sku": "SKU-VLC-102",
+        "description": "Electrolyte Sachet Box 30ct",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "100",
+        "rejected_qty": "0",
+        "remarks": "QC passed w/ minor outer label smudge, all units usable"
+      }
+    ],
+    "remarks": "recd late evening, supervisor signed provisional slip"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0003",
+    "po_no": "PO-HLD-2026-0003",
+    "date": "2026-10-11",
+    "lines": [
+      {
+        "sku": "SKU-KVR-201",
+        "description": "Cold Pressed Neem Oil 500ml Bottle",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "100",
+        "rejected_qty": "0",
+        "remarks": "recvd w/o packing list, matched against PO printout"
+      }
+    ],
+    "remarks": "4 units dmg in transit kept aside in quarantine bay"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0004",
+    "po_no": "PO-HLD-2026-0004",
+    "date": "2026-10-30",
+    "lines": [
+      {
+        "sku": "SKU-KVR-202",
+        "description": "Ashwagandha Root Powder Tin 250g",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "100",
+        "rejected_qty": "0",
+        "remarks": "batch #44B checked; seal intact, no shortage noticed"
+      }
+    ],
+    "remarks": "Count verified manually at dock B; driver arrived 40 mins past slot"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0005",
+    "po_no": "PO-HLD-2026-0005",
+    "date": "2026-09-19",
+    "lines": [
+      {
+        "sku": "SKU-NKS-301",
+        "description": "Borosilicate Storage Jar 1200ml",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "100",
+        "rejected_qty": "0",
+        "remarks": "pallet 2 had loose strapping, recounted pcs = ok"
+      }
+    ],
+    "remarks": "Unloaded in rain - outer shrinkwrap wet, inner boxes dry & intact"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0006",
+    "po_no": "PO-HLD-2026-0006",
+    "date": "2026-11-11",
+    "lines": [
+      {
+        "sku": "SKU-PRN-702",
+        "description": "HDPE Flip-Top Dispensing Cap 28mm",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "58",
+        "rejected_qty": "0",
+        "remarks": null
+      }
+    ],
+    "remarks": "recd late evening, supervisor signed provisional slip"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0007",
+    "po_no": "PO-HLD-2026-0007",
+    "date": "2026-10-17",
+    "lines": [
+      {
+        "sku": "SKU-VLC-101",
+        "description": "Whey Isolate Standup Pouch 1kg",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "39",
+        "rejected_qty": "0",
+        "remarks": null
+      },
+      {
+        "sku": "SKU-SLS-401",
+        "description": "Combed Cotton Crew Tee Blank",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "70",
+        "rejected_qty": "0",
+        "remarks": null
+      }
+    ],
+    "remarks": "recvd w/o packing list, matched against PO printout"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0008",
+    "po_no": "PO-HLD-2026-0008",
+    "date": "2026-09-29",
+    "lines": [
+      {
+        "sku": "SKU-PRN-701",
+        "description": "Herbal Handwash Refill Pouch 750ml",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "64",
+        "rejected_qty": "0",
+        "remarks": "recvd w/o packing list, matched against PO printout"
+      },
+      {
+        "sku": "SKU-VLC-101",
+        "description": "Whey Isolate Standup Pouch 1kg",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "54",
+        "rejected_qty": "0",
+        "remarks": "rcvd ok by Ramesh gate 3, 2 cartons slightly dented on corner but inner pcs fine"
+      }
+    ],
+    "remarks": "Batch 1 of 2; QC passed w/ minor outer label smudge, all units usable"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0009",
+    "po_no": "PO-HLD-2026-0008",
+    "date": "2026-10-04",
+    "lines": [
+      {
+        "sku": "SKU-PRN-701",
+        "description": "Herbal Handwash Refill Pouch 750ml",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "65",
+        "rejected_qty": "0",
+        "remarks": "rcvd ok by Ramesh gate 3, 2 cartons slightly dented on corner but inner pcs fine"
+      },
+      {
+        "sku": "SKU-VLC-101",
+        "description": "Whey Isolate Standup Pouch 1kg",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "54",
+        "rejected_qty": "0",
+        "remarks": "Count verified manually at dock B; driver arrived 40 mins past slot"
+      }
+    ],
+    "remarks": "Batch 2 of 2; recvd w/o packing list, matched against PO printout"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0010",
+    "po_no": "PO-HLD-2026-0009",
+    "date": "2026-10-26",
+    "lines": [
+      {
+        "sku": "SKU-PRN-701",
+        "description": "Herbal Handwash Refill Pouch 750ml",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "31",
+        "rejected_qty": "0",
+        "remarks": null
+      }
+    ],
+    "remarks": "Unloaded in rain - outer shrinkwrap wet, inner boxes dry & intact"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0011",
+    "po_no": "PO-HLD-2026-0010",
+    "date": "2026-09-08",
+    "lines": [
+      {
+        "sku": "SKU-KVR-202",
+        "description": "Ashwagandha Root Powder Tin 250g",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "90",
+        "rejected_qty": "0",
+        "remarks": null
+      }
+    ],
+    "remarks": "pallet 2 had loose strapping, recounted pcs = ok"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0012",
+    "po_no": "PO-HLD-2026-0011",
+    "date": "2026-10-15",
+    "lines": [
+      {
+        "sku": "SKU-ZST-601",
+        "description": "Sparkling Ginger Kombucha 330ml Can",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "56",
+        "rejected_qty": "0",
+        "remarks": "recvd w/o packing list, matched against PO printout"
+      },
+      {
+        "sku": "SKU-PRN-701",
+        "description": "Herbal Handwash Refill Pouch 750ml",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "137",
+        "rejected_qty": "0",
+        "remarks": "QC passed w/ minor outer label smudge, all units usable"
+      }
+    ],
+    "remarks": "recd late evening, supervisor signed provisional slip"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0013",
+    "po_no": "PO-HLD-2026-0012",
+    "date": "2026-09-14",
+    "lines": [
+      {
+        "sku": "SKU-PRN-702",
+        "description": "HDPE Flip-Top Dispensing Cap 28mm",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "60",
+        "rejected_qty": "0",
+        "remarks": null
+      },
+      {
+        "sku": "SKU-ZST-601",
+        "description": "Sparkling Ginger Kombucha 330ml Can",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "57",
+        "rejected_qty": "0",
+        "remarks": null
+      }
+    ],
+    "remarks": "pallet 2 had loose strapping, recounted pcs = ok"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0014",
+    "po_no": "PO-HLD-2026-0013",
+    "date": "2026-11-05",
+    "lines": [
+      {
+        "sku": "SKU-VLC-102",
+        "description": "Electrolyte Sachet Box 30ct",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "70",
+        "rejected_qty": "0",
+        "remarks": "partial deliv - balance truck stuck at Bhiwandi checkpost"
+      },
+      {
+        "sku": "SKU-PRN-702",
+        "description": "HDPE Flip-Top Dispensing Cap 28mm",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "133",
+        "rejected_qty": "0",
+        "remarks": "batch #44B checked; seal intact, no shortage noticed"
+      }
+    ],
+    "remarks": "gate entry #8821; forklift delayed, tally completed next morning"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0015",
+    "po_no": "PO-HLD-2026-0014",
+    "date": "2026-10-13",
+    "lines": [
+      {
+        "sku": "SKU-SLS-402",
+        "description": "Recycled Poly Mailer 12x16in",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "94",
+        "rejected_qty": "0",
+        "remarks": null
+      },
+      {
+        "sku": "SKU-TRV-501",
+        "description": "Organic Turmeric Finger Grade A 1kg",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "62",
+        "rejected_qty": "0",
+        "remarks": null
+      }
+    ],
+    "remarks": "QC passed w/ minor outer label smudge, all units usable"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0016",
+    "po_no": "PO-HLD-2026-0015",
+    "date": "2026-09-23",
+    "lines": [
+      {
+        "sku": "SKU-SLS-401",
+        "description": "Combed Cotton Crew Tee Blank",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "79",
+        "rejected_qty": "0",
+        "remarks": "pallet 2 had loose strapping, recounted pcs = ok"
+      }
+    ],
+    "remarks": "pallet 2 had loose strapping, recounted pcs = ok"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0017",
+    "po_no": "PO-HLD-2026-0016",
+    "date": "2026-11-06",
+    "lines": [
+      {
+        "sku": "SKU-AUR-802",
+        "description": "Soy Wax Scented Jar Candle 200g",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "44",
+        "rejected_qty": "0",
+        "remarks": null
+      },
+      {
+        "sku": "SKU-PRN-702",
+        "description": "HDPE Flip-Top Dispensing Cap 28mm",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "63",
+        "rejected_qty": "0",
+        "remarks": null
+      }
+    ],
+    "remarks": "recvd w/o packing list, matched against PO printout"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0018",
+    "po_no": "PO-HLD-2026-0017",
+    "date": "2026-09-24",
+    "lines": [
+      {
+        "sku": "SKU-PRN-701",
+        "description": "Herbal Handwash Refill Pouch 750ml",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "35",
+        "rejected_qty": "0",
+        "remarks": null
+      }
+    ],
+    "remarks": "Count verified manually at dock B; driver arrived 40 mins past slot"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0019",
+    "po_no": "PO-HLD-2026-0018",
+    "date": "2026-09-08",
+    "lines": [
+      {
+        "sku": "SKU-ZST-601",
+        "description": "Sparkling Ginger Kombucha 330ml Can",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "23",
+        "rejected_qty": "0",
+        "remarks": "QC passed w/ minor outer label smudge, all units usable"
+      }
+    ],
+    "remarks": "Unloaded in rain - outer shrinkwrap wet, inner boxes dry & intact"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0020",
+    "po_no": "PO-HLD-2026-0019",
+    "date": "2026-11-11",
+    "lines": [
+      {
+        "sku": "SKU-PRN-701",
+        "description": "Herbal Handwash Refill Pouch 750ml",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "104",
+        "rejected_qty": "0",
+        "remarks": "rcvd ok by Ramesh gate 3, 2 cartons slightly dented on corner but inner pcs fine"
+      }
+    ],
+    "remarks": "4 units dmg in transit kept aside in quarantine bay"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0021",
+    "po_no": "PO-HLD-2026-0020",
+    "date": "2026-09-28",
+    "lines": [
+      {
+        "sku": "SKU-KVR-201",
+        "description": "Cold Pressed Neem Oil 500ml Bottle",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "44",
+        "rejected_qty": "3",
+        "remarks": "3 pcs rejected on QC; net accepted=41"
+      }
+    ],
+    "remarks": "gate entry #8821; forklift delayed, tally completed next morning"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0022",
+    "po_no": "PO-HLD-2026-0021",
+    "date": "2026-09-25",
+    "lines": [
+      {
+        "sku": "SKU-ZST-601",
+        "description": "Sparkling Ginger Kombucha 330ml Can",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "33",
+        "rejected_qty": "0",
+        "remarks": "QC passed w/ minor outer label smudge, all units usable"
+      },
+      {
+        "sku": "SKU-VLC-101",
+        "description": "Whey Isolate Standup Pouch 1kg",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "54",
+        "rejected_qty": "0",
+        "remarks": "pallet 2 had loose strapping, recounted pcs = ok"
+      }
+    ],
+    "remarks": "batch #44B checked; seal intact, no shortage noticed"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0023",
+    "po_no": "PO-HLD-2026-0022",
+    "date": "2026-10-09",
+    "lines": [
+      {
+        "sku": "SKU-AUR-801",
+        "description": "Handwoven Jute Gift Hamper Basket",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "73",
+        "rejected_qty": "0",
+        "remarks": "recvd w/o packing list, matched against PO printout"
+      }
+    ],
+    "remarks": "pallet 2 had loose strapping, recounted pcs = ok"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0024",
+    "po_no": "PO-HLD-2026-0023",
+    "date": "2026-10-22",
+    "lines": [
+      {
+        "sku": "SKU-ZST-601",
+        "description": "Sparkling Ginger Kombucha 330ml Can",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "146",
+        "rejected_qty": "0",
+        "remarks": null
+      },
+      {
+        "sku": "SKU-SLS-401",
+        "description": "Combed Cotton Crew Tee Blank",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "75",
+        "rejected_qty": "0",
+        "remarks": "QC passed w/ minor outer label smudge, all units usable"
+      }
+    ],
+    "remarks": "batch #44B checked; seal intact, no shortage noticed"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0025",
+    "po_no": "PO-HLD-2026-0024",
+    "date": "2026-10-16",
+    "lines": [
+      {
+        "sku": "SKU-TRV-502",
+        "description": "Jaggery Powder Kraft Bag 5kg",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "118",
+        "rejected_qty": "0",
+        "remarks": null
+      }
+    ],
+    "remarks": "packaging slightly crushed on top layer, contents undamaged"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0026",
+    "po_no": "PO-HLD-2026-0025",
+    "date": "2026-10-21",
+    "lines": [
+      {
+        "sku": "SKU-NKS-301",
+        "description": "Borosilicate Storage Jar 1200ml",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "71",
+        "rejected_qty": "0",
+        "remarks": null
+      }
+    ],
+    "remarks": "recd late evening, supervisor signed provisional slip"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0027",
+    "po_no": "PO-HLD-2026-0026",
+    "date": "2026-09-16",
+    "lines": [
+      {
+        "sku": "SKU-KVR-202",
+        "description": "Ashwagandha Root Powder Tin 250g",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "131",
+        "rejected_qty": "0",
+        "remarks": null
+      }
+    ],
+    "remarks": "QC passed w/ minor outer label smudge, all units usable"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0028",
+    "po_no": "PO-HLD-2026-0027",
+    "date": "2026-10-19",
+    "lines": [
+      {
+        "sku": "SKU-VLC-101",
+        "description": "Whey Isolate Standup Pouch 1kg",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "140",
+        "rejected_qty": "0",
+        "remarks": null
+      }
+    ],
+    "remarks": "Count verified manually at dock B; driver arrived 40 mins past slot"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0029",
+    "po_no": "PO-HLD-2026-0028",
+    "date": "2026-09-28",
+    "lines": [
+      {
+        "sku": "SKU-VLC-101",
+        "description": "Whey Isolate Standup Pouch 1kg",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "96",
+        "rejected_qty": "0",
+        "remarks": "recd late evening, supervisor signed provisional slip"
+      },
+      {
+        "sku": "SKU-SLS-401",
+        "description": "Combed Cotton Crew Tee Blank",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "76",
+        "rejected_qty": "0",
+        "remarks": null
+      }
+    ],
+    "remarks": "gate entry #8821; forklift delayed, tally completed next morning"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0030",
+    "po_no": "PO-HLD-2026-0029",
+    "date": "2026-09-06",
+    "lines": [
+      {
+        "sku": "SKU-ZST-601",
+        "description": "Sparkling Ginger Kombucha 330ml Can",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "47",
+        "rejected_qty": "0",
+        "remarks": "packaging slightly crushed on top layer, contents undamaged"
+      },
+      {
+        "sku": "SKU-SLS-401",
+        "description": "Combed Cotton Crew Tee Blank",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "32",
+        "rejected_qty": "0",
+        "remarks": null
+      }
+    ],
+    "remarks": "pallet 2 had loose strapping, recounted pcs = ok"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0031",
+    "po_no": "PO-HLD-2026-0030",
+    "date": "2026-09-30",
+    "lines": [
+      {
+        "sku": "SKU-SLS-401",
+        "description": "Combed Cotton Crew Tee Blank",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "39",
+        "rejected_qty": "0",
+        "remarks": "packaging slightly crushed on top layer, contents undamaged"
+      }
+    ],
+    "remarks": "QC passed w/ minor outer label smudge, all units usable"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0032",
+    "po_no": "PO-HLD-2026-0031",
+    "date": "2026-11-13",
+    "lines": [
+      {
+        "sku": "SKU-TRV-501",
+        "description": "Organic Turmeric Finger Grade A 1kg",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "149",
+        "rejected_qty": "0",
+        "remarks": null
+      },
+      {
+        "sku": "SKU-NKS-301",
+        "description": "Borosilicate Storage Jar 1200ml",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "134",
+        "rejected_qty": "0",
+        "remarks": "recd late evening, supervisor signed provisional slip"
+      }
+    ],
+    "remarks": "Count verified manually at dock B; driver arrived 40 mins past slot"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0033",
+    "po_no": "PO-HLD-2026-0032",
+    "date": "2026-10-16",
+    "lines": [
+      {
+        "sku": "SKU-PRN-702",
+        "description": "HDPE Flip-Top Dispensing Cap 28mm",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "71",
+        "rejected_qty": "0",
+        "remarks": null
+      },
+      {
+        "sku": "SKU-VLC-102",
+        "description": "Electrolyte Sachet Box 30ct",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "136",
+        "rejected_qty": "0",
+        "remarks": null
+      }
+    ],
+    "remarks": "recd late evening, supervisor signed provisional slip"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0034",
+    "po_no": "PO-HLD-2026-0033",
+    "date": "2026-09-09",
+    "lines": [
+      {
+        "sku": "SKU-KVR-201",
+        "description": "Cold Pressed Neem Oil 500ml Bottle",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "132",
+        "rejected_qty": "3",
+        "remarks": "3 pcs rejected on QC; net accepted=129"
+      },
+      {
+        "sku": "SKU-PRN-701",
+        "description": "Herbal Handwash Refill Pouch 750ml",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "64",
+        "rejected_qty": "3",
+        "remarks": "3 pcs rejected on QC; net accepted=61"
+      }
+    ],
+    "remarks": "Unloaded in rain - outer shrinkwrap wet, inner boxes dry & intact"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0035",
+    "po_no": "PO-HLD-2026-0034",
+    "date": "2026-09-19",
+    "lines": [
+      {
+        "sku": "SKU-VLC-101",
+        "description": "Whey Isolate Standup Pouch 1kg",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "68",
+        "rejected_qty": "3",
+        "remarks": "3 pcs rejected on QC; net accepted=65"
+      }
+    ],
+    "remarks": "packaging slightly crushed on top layer, contents undamaged"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0036",
+    "po_no": "PO-HLD-2026-0035",
+    "date": "2026-09-20",
+    "lines": [
+      {
+        "sku": "SKU-TRV-502",
+        "description": "Jaggery Powder Kraft Bag 5kg",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "99",
+        "rejected_qty": "0",
+        "remarks": null
+      },
+      {
+        "sku": "SKU-ZST-602",
+        "description": "Corrugated 24-Can Master Carton",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "42",
+        "rejected_qty": "0",
+        "remarks": "recvd w/o packing list, matched against PO printout"
+      }
+    ],
+    "remarks": "QC passed w/ minor outer label smudge, all units usable"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0037",
+    "po_no": "PO-HLD-2026-0036",
+    "date": "2026-11-03",
+    "lines": [
+      {
+        "sku": "SKU-KVR-201",
+        "description": "Cold Pressed Neem Oil 500ml Bottle",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "145",
+        "rejected_qty": "0",
+        "remarks": "4 units dmg in transit kept aside in quarantine bay"
+      }
+    ],
+    "remarks": "4 units dmg in transit kept aside in quarantine bay"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0038",
+    "po_no": "PO-HLD-2026-0037",
+    "date": "2026-11-14",
+    "lines": [
+      {
+        "sku": "SKU-PRN-701",
+        "description": "Herbal Handwash Refill Pouch 750ml",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "61",
+        "rejected_qty": "0",
+        "remarks": null
+      },
+      {
+        "sku": "SKU-VLC-102",
+        "description": "Electrolyte Sachet Box 30ct",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "74",
+        "rejected_qty": "0",
+        "remarks": "batch #44B checked; seal intact, no shortage noticed"
+      }
+    ],
+    "remarks": "packaging slightly crushed on top layer, contents undamaged"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0039",
+    "po_no": "PO-HLD-2026-0038",
+    "date": "2026-11-13",
+    "lines": [
+      {
+        "sku": "SKU-VLC-102",
+        "description": "Electrolyte Sachet Box 30ct",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "58",
+        "rejected_qty": "0",
+        "remarks": null
+      }
+    ],
+    "remarks": "Unloaded in rain - outer shrinkwrap wet, inner boxes dry & intact"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0040",
+    "po_no": "PO-HLD-2026-0039",
+    "date": "2026-09-11",
+    "lines": [
+      {
+        "sku": "SKU-TRV-501",
+        "description": "Organic Turmeric Finger Grade A 1kg",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "33",
+        "rejected_qty": "0",
+        "remarks": null
+      }
+    ],
+    "remarks": "partial deliv - balance truck stuck at Bhiwandi checkpost"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0041",
+    "po_no": "PO-HLD-2026-0040",
+    "date": "2026-09-14",
+    "lines": [
+      {
+        "sku": "SKU-PRN-701",
+        "description": "Herbal Handwash Refill Pouch 750ml",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "106",
+        "rejected_qty": "0",
+        "remarks": "packaging slightly crushed on top layer, contents undamaged"
+      }
+    ],
+    "remarks": "4 units dmg in transit kept aside in quarantine bay"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0042",
+    "po_no": "PO-HLD-2026-0041",
+    "date": "2026-09-29",
+    "lines": [
+      {
+        "sku": "SKU-SLS-402",
+        "description": "Recycled Poly Mailer 12x16in",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "23",
+        "rejected_qty": "0",
+        "remarks": null
+      },
+      {
+        "sku": "SKU-VLC-101",
+        "description": "Whey Isolate Standup Pouch 1kg",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "130",
+        "rejected_qty": "0",
+        "remarks": "Unloaded in rain - outer shrinkwrap wet, inner boxes dry & intact"
+      }
+    ],
+    "remarks": "4 units dmg in transit kept aside in quarantine bay"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0043",
+    "po_no": "PO-HLD-2026-0042",
+    "date": "2026-10-18",
+    "lines": [
+      {
+        "sku": "SKU-VLC-102",
+        "description": "Electrolyte Sachet Box 30ct",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "102",
+        "rejected_qty": "0",
+        "remarks": "gate entry #8821; forklift delayed, tally completed next morning"
+      },
+      {
+        "sku": "SKU-SLS-402",
+        "description": "Recycled Poly Mailer 12x16in",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "20",
+        "rejected_qty": "0",
+        "remarks": null
+      }
+    ],
+    "remarks": "partial deliv - balance truck stuck at Bhiwandi checkpost"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0044",
+    "po_no": "PO-HLD-2026-0043",
+    "date": "2026-10-14",
+    "lines": [
+      {
+        "sku": "SKU-VLC-101",
+        "description": "Whey Isolate Standup Pouch 1kg",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "360",
+        "rejected_qty": "0",
+        "remarks": null
+      }
+    ],
+    "remarks": "recd late evening, supervisor signed provisional slip"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0045",
+    "po_no": "PO-HLD-2026-0044",
+    "date": "2026-09-15",
+    "lines": [
+      {
+        "sku": "SKU-SLS-402",
+        "description": "Recycled Poly Mailer 12x16in",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "27",
+        "rejected_qty": "0",
+        "remarks": "rcvd ok by Ramesh gate 3, 2 cartons slightly dented on corner but inner pcs fine"
+      }
+    ],
+    "remarks": "partial deliv - balance truck stuck at Bhiwandi checkpost"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0046",
+    "po_no": "PO-HLD-2026-0045",
+    "date": "2026-11-17",
+    "lines": [
+      {
+        "sku": "SKU-PRN-701",
+        "description": "Herbal Handwash Refill Pouch 750ml",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "40",
+        "rejected_qty": "3",
+        "remarks": "3 pcs rejected on QC; net accepted=37"
+      }
+    ],
+    "remarks": "packaging slightly crushed on top layer, contents undamaged"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0047",
+    "po_no": "PO-HLD-2026-0046",
+    "date": "2026-09-21",
+    "lines": [
+      {
+        "sku": "SKU-KVR-202",
+        "description": "Ashwagandha Root Powder Tin 250g",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "1000",
+        "rejected_qty": "0",
+        "remarks": "pallet 2 had loose strapping, recounted pcs = ok"
+      }
+    ],
+    "remarks": "recd late evening, supervisor signed provisional slip"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0048",
+    "po_no": "PO-HLD-2026-0047",
+    "date": "2026-09-26",
+    "lines": [
+      {
+        "sku": "SKU-SLS-402",
+        "description": "Recycled Poly Mailer 12x16in",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "78",
+        "rejected_qty": "0",
+        "remarks": "QC passed w/ minor outer label smudge, all units usable"
+      }
+    ],
+    "remarks": "rcvd ok by Ramesh gate 3, 2 cartons slightly dented on corner but inner pcs fine"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0049",
+    "po_no": "PO-HLD-2026-0048",
+    "date": "2026-10-06",
+    "lines": [
+      {
+        "sku": "SKU-KVR-201",
+        "description": "Cold Pressed Neem Oil 500ml Bottle",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "68",
+        "rejected_qty": "0",
+        "remarks": null
+      }
+    ],
+    "remarks": "Unloaded in rain - outer shrinkwrap wet, inner boxes dry & intact"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0050",
+    "po_no": "PO-HLD-2026-0049",
+    "date": "2026-10-19",
+    "lines": [
+      {
+        "sku": "SKU-SLS-401",
+        "description": "Combed Cotton Crew Tee Blank",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "91",
+        "rejected_qty": "0",
+        "remarks": "recd late evening, supervisor signed provisional slip"
+      },
+      {
+        "sku": "SKU-VLC-101",
+        "description": "Whey Isolate Standup Pouch 1kg",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "121",
+        "rejected_qty": "0",
+        "remarks": "gate entry #8821; forklift delayed, tally completed next morning"
+      }
+    ],
+    "remarks": "recvd w/o packing list, matched against PO printout"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0051",
+    "po_no": "PO-HLD-2026-0050",
+    "date": "2026-11-08",
+    "lines": [
+      {
+        "sku": "SKU-NKS-301",
+        "description": "Borosilicate Storage Jar 1200ml",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "74",
+        "rejected_qty": "0",
+        "remarks": "recd late evening, supervisor signed provisional slip"
+      }
+    ],
+    "remarks": "partial deliv - balance truck stuck at Bhiwandi checkpost"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0052",
+    "po_no": "PO-HLD-2026-0051",
+    "date": "2026-10-30",
+    "lines": [
+      {
+        "sku": "SKU-KVR-201",
+        "description": "Cold Pressed Neem Oil 500ml Bottle",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "114",
+        "rejected_qty": "0",
+        "remarks": null
+      },
+      {
+        "sku": "SKU-ZST-601",
+        "description": "Sparkling Ginger Kombucha 330ml Can",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "100",
+        "rejected_qty": "0",
+        "remarks": "pallet 2 had loose strapping, recounted pcs = ok"
+      }
+    ],
+    "remarks": "recd late evening, supervisor signed provisional slip"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0053",
+    "po_no": "PO-HLD-2026-0052",
+    "date": "2026-11-12",
+    "lines": [
+      {
+        "sku": "SKU-AUR-801",
+        "description": "Handwoven Jute Gift Hamper Basket",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "25",
+        "rejected_qty": "0",
+        "remarks": "packaging slightly crushed on top layer, contents undamaged"
+      }
+    ],
+    "remarks": "pallet 2 had loose strapping, recounted pcs = ok"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0054",
+    "po_no": "PO-HLD-2026-0053",
+    "date": "2026-09-30",
+    "lines": [
+      {
+        "sku": "SKU-KVR-201",
+        "description": "Cold Pressed Neem Oil 500ml Bottle",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "39",
+        "rejected_qty": "0",
+        "remarks": "rcvd ok by Ramesh gate 3, 2 cartons slightly dented on corner but inner pcs fine"
+      }
+    ],
+    "remarks": "pallet 2 had loose strapping, recounted pcs = ok"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0055",
+    "po_no": "PO-HLD-2026-0054",
+    "date": "2026-10-21",
+    "lines": [
+      {
+        "sku": "SKU-TRV-502",
+        "description": "Jaggery Powder Kraft Bag 5kg",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "28",
+        "rejected_qty": "0",
+        "remarks": "recvd w/o packing list, matched against PO printout"
+      },
+      {
+        "sku": "SKU-NKS-301",
+        "description": "Borosilicate Storage Jar 1200ml",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "131",
+        "rejected_qty": "0",
+        "remarks": "rcvd ok by Ramesh gate 3, 2 cartons slightly dented on corner but inner pcs fine"
+      }
+    ],
+    "remarks": "partial deliv - balance truck stuck at Bhiwandi checkpost"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0056",
+    "po_no": "PO-HLD-2026-0055",
+    "date": "2026-10-20",
+    "lines": [
+      {
+        "sku": "SKU-SLS-402",
+        "description": "Recycled Poly Mailer 12x16in",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "93",
+        "rejected_qty": "0",
+        "remarks": null
+      }
+    ],
+    "remarks": "packaging slightly crushed on top layer, contents undamaged"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0057",
+    "po_no": "PO-HLD-2026-0056",
+    "date": "2026-10-16",
+    "lines": [
+      {
+        "sku": "SKU-NKS-302",
+        "description": "Bamboo Lid Glass Canister Set",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "25",
+        "rejected_qty": "0",
+        "remarks": "gate entry #8821; forklift delayed, tally completed next morning"
+      },
+      {
+        "sku": "SKU-NKS-301",
+        "description": "Borosilicate Storage Jar 1200ml",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "117",
+        "rejected_qty": "0",
+        "remarks": "Unloaded in rain - outer shrinkwrap wet, inner boxes dry & intact"
+      }
+    ],
+    "remarks": "Count verified manually at dock B; driver arrived 40 mins past slot"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0058",
+    "po_no": "PO-HLD-2026-0057",
+    "date": "2026-11-09",
+    "lines": [
+      {
+        "sku": "SKU-KVR-201",
+        "description": "Cold Pressed Neem Oil 500ml Bottle",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "38",
+        "rejected_qty": "3",
+        "remarks": "3 pcs rejected on QC; net accepted=35"
+      },
+      {
+        "sku": "SKU-TRV-501",
+        "description": "Organic Turmeric Finger Grade A 1kg",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "68",
+        "rejected_qty": "3",
+        "remarks": "3 pcs rejected on QC; net accepted=65"
+      }
+    ],
+    "remarks": "recvd w/o packing list, matched against PO printout"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0059",
+    "po_no": "PO-HLD-2026-0058",
+    "date": "2026-09-23",
+    "lines": [
+      {
+        "sku": "SKU-SLS-401",
+        "description": "Combed Cotton Crew Tee Blank",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "102",
+        "rejected_qty": "0",
+        "remarks": null
+      },
+      {
+        "sku": "SKU-SLS-402",
+        "description": "Recycled Poly Mailer 12x16in",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "23",
+        "rejected_qty": "0",
+        "remarks": "4 units dmg in transit kept aside in quarantine bay"
+      }
+    ],
+    "remarks": "packaging slightly crushed on top layer, contents undamaged"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0060",
+    "po_no": "PO-HLD-2026-0059",
+    "date": "2026-09-24",
+    "lines": [
+      {
+        "sku": "SKU-KVR-201",
+        "description": "Cold Pressed Neem Oil 500ml Bottle",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "121",
+        "rejected_qty": "0",
+        "remarks": "packaging slightly crushed on top layer, contents undamaged"
+      }
+    ],
+    "remarks": "4 units dmg in transit kept aside in quarantine bay"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0061",
+    "po_no": "PO-HLD-2026-0060",
+    "date": "2026-11-09",
+    "lines": [
+      {
+        "sku": "SKU-NKS-301",
+        "description": "Borosilicate Storage Jar 1200ml",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "102",
+        "rejected_qty": "0",
+        "remarks": "Unloaded in rain - outer shrinkwrap wet, inner boxes dry & intact"
+      }
+    ],
+    "remarks": "recd late evening, supervisor signed provisional slip"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0062",
+    "po_no": "PO-HLD-2026-0061",
+    "date": "2026-11-16",
+    "lines": [
+      {
+        "sku": "SKU-SLS-402",
+        "description": "Recycled Poly Mailer 12x16in",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "56",
+        "rejected_qty": "0",
+        "remarks": "recd late evening, supervisor signed provisional slip"
+      }
+    ],
+    "remarks": "Count verified manually at dock B; driver arrived 40 mins past slot"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0063",
+    "po_no": "PO-HLD-2026-0062",
+    "date": "2026-10-17",
+    "lines": [
+      {
+        "sku": "SKU-KVR-201",
+        "description": "Cold Pressed Neem Oil 500ml Bottle",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "117",
+        "rejected_qty": "0",
+        "remarks": null
+      },
+      {
+        "sku": "SKU-ZST-601",
+        "description": "Sparkling Ginger Kombucha 330ml Can",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "56",
+        "rejected_qty": "0",
+        "remarks": null
+      }
+    ],
+    "remarks": "gate entry #8821; forklift delayed, tally completed next morning"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0064",
+    "po_no": "PO-HLD-2026-0063",
+    "date": "2026-10-21",
+    "lines": [
+      {
+        "sku": "SKU-VLC-102",
+        "description": "Electrolyte Sachet Box 30ct",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "69",
+        "rejected_qty": "0",
+        "remarks": null
+      }
+    ],
+    "remarks": "gate entry #8821; forklift delayed, tally completed next morning"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0065",
+    "po_no": "PO-HLD-2026-0064",
+    "date": "2026-10-10",
+    "lines": [
+      {
+        "sku": "SKU-ZST-602",
+        "description": "Corrugated 24-Can Master Carton",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "126",
+        "rejected_qty": "0",
+        "remarks": null
+      }
+    ],
+    "remarks": "recd late evening, supervisor signed provisional slip"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0066",
+    "po_no": "PO-HLD-2026-0065",
+    "date": "2026-10-26",
+    "lines": [
+      {
+        "sku": "SKU-VLC-101",
+        "description": "Whey Isolate Standup Pouch 1kg",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "77",
+        "rejected_qty": "0",
+        "remarks": "pallet 2 had loose strapping, recounted pcs = ok"
+      },
+      {
+        "sku": "SKU-SLS-402",
+        "description": "Recycled Poly Mailer 12x16in",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "121",
+        "rejected_qty": "0",
+        "remarks": null
+      }
+    ],
+    "remarks": "gate entry #8821; forklift delayed, tally completed next morning"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0067",
+    "po_no": "PO-HLD-2026-0066",
+    "date": "2026-11-02",
+    "lines": [
+      {
+        "sku": "SKU-PRN-702",
+        "description": "HDPE Flip-Top Dispensing Cap 28mm",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "34",
+        "rejected_qty": "0",
+        "remarks": "Unloaded in rain - outer shrinkwrap wet, inner boxes dry & intact"
+      }
+    ],
+    "remarks": "Count verified manually at dock B; driver arrived 40 mins past slot"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0068",
+    "po_no": "PO-HLD-2026-0067",
+    "date": "2026-10-09",
+    "lines": [
+      {
+        "sku": "SKU-SLS-401",
+        "description": "Combed Cotton Crew Tee Blank",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "16",
+        "rejected_qty": "0",
+        "remarks": "4 units dmg in transit kept aside in quarantine bay"
+      },
+      {
+        "sku": "SKU-VLC-101",
+        "description": "Whey Isolate Standup Pouch 1kg",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "31",
+        "rejected_qty": "0",
+        "remarks": "recd late evening, supervisor signed provisional slip"
+      }
+    ],
+    "remarks": "Batch 1 of 2; Count verified manually at dock B; driver arrived 40 mins past slot"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0069",
+    "po_no": "PO-HLD-2026-0067",
+    "date": "2026-10-14",
+    "lines": [
+      {
+        "sku": "SKU-SLS-401",
+        "description": "Combed Cotton Crew Tee Blank",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "17",
+        "rejected_qty": "0",
+        "remarks": "recd late evening, supervisor signed provisional slip"
+      },
+      {
+        "sku": "SKU-VLC-101",
+        "description": "Whey Isolate Standup Pouch 1kg",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "32",
+        "rejected_qty": "0",
+        "remarks": "pallet 2 had loose strapping, recounted pcs = ok"
+      }
+    ],
+    "remarks": "Batch 2 of 2; rcvd ok by Ramesh gate 3, 2 cartons slightly dented on corner but inner pcs fine"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0070",
+    "po_no": "PO-HLD-2026-0068",
+    "date": "2026-10-14",
+    "lines": [
+      {
+        "sku": "SKU-AUR-801",
+        "description": "Handwoven Jute Gift Hamper Basket",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "240",
+        "rejected_qty": "0",
+        "remarks": null
+      }
+    ],
+    "remarks": "QC passed w/ minor outer label smudge, all units usable"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0071",
+    "po_no": "PO-HLD-2026-0069",
+    "date": "2026-09-25",
+    "lines": [
+      {
+        "sku": "SKU-SLS-401",
+        "description": "Combed Cotton Crew Tee Blank",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "109",
+        "rejected_qty": "0",
+        "remarks": "rcvd ok by Ramesh gate 3, 2 cartons slightly dented on corner but inner pcs fine"
+      }
+    ],
+    "remarks": "packaging slightly crushed on top layer, contents undamaged"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0072",
+    "po_no": "PO-HLD-2026-0070",
+    "date": "2026-09-15",
+    "lines": [
+      {
+        "sku": "SKU-PRN-701",
+        "description": "Herbal Handwash Refill Pouch 750ml",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "42",
+        "rejected_qty": "0",
+        "remarks": null
+      },
+      {
+        "sku": "SKU-PRN-702",
+        "description": "HDPE Flip-Top Dispensing Cap 28mm",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "124",
+        "rejected_qty": "0",
+        "remarks": null
+      }
+    ],
+    "remarks": "gate entry #8821; forklift delayed, tally completed next morning"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0073",
+    "po_no": "PO-HLD-2026-0071",
+    "date": "2026-10-19",
+    "lines": [
+      {
+        "sku": "SKU-KVR-202",
+        "description": "Ashwagandha Root Powder Tin 250g",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "107",
+        "rejected_qty": "0",
+        "remarks": null
+      },
+      {
+        "sku": "SKU-PRN-702",
+        "description": "HDPE Flip-Top Dispensing Cap 28mm",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "49",
+        "rejected_qty": "0",
+        "remarks": null
+      }
+    ],
+    "remarks": "4 units dmg in transit kept aside in quarantine bay"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0074",
+    "po_no": "PO-HLD-2026-0072",
+    "date": "2026-11-20",
+    "lines": [
+      {
+        "sku": "SKU-KVR-201",
+        "description": "Cold Pressed Neem Oil 500ml Bottle",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "101",
+        "rejected_qty": "0",
+        "remarks": null
+      }
+    ],
+    "remarks": "batch #44B checked; seal intact, no shortage noticed"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0075",
+    "po_no": "PO-HLD-2026-0073",
+    "date": "2026-11-01",
+    "lines": [
+      {
+        "sku": "SKU-VLC-101",
+        "description": "Whey Isolate Standup Pouch 1kg",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "74",
+        "rejected_qty": "0",
+        "remarks": null
+      },
+      {
+        "sku": "SKU-SLS-402",
+        "description": "Recycled Poly Mailer 12x16in",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "111",
+        "rejected_qty": "0",
+        "remarks": "pallet 2 had loose strapping, recounted pcs = ok"
+      }
+    ],
+    "remarks": "packaging slightly crushed on top layer, contents undamaged"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0076",
+    "po_no": "PO-HLD-2026-0074",
+    "date": "2026-09-20",
+    "lines": [
+      {
+        "sku": "SKU-SLS-402",
+        "description": "Recycled Poly Mailer 12x16in",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "84",
+        "rejected_qty": "0",
+        "remarks": null
+      }
+    ],
+    "remarks": "recvd w/o packing list, matched against PO printout"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0077",
+    "po_no": "PO-HLD-2026-0075",
+    "date": "2026-09-20",
+    "lines": [
+      {
+        "sku": "SKU-PRN-701",
+        "description": "Herbal Handwash Refill Pouch 750ml",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "134",
+        "rejected_qty": "0",
+        "remarks": null
+      },
+      {
+        "sku": "SKU-TRV-501",
+        "description": "Organic Turmeric Finger Grade A 1kg",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "143",
+        "rejected_qty": "0",
+        "remarks": "Count verified manually at dock B; driver arrived 40 mins past slot"
+      }
+    ],
+    "remarks": "4 units dmg in transit kept aside in quarantine bay"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0078",
+    "po_no": "PO-HLD-2026-0076",
+    "date": "2026-09-25",
+    "lines": [
+      {
+        "sku": "SKU-VLC-102",
+        "description": "Electrolyte Sachet Box 30ct",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "92",
+        "rejected_qty": "3",
+        "remarks": "3 pcs rejected on QC; net accepted=89"
+      }
+    ],
+    "remarks": "pallet 2 had loose strapping, recounted pcs = ok"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0079",
+    "po_no": "PO-HLD-2026-0077",
+    "date": "2026-11-01",
+    "lines": [
+      {
+        "sku": "SKU-AUR-801",
+        "description": "Handwoven Jute Gift Hamper Basket",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "16",
+        "rejected_qty": "0",
+        "remarks": "4 units dmg in transit kept aside in quarantine bay"
+      },
+      {
+        "sku": "SKU-TRV-502",
+        "description": "Jaggery Powder Kraft Bag 5kg",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "12",
+        "rejected_qty": "0",
+        "remarks": "recvd w/o packing list, matched against PO printout"
+      }
+    ],
+    "remarks": "Batch 1 of 2; 4 units dmg in transit kept aside in quarantine bay"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0080",
+    "po_no": "PO-HLD-2026-0077",
+    "date": "2026-11-06",
+    "lines": [
+      {
+        "sku": "SKU-AUR-801",
+        "description": "Handwoven Jute Gift Hamper Basket",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "17",
+        "rejected_qty": "0",
+        "remarks": "packaging slightly crushed on top layer, contents undamaged"
+      },
+      {
+        "sku": "SKU-TRV-502",
+        "description": "Jaggery Powder Kraft Bag 5kg",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "13",
+        "rejected_qty": "0",
+        "remarks": "4 units dmg in transit kept aside in quarantine bay"
+      }
+    ],
+    "remarks": "Batch 2 of 2; 4 units dmg in transit kept aside in quarantine bay"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0081",
+    "po_no": "PO-HLD-2026-0078",
+    "date": "2026-09-23",
+    "lines": [
+      {
+        "sku": "SKU-ZST-602",
+        "description": "Corrugated 24-Can Master Carton",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "1000",
+        "rejected_qty": "0",
+        "remarks": "recvd w/o packing list, matched against PO printout"
+      }
+    ],
+    "remarks": "Count verified manually at dock B; driver arrived 40 mins past slot"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0082",
+    "po_no": "PO-HLD-2026-0079",
+    "date": "2026-10-24",
+    "lines": [
+      {
+        "sku": "SKU-ZST-601",
+        "description": "Sparkling Ginger Kombucha 330ml Can",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "54",
+        "rejected_qty": "0",
+        "remarks": "QC passed w/ minor outer label smudge, all units usable"
+      },
+      {
+        "sku": "SKU-VLC-101",
+        "description": "Whey Isolate Standup Pouch 1kg",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "112",
+        "rejected_qty": "0",
+        "remarks": "Unloaded in rain - outer shrinkwrap wet, inner boxes dry & intact"
+      }
+    ],
+    "remarks": "rcvd ok by Ramesh gate 3, 2 cartons slightly dented on corner but inner pcs fine"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0083",
+    "po_no": "PO-HLD-2026-0080",
+    "date": "2026-09-11",
+    "lines": [
+      {
+        "sku": "SKU-PRN-701",
+        "description": "Herbal Handwash Refill Pouch 750ml",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "142",
+        "rejected_qty": "0",
+        "remarks": null
+      }
+    ],
+    "remarks": "rcvd ok by Ramesh gate 3, 2 cartons slightly dented on corner but inner pcs fine"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0084",
+    "po_no": "PO-HLD-2026-0081",
+    "date": "2026-11-09",
+    "lines": [
+      {
+        "sku": "SKU-AUR-802",
+        "description": "Soy Wax Scented Jar Candle 200g",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "74",
+        "rejected_qty": "0",
+        "remarks": "recd late evening, supervisor signed provisional slip"
+      },
+      {
+        "sku": "SKU-SLS-401",
+        "description": "Combed Cotton Crew Tee Blank",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "49",
+        "rejected_qty": "0",
+        "remarks": "partial deliv - balance truck stuck at Bhiwandi checkpost"
+      }
+    ],
+    "remarks": "Batch 1 of 2; partial deliv - balance truck stuck at Bhiwandi checkpost"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0085",
+    "po_no": "PO-HLD-2026-0081",
+    "date": "2026-11-14",
+    "lines": [
+      {
+        "sku": "SKU-AUR-802",
+        "description": "Soy Wax Scented Jar Candle 200g",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "74",
+        "rejected_qty": "0",
+        "remarks": "Count verified manually at dock B; driver arrived 40 mins past slot"
+      },
+      {
+        "sku": "SKU-SLS-401",
+        "description": "Combed Cotton Crew Tee Blank",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "49",
+        "rejected_qty": "0",
+        "remarks": "gate entry #8821; forklift delayed, tally completed next morning"
+      }
+    ],
+    "remarks": "Batch 2 of 2; recvd w/o packing list, matched against PO printout"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0086",
+    "po_no": "PO-HLD-2026-0082",
+    "date": "2026-11-18",
+    "lines": [
+      {
+        "sku": "SKU-NKS-301",
+        "description": "Borosilicate Storage Jar 1200ml",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "81",
+        "rejected_qty": "0",
+        "remarks": null
+      },
+      {
+        "sku": "SKU-VLC-102",
+        "description": "Electrolyte Sachet Box 30ct",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "33",
+        "rejected_qty": "0",
+        "remarks": null
+      }
+    ],
+    "remarks": "pallet 2 had loose strapping, recounted pcs = ok"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0087",
+    "po_no": "PO-HLD-2026-0083",
+    "date": "2026-11-08",
+    "lines": [
+      {
+        "sku": "SKU-PRN-702",
+        "description": "HDPE Flip-Top Dispensing Cap 28mm",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "29",
+        "rejected_qty": "0",
+        "remarks": null
+      }
+    ],
+    "remarks": "recd late evening, supervisor signed provisional slip"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0088",
+    "po_no": "PO-HLD-2026-0084",
+    "date": "2026-09-13",
+    "lines": [
+      {
+        "sku": "SKU-NKS-301",
+        "description": "Borosilicate Storage Jar 1200ml",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "112",
+        "rejected_qty": "0",
+        "remarks": null
+      }
+    ],
+    "remarks": "QC passed w/ minor outer label smudge, all units usable"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0089",
+    "po_no": "PO-HLD-2026-0085",
+    "date": "2026-11-06",
+    "lines": [
+      {
+        "sku": "SKU-VLC-101",
+        "description": "Whey Isolate Standup Pouch 1kg",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "143",
+        "rejected_qty": "0",
+        "remarks": null
+      }
+    ],
+    "remarks": "QC passed w/ minor outer label smudge, all units usable"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0090",
+    "po_no": "PO-HLD-2026-0086",
+    "date": "2026-11-03",
+    "lines": [
+      {
+        "sku": "SKU-PRN-701",
+        "description": "Herbal Handwash Refill Pouch 750ml",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "39",
+        "rejected_qty": "0",
+        "remarks": "partial deliv - balance truck stuck at Bhiwandi checkpost"
+      }
+    ],
+    "remarks": "rcvd ok by Ramesh gate 3, 2 cartons slightly dented on corner but inner pcs fine"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0091",
+    "po_no": "PO-HLD-2026-0087",
+    "date": "2026-10-30",
+    "lines": [
+      {
+        "sku": "SKU-TRV-501",
+        "description": "Organic Turmeric Finger Grade A 1kg",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "120",
+        "rejected_qty": "0",
+        "remarks": "Unloaded in rain - outer shrinkwrap wet, inner boxes dry & intact"
+      },
+      {
+        "sku": "SKU-AUR-802",
+        "description": "Soy Wax Scented Jar Candle 200g",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "69",
+        "rejected_qty": "0",
+        "remarks": null
+      }
+    ],
+    "remarks": "Count verified manually at dock B; driver arrived 40 mins past slot"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0092",
+    "po_no": "PO-HLD-2026-0088",
+    "date": "2026-09-10",
+    "lines": [
+      {
+        "sku": "SKU-ZST-601",
+        "description": "Sparkling Ginger Kombucha 330ml Can",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "44",
+        "rejected_qty": "0",
+        "remarks": null
+      },
+      {
+        "sku": "SKU-KVR-202",
+        "description": "Ashwagandha Root Powder Tin 250g",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "83",
+        "rejected_qty": "0",
+        "remarks": "4 units dmg in transit kept aside in quarantine bay"
+      }
+    ],
+    "remarks": "Count verified manually at dock B; driver arrived 40 mins past slot"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0093",
+    "po_no": "PO-HLD-2026-0089",
+    "date": "2026-09-08",
+    "lines": [
+      {
+        "sku": "SKU-PRN-701",
+        "description": "Herbal Handwash Refill Pouch 750ml",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "93",
+        "rejected_qty": "0",
+        "remarks": "Count verified manually at dock B; driver arrived 40 mins past slot"
+      }
+    ],
+    "remarks": "rcvd ok by Ramesh gate 3, 2 cartons slightly dented on corner but inner pcs fine"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0094",
+    "po_no": "PO-HLD-2026-0090",
+    "date": "2026-09-18",
+    "lines": [
+      {
+        "sku": "SKU-VLC-102",
+        "description": "Electrolyte Sachet Box 30ct",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "29",
+        "rejected_qty": "0",
+        "remarks": "QC passed w/ minor outer label smudge, all units usable"
+      }
+    ],
+    "remarks": "rcvd ok by Ramesh gate 3, 2 cartons slightly dented on corner but inner pcs fine"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0095",
+    "po_no": "PO-HLD-2026-0091",
+    "date": "2026-09-18",
+    "lines": [
+      {
+        "sku": "SKU-KVR-202",
+        "description": "Ashwagandha Root Powder Tin 250g",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "89",
+        "rejected_qty": "0",
+        "remarks": "gate entry #8821; forklift delayed, tally completed next morning"
+      }
+    ],
+    "remarks": "batch #44B checked; seal intact, no shortage noticed"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0096",
+    "po_no": "PO-HLD-2026-0092",
+    "date": "2026-10-18",
+    "lines": [
+      {
+        "sku": "SKU-PRN-702",
+        "description": "HDPE Flip-Top Dispensing Cap 28mm",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "55",
+        "rejected_qty": "0",
+        "remarks": "rcvd ok by Ramesh gate 3, 2 cartons slightly dented on corner but inner pcs fine"
+      }
+    ],
+    "remarks": "Batch 1 of 2; recd late evening, supervisor signed provisional slip"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0097",
+    "po_no": "PO-HLD-2026-0092",
+    "date": "2026-10-23",
+    "lines": [
+      {
+        "sku": "SKU-PRN-702",
+        "description": "HDPE Flip-Top Dispensing Cap 28mm",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "55",
+        "rejected_qty": "0",
+        "remarks": "recd late evening, supervisor signed provisional slip"
+      }
+    ],
+    "remarks": "Batch 2 of 2; recd late evening, supervisor signed provisional slip"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0098",
+    "po_no": "PO-HLD-2026-0093",
+    "date": "2026-10-10",
+    "lines": [
+      {
+        "sku": "SKU-AUR-802",
+        "description": "Soy Wax Scented Jar Candle 200g",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "120",
+        "rejected_qty": "0",
+        "remarks": "rcvd ok by Ramesh gate 3, 2 cartons slightly dented on corner but inner pcs fine"
+      },
+      {
+        "sku": "SKU-AUR-801",
+        "description": "Handwoven Jute Gift Hamper Basket",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "73",
+        "rejected_qty": "0",
+        "remarks": null
+      }
+    ],
+    "remarks": "Unloaded in rain - outer shrinkwrap wet, inner boxes dry & intact"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0099",
+    "po_no": "PO-HLD-2026-0094",
+    "date": "2026-10-01",
+    "lines": [
+      {
+        "sku": "SKU-AUR-801",
+        "description": "Handwoven Jute Gift Hamper Basket",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "1000",
+        "rejected_qty": "0",
+        "remarks": null
+      }
+    ],
+    "remarks": "Count verified manually at dock B; driver arrived 40 mins past slot"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0100",
+    "po_no": "PO-HLD-2026-0095",
+    "date": "2026-09-19",
+    "lines": [
+      {
+        "sku": "SKU-ZST-601",
+        "description": "Sparkling Ginger Kombucha 330ml Can",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "97",
+        "rejected_qty": "0",
+        "remarks": null
+      },
+      {
+        "sku": "SKU-SLS-402",
+        "description": "Recycled Poly Mailer 12x16in",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "117",
+        "rejected_qty": "0",
+        "remarks": "packaging slightly crushed on top layer, contents undamaged"
+      }
+    ],
+    "remarks": "packaging slightly crushed on top layer, contents undamaged"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0101",
+    "po_no": "PO-HLD-2026-0096",
+    "date": "2026-10-02",
+    "lines": [
+      {
+        "sku": "SKU-VLC-101",
+        "description": "Whey Isolate Standup Pouch 1kg",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "59",
+        "rejected_qty": "0",
+        "remarks": null
+      }
+    ],
+    "remarks": "recvd w/o packing list, matched against PO printout"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0102",
+    "po_no": "PO-HLD-2026-0097",
+    "date": "2026-09-09",
+    "lines": [
+      {
+        "sku": "SKU-NKS-301",
+        "description": "Borosilicate Storage Jar 1200ml",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "117",
+        "rejected_qty": "0",
+        "remarks": "recd late evening, supervisor signed provisional slip"
+      },
+      {
+        "sku": "SKU-VLC-101",
+        "description": "Whey Isolate Standup Pouch 1kg",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "144",
+        "rejected_qty": "0",
+        "remarks": "Count verified manually at dock B; driver arrived 40 mins past slot"
+      }
+    ],
+    "remarks": "Count verified manually at dock B; driver arrived 40 mins past slot"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0103",
+    "po_no": "PO-HLD-2026-0098",
+    "date": "2026-11-05",
+    "lines": [
+      {
+        "sku": "SKU-KVR-202",
+        "description": "Ashwagandha Root Powder Tin 250g",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "72",
+        "rejected_qty": "0",
+        "remarks": null
+      }
+    ],
+    "remarks": "4 units dmg in transit kept aside in quarantine bay"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0104",
+    "po_no": "PO-HLD-2026-0099",
+    "date": "2026-11-09",
+    "lines": [
+      {
+        "sku": "SKU-NKS-302",
+        "description": "Bamboo Lid Glass Canister Set",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "52",
+        "rejected_qty": "0",
+        "remarks": null
+      }
+    ],
+    "remarks": "Count verified manually at dock B; driver arrived 40 mins past slot"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0105",
+    "po_no": "PO-HLD-2026-0100",
+    "date": "2026-09-24",
+    "lines": [
+      {
+        "sku": "SKU-ZST-602",
+        "description": "Corrugated 24-Can Master Carton",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "119",
+        "rejected_qty": "0",
+        "remarks": "recd late evening, supervisor signed provisional slip"
+      }
+    ],
+    "remarks": "recd late evening, supervisor signed provisional slip"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0106",
+    "po_no": "PO-HLD-2026-0101",
+    "date": "2026-09-17",
+    "lines": [
+      {
+        "sku": "SKU-AUR-801",
+        "description": "Handwoven Jute Gift Hamper Basket",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "95",
+        "rejected_qty": "0",
+        "remarks": null
+      }
+    ],
+    "remarks": "Unloaded in rain - outer shrinkwrap wet, inner boxes dry & intact"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0107",
+    "po_no": "PO-HLD-2026-0102",
+    "date": "2026-10-29",
+    "lines": [
+      {
+        "sku": "SKU-AUR-802",
+        "description": "Soy Wax Scented Jar Candle 200g",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "78",
+        "rejected_qty": "0",
+        "remarks": null
+      },
+      {
+        "sku": "SKU-ZST-601",
+        "description": "Sparkling Ginger Kombucha 330ml Can",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "117",
+        "rejected_qty": "0",
+        "remarks": "pallet 2 had loose strapping, recounted pcs = ok"
+      }
+    ],
+    "remarks": "QC passed w/ minor outer label smudge, all units usable"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0108",
+    "po_no": "PO-HLD-2026-0103",
+    "date": "2026-11-04",
+    "lines": [
+      {
+        "sku": "SKU-ZST-602",
+        "description": "Corrugated 24-Can Master Carton",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "45",
+        "rejected_qty": "0",
+        "remarks": null
+      },
+      {
+        "sku": "SKU-SLS-402",
+        "description": "Recycled Poly Mailer 12x16in",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "76",
+        "rejected_qty": "0",
+        "remarks": null
+      }
+    ],
+    "remarks": "Unloaded in rain - outer shrinkwrap wet, inner boxes dry & intact"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0109",
+    "po_no": "PO-HLD-2026-0104",
+    "date": "2026-09-28",
+    "lines": [
+      {
+        "sku": "SKU-AUR-801",
+        "description": "Handwoven Jute Gift Hamper Basket",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "38",
+        "rejected_qty": "0",
+        "remarks": null
+      },
+      {
+        "sku": "SKU-SLS-402",
+        "description": "Recycled Poly Mailer 12x16in",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "127",
+        "rejected_qty": "0",
+        "remarks": "4 units dmg in transit kept aside in quarantine bay"
+      }
+    ],
+    "remarks": "batch #44B checked; seal intact, no shortage noticed"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0110",
+    "po_no": "PO-HLD-2026-0105",
+    "date": "2026-09-25",
+    "lines": [
+      {
+        "sku": "SKU-AUR-801",
+        "description": "Handwoven Jute Gift Hamper Basket",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "39",
+        "rejected_qty": "0",
+        "remarks": null
+      }
+    ],
+    "remarks": "batch #44B checked; seal intact, no shortage noticed"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0111",
+    "po_no": "PO-HLD-2026-0106",
+    "date": "2026-09-19",
+    "lines": [
+      {
+        "sku": "SKU-SLS-402",
+        "description": "Recycled Poly Mailer 12x16in",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "39",
+        "rejected_qty": "0",
+        "remarks": "rcvd ok by Ramesh gate 3, 2 cartons slightly dented on corner but inner pcs fine"
+      }
+    ],
+    "remarks": "Count verified manually at dock B; driver arrived 40 mins past slot"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0112",
+    "po_no": "PO-HLD-2026-0107",
+    "date": "2026-09-06",
+    "lines": [
+      {
+        "sku": "SKU-VLC-101",
+        "description": "Whey Isolate Standup Pouch 1kg",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "22",
+        "rejected_qty": "0",
+        "remarks": "packaging slightly crushed on top layer, contents undamaged"
+      }
+    ],
+    "remarks": "packaging slightly crushed on top layer, contents undamaged"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0113",
+    "po_no": "PO-HLD-2026-0108",
+    "date": "2026-10-04",
+    "lines": [
+      {
+        "sku": "SKU-TRV-501",
+        "description": "Organic Turmeric Finger Grade A 1kg",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "117",
+        "rejected_qty": "0",
+        "remarks": null
+      },
+      {
+        "sku": "SKU-PRN-701",
+        "description": "Herbal Handwash Refill Pouch 750ml",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "93",
+        "rejected_qty": "0",
+        "remarks": "QC passed w/ minor outer label smudge, all units usable"
+      }
+    ],
+    "remarks": "rcvd ok by Ramesh gate 3, 2 cartons slightly dented on corner but inner pcs fine"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0114",
+    "po_no": "PO-HLD-2026-0109",
+    "date": "2026-10-23",
+    "lines": [
+      {
+        "sku": "SKU-PRN-702",
+        "description": "HDPE Flip-Top Dispensing Cap 28mm",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "112",
+        "rejected_qty": "0",
+        "remarks": "recd late evening, supervisor signed provisional slip"
+      }
+    ],
+    "remarks": "QC passed w/ minor outer label smudge, all units usable"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0115",
+    "po_no": "PO-HLD-2026-0110",
+    "date": "2026-10-25",
+    "lines": [
+      {
+        "sku": "SKU-KVR-201",
+        "description": "Cold Pressed Neem Oil 500ml Bottle",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "78",
+        "rejected_qty": "0",
+        "remarks": null
+      }
+    ],
+    "remarks": "Count verified manually at dock B; driver arrived 40 mins past slot"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0116",
+    "po_no": "PO-HLD-2026-0111",
+    "date": "2026-10-18",
+    "lines": [
+      {
+        "sku": "SKU-SLS-401",
+        "description": "Combed Cotton Crew Tee Blank",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "89",
+        "rejected_qty": "0",
+        "remarks": null
+      },
+      {
+        "sku": "SKU-VLC-101",
+        "description": "Whey Isolate Standup Pouch 1kg",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "119",
+        "rejected_qty": "0",
+        "remarks": "batch #44B checked; seal intact, no shortage noticed"
+      }
+    ],
+    "remarks": "Unloaded in rain - outer shrinkwrap wet, inner boxes dry & intact"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0117",
+    "po_no": "PO-HLD-2026-0112",
+    "date": "2026-10-02",
+    "lines": [
+      {
+        "sku": "SKU-AUR-802",
+        "description": "Soy Wax Scented Jar Candle 200g",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "127",
+        "rejected_qty": "0",
+        "remarks": "packaging slightly crushed on top layer, contents undamaged"
+      },
+      {
+        "sku": "SKU-PRN-701",
+        "description": "Herbal Handwash Refill Pouch 750ml",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "116",
+        "rejected_qty": "0",
+        "remarks": "QC passed w/ minor outer label smudge, all units usable"
+      }
+    ],
+    "remarks": "Count verified manually at dock B; driver arrived 40 mins past slot"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0118",
+    "po_no": "PO-HLD-2026-0113",
+    "date": "2026-09-18",
+    "lines": [
+      {
+        "sku": "SKU-ZST-601",
+        "description": "Sparkling Ginger Kombucha 330ml Can",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "25",
+        "rejected_qty": "0",
+        "remarks": "4 units dmg in transit kept aside in quarantine bay"
+      }
+    ],
+    "remarks": "recd late evening, supervisor signed provisional slip"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0119",
+    "po_no": "PO-HLD-2026-0114",
+    "date": "2026-10-06",
+    "lines": [
+      {
+        "sku": "SKU-NKS-302",
+        "description": "Bamboo Lid Glass Canister Set",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "23",
+        "rejected_qty": "0",
+        "remarks": "partial deliv - balance truck stuck at Bhiwandi checkpost"
+      }
+    ],
+    "remarks": "Batch 1 of 2; QC passed w/ minor outer label smudge, all units usable"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0120",
+    "po_no": "PO-HLD-2026-0114",
+    "date": "2026-10-11",
+    "lines": [
+      {
+        "sku": "SKU-NKS-302",
+        "description": "Bamboo Lid Glass Canister Set",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "24",
+        "rejected_qty": "0",
+        "remarks": "rcvd ok by Ramesh gate 3, 2 cartons slightly dented on corner but inner pcs fine"
+      }
+    ],
+    "remarks": "Batch 2 of 2; Unloaded in rain - outer shrinkwrap wet, inner boxes dry & intact"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0121",
+    "po_no": "PO-HLD-2026-0115",
+    "date": "2026-10-18",
+    "lines": [
+      {
+        "sku": "SKU-AUR-802",
+        "description": "Soy Wax Scented Jar Candle 200g",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "82",
+        "rejected_qty": "0",
+        "remarks": null
+      },
+      {
+        "sku": "SKU-TRV-501",
+        "description": "Organic Turmeric Finger Grade A 1kg",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "126",
+        "rejected_qty": "0",
+        "remarks": null
+      }
+    ],
+    "remarks": "partial deliv - balance truck stuck at Bhiwandi checkpost"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0122",
+    "po_no": "PO-HLD-2026-0116",
+    "date": "2026-10-30",
+    "lines": [
+      {
+        "sku": "SKU-SLS-402",
+        "description": "Recycled Poly Mailer 12x16in",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "15",
+        "rejected_qty": "0",
+        "remarks": "QC passed w/ minor outer label smudge, all units usable"
+      }
+    ],
+    "remarks": "Batch 1 of 2; Count verified manually at dock B; driver arrived 40 mins past slot"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0123",
+    "po_no": "PO-HLD-2026-0116",
+    "date": "2026-11-04",
+    "lines": [
+      {
+        "sku": "SKU-SLS-402",
+        "description": "Recycled Poly Mailer 12x16in",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "16",
+        "rejected_qty": "0",
+        "remarks": "Unloaded in rain - outer shrinkwrap wet, inner boxes dry & intact"
+      }
+    ],
+    "remarks": "Batch 2 of 2; Unloaded in rain - outer shrinkwrap wet, inner boxes dry & intact"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0124",
+    "po_no": "PO-HLD-2026-0117",
+    "date": "2026-09-29",
+    "lines": [
+      {
+        "sku": "SKU-VLC-101",
+        "description": "Whey Isolate Standup Pouch 1kg",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "66",
+        "rejected_qty": "0",
+        "remarks": null
+      }
+    ],
+    "remarks": "QC passed w/ minor outer label smudge, all units usable"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0125",
+    "po_no": "PO-HLD-2026-0118",
+    "date": "2026-09-22",
+    "lines": [
+      {
+        "sku": "SKU-AUR-802",
+        "description": "Soy Wax Scented Jar Candle 200g",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "122",
+        "rejected_qty": "0",
+        "remarks": "QC passed w/ minor outer label smudge, all units usable"
+      }
+    ],
+    "remarks": "4 units dmg in transit kept aside in quarantine bay"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0126",
+    "po_no": "PO-HLD-2026-0119",
+    "date": "2026-09-18",
+    "lines": [
+      {
+        "sku": "SKU-TRV-501",
+        "description": "Organic Turmeric Finger Grade A 1kg",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "26",
+        "rejected_qty": "0",
+        "remarks": null
+      },
+      {
+        "sku": "SKU-AUR-802",
+        "description": "Soy Wax Scented Jar Candle 200g",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "81",
+        "rejected_qty": "0",
+        "remarks": "recd late evening, supervisor signed provisional slip"
+      }
+    ],
+    "remarks": "gate entry #8821; forklift delayed, tally completed next morning"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0127",
+    "po_no": "PO-HLD-2026-0120",
+    "date": "2026-11-08",
+    "lines": [
+      {
+        "sku": "SKU-SLS-401",
+        "description": "Combed Cotton Crew Tee Blank",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "23",
+        "rejected_qty": "0",
+        "remarks": "batch #44B checked; seal intact, no shortage noticed"
+      }
+    ],
+    "remarks": "Batch 1 of 2; pallet 2 had loose strapping, recounted pcs = ok"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0128",
+    "po_no": "PO-HLD-2026-0120",
+    "date": "2026-11-13",
+    "lines": [
+      {
+        "sku": "SKU-SLS-401",
+        "description": "Combed Cotton Crew Tee Blank",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "23",
+        "rejected_qty": "0",
+        "remarks": "batch #44B checked; seal intact, no shortage noticed"
+      }
+    ],
+    "remarks": "Batch 2 of 2; gate entry #8821; forklift delayed, tally completed next morning"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0129",
+    "po_no": "PO-HLD-2026-0121",
+    "date": "2026-11-08",
+    "lines": [
+      {
+        "sku": "SKU-PRN-702",
+        "description": "HDPE Flip-Top Dispensing Cap 28mm",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "12",
+        "rejected_qty": "0",
+        "remarks": "Count verified manually at dock B; driver arrived 40 mins past slot"
+      },
+      {
+        "sku": "SKU-PRN-701",
+        "description": "Herbal Handwash Refill Pouch 750ml",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "68",
+        "rejected_qty": "0",
+        "remarks": "QC passed w/ minor outer label smudge, all units usable"
+      }
+    ],
+    "remarks": "Batch 1 of 2; QC passed w/ minor outer label smudge, all units usable"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0130",
+    "po_no": "PO-HLD-2026-0121",
+    "date": "2026-11-13",
+    "lines": [
+      {
+        "sku": "SKU-PRN-702",
+        "description": "HDPE Flip-Top Dispensing Cap 28mm",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "13",
+        "rejected_qty": "0",
+        "remarks": "recvd w/o packing list, matched against PO printout"
+      },
+      {
+        "sku": "SKU-PRN-701",
+        "description": "Herbal Handwash Refill Pouch 750ml",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "68",
+        "rejected_qty": "0",
+        "remarks": "gate entry #8821; forklift delayed, tally completed next morning"
+      }
+    ],
+    "remarks": "Batch 2 of 2; batch #44B checked; seal intact, no shortage noticed"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0131",
+    "po_no": "PO-HLD-2026-0122",
+    "date": "2026-11-01",
+    "lines": [
+      {
+        "sku": "SKU-VLC-101",
+        "description": "Whey Isolate Standup Pouch 1kg",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "135",
+        "rejected_qty": "0",
+        "remarks": "batch #44B checked; seal intact, no shortage noticed"
+      },
+      {
+        "sku": "SKU-ZST-601",
+        "description": "Sparkling Ginger Kombucha 330ml Can",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "144",
+        "rejected_qty": "0",
+        "remarks": "recvd w/o packing list, matched against PO printout"
+      }
+    ],
+    "remarks": "recvd w/o packing list, matched against PO printout"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0132",
+    "po_no": "PO-HLD-2026-0123",
+    "date": "2026-09-25",
+    "lines": [
+      {
+        "sku": "SKU-ZST-601",
+        "description": "Sparkling Ginger Kombucha 330ml Can",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "98",
+        "rejected_qty": "0",
+        "remarks": null
+      },
+      {
+        "sku": "SKU-PRN-701",
+        "description": "Herbal Handwash Refill Pouch 750ml",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "72",
+        "rejected_qty": "0",
+        "remarks": null
+      }
+    ],
+    "remarks": "Unloaded in rain - outer shrinkwrap wet, inner boxes dry & intact"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0133",
+    "po_no": "PO-HLD-2026-0124",
+    "date": "2026-09-09",
+    "lines": [
+      {
+        "sku": "SKU-AUR-801",
+        "description": "Handwoven Jute Gift Hamper Basket",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "144",
+        "rejected_qty": "3",
+        "remarks": "3 pcs rejected on QC; net accepted=141"
+      }
+    ],
+    "remarks": "recvd w/o packing list, matched against PO printout"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0134",
+    "po_no": "PO-HLD-2026-0125",
+    "date": "2026-11-14",
+    "lines": [
+      {
+        "sku": "SKU-KVR-201",
+        "description": "Cold Pressed Neem Oil 500ml Bottle",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "66",
+        "rejected_qty": "0",
+        "remarks": "recd late evening, supervisor signed provisional slip"
+      },
+      {
+        "sku": "SKU-PRN-702",
+        "description": "HDPE Flip-Top Dispensing Cap 28mm",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "73",
+        "rejected_qty": "0",
+        "remarks": null
+      }
+    ],
+    "remarks": "packaging slightly crushed on top layer, contents undamaged"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0135",
+    "po_no": "PO-HLD-2026-0126",
+    "date": "2026-09-19",
+    "lines": [
+      {
+        "sku": "SKU-KVR-202",
+        "description": "Ashwagandha Root Powder Tin 250g",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "240",
+        "rejected_qty": "0",
+        "remarks": "QC passed w/ minor outer label smudge, all units usable"
+      }
+    ],
+    "remarks": "QC passed w/ minor outer label smudge, all units usable"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0136",
+    "po_no": "PO-HLD-2026-0127",
+    "date": "2026-09-23",
+    "lines": [
+      {
+        "sku": "SKU-NKS-301",
+        "description": "Borosilicate Storage Jar 1200ml",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "44",
+        "rejected_qty": "0",
+        "remarks": "Unloaded in rain - outer shrinkwrap wet, inner boxes dry & intact"
+      },
+      {
+        "sku": "SKU-PRN-702",
+        "description": "HDPE Flip-Top Dispensing Cap 28mm",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "75",
+        "rejected_qty": "0",
+        "remarks": null
+      }
+    ],
+    "remarks": "partial deliv - balance truck stuck at Bhiwandi checkpost"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0137",
+    "po_no": "PO-HLD-2026-0128",
+    "date": "2026-10-14",
+    "lines": [
+      {
+        "sku": "SKU-ZST-602",
+        "description": "Corrugated 24-Can Master Carton",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "93",
+        "rejected_qty": "0",
+        "remarks": null
+      }
+    ],
+    "remarks": "pallet 2 had loose strapping, recounted pcs = ok"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0138",
+    "po_no": "PO-HLD-2026-0129",
+    "date": "2026-09-13",
+    "lines": [
+      {
+        "sku": "SKU-TRV-501",
+        "description": "Organic Turmeric Finger Grade A 1kg",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "80",
+        "rejected_qty": "0",
+        "remarks": null
+      },
+      {
+        "sku": "SKU-PRN-701",
+        "description": "Herbal Handwash Refill Pouch 750ml",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "22",
+        "rejected_qty": "0",
+        "remarks": "partial deliv - balance truck stuck at Bhiwandi checkpost"
+      }
+    ],
+    "remarks": "pallet 2 had loose strapping, recounted pcs = ok"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0139",
+    "po_no": "PO-HLD-2026-0130",
+    "date": "2026-09-11",
+    "lines": [
+      {
+        "sku": "SKU-ZST-602",
+        "description": "Corrugated 24-Can Master Carton",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "123",
+        "rejected_qty": "0",
+        "remarks": "packaging slightly crushed on top layer, contents undamaged"
+      }
+    ],
+    "remarks": "rcvd ok by Ramesh gate 3, 2 cartons slightly dented on corner but inner pcs fine"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0140",
+    "po_no": "PO-HLD-2026-0131",
+    "date": "2026-10-08",
+    "lines": [
+      {
+        "sku": "SKU-SLS-401",
+        "description": "Combed Cotton Crew Tee Blank",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "147",
+        "rejected_qty": "0",
+        "remarks": null
+      }
+    ],
+    "remarks": "partial deliv - balance truck stuck at Bhiwandi checkpost"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0141",
+    "po_no": "PO-HLD-2026-0132",
+    "date": "2026-10-23",
+    "lines": [
+      {
+        "sku": "SKU-AUR-801",
+        "description": "Handwoven Jute Gift Hamper Basket",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "93",
+        "rejected_qty": "0",
+        "remarks": null
+      },
+      {
+        "sku": "SKU-AUR-802",
+        "description": "Soy Wax Scented Jar Candle 200g",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "94",
+        "rejected_qty": "0",
+        "remarks": "gate entry #8821; forklift delayed, tally completed next morning"
+      }
+    ],
+    "remarks": "recvd w/o packing list, matched against PO printout"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0142",
+    "po_no": "PO-HLD-2026-0133",
+    "date": "2026-10-30",
+    "lines": [
+      {
+        "sku": "SKU-AUR-801",
+        "description": "Handwoven Jute Gift Hamper Basket",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "360",
+        "rejected_qty": "0",
+        "remarks": "gate entry #8821; forklift delayed, tally completed next morning"
+      }
+    ],
+    "remarks": "rcvd ok by Ramesh gate 3, 2 cartons slightly dented on corner but inner pcs fine"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0143",
+    "po_no": "PO-HLD-2026-0134",
+    "date": "2026-10-18",
+    "lines": [
+      {
+        "sku": "SKU-VLC-101",
+        "description": "Whey Isolate Standup Pouch 1kg",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "110",
+        "rejected_qty": "0",
+        "remarks": "Count verified manually at dock B; driver arrived 40 mins past slot"
+      },
+      {
+        "sku": "SKU-KVR-202",
+        "description": "Ashwagandha Root Powder Tin 250g",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "70",
+        "rejected_qty": "0",
+        "remarks": null
+      }
+    ],
+    "remarks": "batch #44B checked; seal intact, no shortage noticed"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0144",
+    "po_no": "PO-HLD-2026-0135",
+    "date": "2026-11-02",
+    "lines": [
+      {
+        "sku": "SKU-AUR-801",
+        "description": "Handwoven Jute Gift Hamper Basket",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "46",
+        "rejected_qty": "0",
+        "remarks": null
+      },
+      {
+        "sku": "SKU-SLS-402",
+        "description": "Recycled Poly Mailer 12x16in",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "104",
+        "rejected_qty": "0",
+        "remarks": "QC passed w/ minor outer label smudge, all units usable"
+      }
+    ],
+    "remarks": "batch #44B checked; seal intact, no shortage noticed"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0145",
+    "po_no": "PO-HLD-2026-0136",
+    "date": "2026-09-26",
+    "lines": [
+      {
+        "sku": "SKU-VLC-101",
+        "description": "Whey Isolate Standup Pouch 1kg",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "43",
+        "rejected_qty": "0",
+        "remarks": "batch #44B checked; seal intact, no shortage noticed"
+      }
+    ],
+    "remarks": "Batch 1 of 2; recvd w/o packing list, matched against PO printout"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0146",
+    "po_no": "PO-HLD-2026-0136",
+    "date": "2026-10-01",
+    "lines": [
+      {
+        "sku": "SKU-VLC-101",
+        "description": "Whey Isolate Standup Pouch 1kg",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "43",
+        "rejected_qty": "0",
+        "remarks": "packaging slightly crushed on top layer, contents undamaged"
+      }
+    ],
+    "remarks": "Batch 2 of 2; gate entry #8821; forklift delayed, tally completed next morning"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0147",
+    "po_no": "PO-HLD-2026-0137",
+    "date": "2026-09-15",
+    "lines": [
+      {
+        "sku": "SKU-SLS-401",
+        "description": "Combed Cotton Crew Tee Blank",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "40",
+        "rejected_qty": "0",
+        "remarks": "partial deliv - balance truck stuck at Bhiwandi checkpost"
+      }
+    ],
+    "remarks": "Unloaded in rain - outer shrinkwrap wet, inner boxes dry & intact"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0148",
+    "po_no": "PO-HLD-2026-0138",
+    "date": "2026-10-10",
+    "lines": [
+      {
+        "sku": "SKU-TRV-502",
+        "description": "Jaggery Powder Kraft Bag 5kg",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "90",
+        "rejected_qty": "0",
+        "remarks": null
+      }
+    ],
+    "remarks": "packaging slightly crushed on top layer, contents undamaged"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0149",
+    "po_no": "PO-HLD-2026-0139",
+    "date": "2026-10-13",
+    "lines": [
+      {
+        "sku": "SKU-NKS-301",
+        "description": "Borosilicate Storage Jar 1200ml",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "132",
+        "rejected_qty": "0",
+        "remarks": null
+      }
+    ],
+    "remarks": "recvd w/o packing list, matched against PO printout"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0150",
+    "po_no": "PO-HLD-2026-0140",
+    "date": "2026-09-14",
+    "lines": [
+      {
+        "sku": "SKU-ZST-602",
+        "description": "Corrugated 24-Can Master Carton",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "54",
+        "rejected_qty": "0",
+        "remarks": "QC passed w/ minor outer label smudge, all units usable"
+      },
+      {
+        "sku": "SKU-PRN-701",
+        "description": "Herbal Handwash Refill Pouch 750ml",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "107",
+        "rejected_qty": "0",
+        "remarks": null
+      }
+    ],
+    "remarks": "QC passed w/ minor outer label smudge, all units usable"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0151",
+    "po_no": "PO-HLD-2026-0141",
+    "date": "2026-10-31",
+    "lines": [
+      {
+        "sku": "SKU-KVR-202",
+        "description": "Ashwagandha Root Powder Tin 250g",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "133",
+        "rejected_qty": "0",
+        "remarks": "Unloaded in rain - outer shrinkwrap wet, inner boxes dry & intact"
+      }
+    ],
+    "remarks": "pallet 2 had loose strapping, recounted pcs = ok"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0152",
+    "po_no": "PO-HLD-2026-0142",
+    "date": "2026-10-26",
+    "lines": [
+      {
+        "sku": "SKU-PRN-701",
+        "description": "Herbal Handwash Refill Pouch 750ml",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "89",
+        "rejected_qty": "0",
+        "remarks": "packaging slightly crushed on top layer, contents undamaged"
+      }
+    ],
+    "remarks": "pallet 2 had loose strapping, recounted pcs = ok"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0153",
+    "po_no": "PO-HLD-2026-0143",
+    "date": "2026-10-31",
+    "lines": [
+      {
+        "sku": "SKU-VLC-102",
+        "description": "Electrolyte Sachet Box 30ct",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "39",
+        "rejected_qty": "0",
+        "remarks": null
+      },
+      {
+        "sku": "SKU-ZST-602",
+        "description": "Corrugated 24-Can Master Carton",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "137",
+        "rejected_qty": "0",
+        "remarks": "recvd w/o packing list, matched against PO printout"
+      }
+    ],
+    "remarks": "4 units dmg in transit kept aside in quarantine bay"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0154",
+    "po_no": "PO-HLD-2026-0144",
+    "date": "2026-11-02",
+    "lines": [
+      {
+        "sku": "SKU-TRV-501",
+        "description": "Organic Turmeric Finger Grade A 1kg",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "29",
+        "rejected_qty": "3",
+        "remarks": "3 pcs rejected on QC; net accepted=26"
+      },
+      {
+        "sku": "SKU-VLC-101",
+        "description": "Whey Isolate Standup Pouch 1kg",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "43",
+        "rejected_qty": "3",
+        "remarks": "3 pcs rejected on QC; net accepted=40"
+      }
+    ],
+    "remarks": "Unloaded in rain - outer shrinkwrap wet, inner boxes dry & intact"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0155",
+    "po_no": "PO-HLD-2026-0145",
+    "date": "2026-10-20",
+    "lines": [
+      {
+        "sku": "SKU-VLC-101",
+        "description": "Whey Isolate Standup Pouch 1kg",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "35",
+        "rejected_qty": "0",
+        "remarks": "batch #44B checked; seal intact, no shortage noticed"
+      },
+      {
+        "sku": "SKU-SLS-402",
+        "description": "Recycled Poly Mailer 12x16in",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "27",
+        "rejected_qty": "0",
+        "remarks": null
+      }
+    ],
+    "remarks": "Unloaded in rain - outer shrinkwrap wet, inner boxes dry & intact"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0156",
+    "po_no": "PO-HLD-2026-0146",
+    "date": "2026-09-07",
+    "lines": [
+      {
+        "sku": "SKU-KVR-202",
+        "description": "Ashwagandha Root Powder Tin 250g",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "39",
+        "rejected_qty": "0",
+        "remarks": "gate entry #8821; forklift delayed, tally completed next morning"
+      }
+    ],
+    "remarks": "partial deliv - balance truck stuck at Bhiwandi checkpost"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0157",
+    "po_no": "PO-HLD-2026-0147",
+    "date": "2026-10-10",
+    "lines": [
+      {
+        "sku": "SKU-VLC-101",
+        "description": "Whey Isolate Standup Pouch 1kg",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "142",
+        "rejected_qty": "0",
+        "remarks": null
+      },
+      {
+        "sku": "SKU-ZST-602",
+        "description": "Corrugated 24-Can Master Carton",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "65",
+        "rejected_qty": "0",
+        "remarks": "packaging slightly crushed on top layer, contents undamaged"
+      }
+    ],
+    "remarks": "partial deliv - balance truck stuck at Bhiwandi checkpost"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0158",
+    "po_no": "PO-HLD-2026-0148",
+    "date": "2026-10-10",
+    "lines": [
+      {
+        "sku": "SKU-PRN-701",
+        "description": "Herbal Handwash Refill Pouch 750ml",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "55",
+        "rejected_qty": "0",
+        "remarks": null
+      }
+    ],
+    "remarks": "QC passed w/ minor outer label smudge, all units usable"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0159",
+    "po_no": "PO-HLD-2026-0149",
+    "date": "2026-10-17",
+    "lines": [
+      {
+        "sku": "SKU-NKS-301",
+        "description": "Borosilicate Storage Jar 1200ml",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "79",
+        "rejected_qty": "0",
+        "remarks": null
+      },
+      {
+        "sku": "SKU-PRN-701",
+        "description": "Herbal Handwash Refill Pouch 750ml",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "97",
+        "rejected_qty": "0",
+        "remarks": "pallet 2 had loose strapping, recounted pcs = ok"
+      }
+    ],
+    "remarks": "batch #44B checked; seal intact, no shortage noticed"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0160",
+    "po_no": "PO-HLD-2026-0150",
+    "date": "2026-10-13",
+    "lines": [
+      {
+        "sku": "SKU-PRN-702",
+        "description": "HDPE Flip-Top Dispensing Cap 28mm",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "72",
+        "rejected_qty": "0",
+        "remarks": null
+      },
+      {
+        "sku": "SKU-KVR-201",
+        "description": "Cold Pressed Neem Oil 500ml Bottle",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "68",
+        "rejected_qty": "0",
+        "remarks": "recvd w/o packing list, matched against PO printout"
+      }
+    ],
+    "remarks": "batch #44B checked; seal intact, no shortage noticed"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0161",
+    "po_no": "PO-HLD-2026-0151",
+    "date": "2026-10-14",
+    "lines": [
+      {
+        "sku": "SKU-KVR-202",
+        "description": "Ashwagandha Root Powder Tin 250g",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "59",
+        "rejected_qty": "0",
+        "remarks": "gate entry #8821; forklift delayed, tally completed next morning"
+      }
+    ],
+    "remarks": "packaging slightly crushed on top layer, contents undamaged"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0162",
+    "po_no": "PO-HLD-2026-0152",
+    "date": "2026-10-16",
+    "lines": [
+      {
+        "sku": "SKU-SLS-402",
+        "description": "Recycled Poly Mailer 12x16in",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "111",
+        "rejected_qty": "0",
+        "remarks": null
+      }
+    ],
+    "remarks": "partial deliv - balance truck stuck at Bhiwandi checkpost"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0163",
+    "po_no": "PO-HLD-2026-0153",
+    "date": "2026-09-08",
+    "lines": [
+      {
+        "sku": "SKU-TRV-501",
+        "description": "Organic Turmeric Finger Grade A 1kg",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "143",
+        "rejected_qty": "3",
+        "remarks": "3 pcs rejected on QC; net accepted=140"
+      },
+      {
+        "sku": "SKU-KVR-201",
+        "description": "Cold Pressed Neem Oil 500ml Bottle",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "80",
+        "rejected_qty": "3",
+        "remarks": "3 pcs rejected on QC; net accepted=77"
+      }
+    ],
+    "remarks": "partial deliv - balance truck stuck at Bhiwandi checkpost"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0164",
+    "po_no": "PO-HLD-2026-0154",
+    "date": "2026-11-03",
+    "lines": [
+      {
+        "sku": "SKU-VLC-101",
+        "description": "Whey Isolate Standup Pouch 1kg",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "137",
+        "rejected_qty": "0",
+        "remarks": null
+      }
+    ],
+    "remarks": "recvd w/o packing list, matched against PO printout"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0165",
+    "po_no": "PO-HLD-2026-0155",
+    "date": "2026-10-29",
+    "lines": [
+      {
+        "sku": "SKU-PRN-702",
+        "description": "HDPE Flip-Top Dispensing Cap 28mm",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "61",
+        "rejected_qty": "0",
+        "remarks": "QC passed w/ minor outer label smudge, all units usable"
+      },
+      {
+        "sku": "SKU-AUR-801",
+        "description": "Handwoven Jute Gift Hamper Basket",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "120",
+        "rejected_qty": "0",
+        "remarks": null
+      }
+    ],
+    "remarks": "Unloaded in rain - outer shrinkwrap wet, inner boxes dry & intact"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0166",
+    "po_no": "PO-HLD-2026-0156",
+    "date": "2026-10-23",
+    "lines": [
+      {
+        "sku": "SKU-PRN-701",
+        "description": "Herbal Handwash Refill Pouch 750ml",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "35",
+        "rejected_qty": "0",
+        "remarks": null
+      }
+    ],
+    "remarks": "Unloaded in rain - outer shrinkwrap wet, inner boxes dry & intact"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0167",
+    "po_no": "PO-HLD-2026-0157",
+    "date": "2026-11-09",
+    "lines": [
+      {
+        "sku": "SKU-ZST-601",
+        "description": "Sparkling Ginger Kombucha 330ml Can",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "67",
+        "rejected_qty": "0",
+        "remarks": null
+      }
+    ],
+    "remarks": "QC passed w/ minor outer label smudge, all units usable"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0168",
+    "po_no": "PO-HLD-2026-0158",
+    "date": "2026-11-04",
+    "lines": [
+      {
+        "sku": "SKU-TRV-501",
+        "description": "Organic Turmeric Finger Grade A 1kg",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "97",
+        "rejected_qty": "0",
+        "remarks": "QC passed w/ minor outer label smudge, all units usable"
+      }
+    ],
+    "remarks": "partial deliv - balance truck stuck at Bhiwandi checkpost"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0169",
+    "po_no": "PO-HLD-2026-0159",
+    "date": "2026-10-28",
+    "lines": [
+      {
+        "sku": "SKU-KVR-202",
+        "description": "Ashwagandha Root Powder Tin 250g",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "53",
+        "rejected_qty": "0",
+        "remarks": null
+      }
+    ],
+    "remarks": "recd late evening, supervisor signed provisional slip"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0170",
+    "po_no": "PO-HLD-2026-0160",
+    "date": "2026-11-06",
+    "lines": [
+      {
+        "sku": "SKU-NKS-301",
+        "description": "Borosilicate Storage Jar 1200ml",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "99",
+        "rejected_qty": "0",
+        "remarks": null
+      }
+    ],
+    "remarks": "4 units dmg in transit kept aside in quarantine bay"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0171",
+    "po_no": "PO-HLD-2026-0161",
+    "date": "2026-10-08",
+    "lines": [
+      {
+        "sku": "SKU-AUR-801",
+        "description": "Handwoven Jute Gift Hamper Basket",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "118",
+        "rejected_qty": "0",
+        "remarks": null
+      }
+    ],
+    "remarks": "partial deliv - balance truck stuck at Bhiwandi checkpost"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0172",
+    "po_no": "PO-HLD-2026-0162",
+    "date": "2026-09-28",
+    "lines": [
+      {
+        "sku": "SKU-NKS-302",
+        "description": "Bamboo Lid Glass Canister Set",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "70",
+        "rejected_qty": "3",
+        "remarks": "3 pcs rejected on QC; net accepted=67"
+      }
+    ],
+    "remarks": "4 units dmg in transit kept aside in quarantine bay"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0173",
+    "po_no": "PO-HLD-2026-0163",
+    "date": "2026-09-29",
+    "lines": [
+      {
+        "sku": "SKU-AUR-802",
+        "description": "Soy Wax Scented Jar Candle 200g",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "69",
+        "rejected_qty": "0",
+        "remarks": "4 units dmg in transit kept aside in quarantine bay"
+      }
+    ],
+    "remarks": "Batch 1 of 2; QC passed w/ minor outer label smudge, all units usable"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0174",
+    "po_no": "PO-HLD-2026-0163",
+    "date": "2026-10-04",
+    "lines": [
+      {
+        "sku": "SKU-AUR-802",
+        "description": "Soy Wax Scented Jar Candle 200g",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "69",
+        "rejected_qty": "0",
+        "remarks": "batch #44B checked; seal intact, no shortage noticed"
+      }
+    ],
+    "remarks": "Batch 2 of 2; pallet 2 had loose strapping, recounted pcs = ok"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0175",
+    "po_no": "PO-HLD-2026-0164",
+    "date": "2026-09-07",
+    "lines": [
+      {
+        "sku": "SKU-ZST-601",
+        "description": "Sparkling Ginger Kombucha 330ml Can",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "99",
+        "rejected_qty": "0",
+        "remarks": null
+      },
+      {
+        "sku": "SKU-PRN-702",
+        "description": "HDPE Flip-Top Dispensing Cap 28mm",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "44",
+        "rejected_qty": "0",
+        "remarks": null
+      }
+    ],
+    "remarks": "recvd w/o packing list, matched against PO printout"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0176",
+    "po_no": "PO-HLD-2026-0165",
+    "date": "2026-10-31",
+    "lines": [
+      {
+        "sku": "SKU-ZST-601",
+        "description": "Sparkling Ginger Kombucha 330ml Can",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "81",
+        "rejected_qty": "0",
+        "remarks": "packaging slightly crushed on top layer, contents undamaged"
+      },
+      {
+        "sku": "SKU-AUR-802",
+        "description": "Soy Wax Scented Jar Candle 200g",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "74",
+        "rejected_qty": "0",
+        "remarks": null
+      }
+    ],
+    "remarks": "Count verified manually at dock B; driver arrived 40 mins past slot"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0177",
+    "po_no": "PO-HLD-2026-0166",
+    "date": "2026-10-12",
+    "lines": [
+      {
+        "sku": "SKU-ZST-602",
+        "description": "Corrugated 24-Can Master Carton",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "65",
+        "rejected_qty": "0",
+        "remarks": "Unloaded in rain - outer shrinkwrap wet, inner boxes dry & intact"
+      },
+      {
+        "sku": "SKU-VLC-101",
+        "description": "Whey Isolate Standup Pouch 1kg",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "109",
+        "rejected_qty": "0",
+        "remarks": null
+      }
+    ],
+    "remarks": "recvd w/o packing list, matched against PO printout"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0178",
+    "po_no": "PO-HLD-2026-0167",
+    "date": "2026-10-15",
+    "lines": [
+      {
+        "sku": "SKU-KVR-201",
+        "description": "Cold Pressed Neem Oil 500ml Bottle",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "93",
+        "rejected_qty": "0",
+        "remarks": "partial deliv - balance truck stuck at Bhiwandi checkpost"
+      },
+      {
+        "sku": "SKU-PRN-702",
+        "description": "HDPE Flip-Top Dispensing Cap 28mm",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "80",
+        "rejected_qty": "0",
+        "remarks": "recvd w/o packing list, matched against PO printout"
+      }
+    ],
+    "remarks": "rcvd ok by Ramesh gate 3, 2 cartons slightly dented on corner but inner pcs fine"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0179",
+    "po_no": "PO-HLD-2026-0168",
+    "date": "2026-11-02",
+    "lines": [
+      {
+        "sku": "SKU-SLS-402",
+        "description": "Recycled Poly Mailer 12x16in",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "33",
+        "rejected_qty": "0",
+        "remarks": null
+      },
+      {
+        "sku": "SKU-SLS-401",
+        "description": "Combed Cotton Crew Tee Blank",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "108",
+        "rejected_qty": "0",
+        "remarks": "partial deliv - balance truck stuck at Bhiwandi checkpost"
+      }
+    ],
+    "remarks": "packaging slightly crushed on top layer, contents undamaged"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0180",
+    "po_no": "PO-HLD-2026-0169",
+    "date": "2026-09-23",
+    "lines": [
+      {
+        "sku": "SKU-NKS-302",
+        "description": "Bamboo Lid Glass Canister Set",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "148",
+        "rejected_qty": "0",
+        "remarks": null
+      },
+      {
+        "sku": "SKU-TRV-502",
+        "description": "Jaggery Powder Kraft Bag 5kg",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "132",
+        "rejected_qty": "0",
+        "remarks": "Unloaded in rain - outer shrinkwrap wet, inner boxes dry & intact"
+      }
+    ],
+    "remarks": "packaging slightly crushed on top layer, contents undamaged"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0181",
+    "po_no": "PO-HLD-2026-0170",
+    "date": "2026-09-19",
+    "lines": [
+      {
+        "sku": "SKU-SLS-401",
+        "description": "Combed Cotton Crew Tee Blank",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "147",
+        "rejected_qty": "0",
+        "remarks": null
+      },
+      {
+        "sku": "SKU-NKS-302",
+        "description": "Bamboo Lid Glass Canister Set",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "40",
+        "rejected_qty": "0",
+        "remarks": null
+      }
+    ],
+    "remarks": "Unloaded in rain - outer shrinkwrap wet, inner boxes dry & intact"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0182",
+    "po_no": "PO-HLD-2026-0171",
+    "date": "2026-09-11",
+    "lines": [
+      {
+        "sku": "SKU-TRV-501",
+        "description": "Organic Turmeric Finger Grade A 1kg",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "62",
+        "rejected_qty": "0",
+        "remarks": "Count verified manually at dock B; driver arrived 40 mins past slot"
+      },
+      {
+        "sku": "SKU-VLC-101",
+        "description": "Whey Isolate Standup Pouch 1kg",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "120",
+        "rejected_qty": "0",
+        "remarks": null
+      }
+    ],
+    "remarks": "gate entry #8821; forklift delayed, tally completed next morning"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0183",
+    "po_no": "PO-HLD-2026-0172",
+    "date": "2026-09-12",
+    "lines": [
+      {
+        "sku": "SKU-PRN-702",
+        "description": "HDPE Flip-Top Dispensing Cap 28mm",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "149",
+        "rejected_qty": "0",
+        "remarks": null
+      }
+    ],
+    "remarks": "pallet 2 had loose strapping, recounted pcs = ok"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0184",
+    "po_no": "PO-HLD-2026-0173",
+    "date": "2026-11-15",
+    "lines": [
+      {
+        "sku": "SKU-TRV-501",
+        "description": "Organic Turmeric Finger Grade A 1kg",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "148",
+        "rejected_qty": "3",
+        "remarks": "3 pcs rejected on QC; net accepted=145"
+      },
+      {
+        "sku": "SKU-SLS-402",
+        "description": "Recycled Poly Mailer 12x16in",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "61",
+        "rejected_qty": "3",
+        "remarks": "3 pcs rejected on QC; net accepted=58"
+      }
+    ],
+    "remarks": "batch #44B checked; seal intact, no shortage noticed"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0185",
+    "po_no": "PO-HLD-2026-0174",
+    "date": "2026-09-09",
+    "lines": [
+      {
+        "sku": "SKU-SLS-401",
+        "description": "Combed Cotton Crew Tee Blank",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "81",
+        "rejected_qty": "0",
+        "remarks": null
+      },
+      {
+        "sku": "SKU-ZST-601",
+        "description": "Sparkling Ginger Kombucha 330ml Can",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "114",
+        "rejected_qty": "0",
+        "remarks": "Count verified manually at dock B; driver arrived 40 mins past slot"
+      }
+    ],
+    "remarks": "rcvd ok by Ramesh gate 3, 2 cartons slightly dented on corner but inner pcs fine"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0186",
+    "po_no": "PO-HLD-2026-0175",
+    "date": "2026-10-05",
+    "lines": [
+      {
+        "sku": "SKU-TRV-501",
+        "description": "Organic Turmeric Finger Grade A 1kg",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "54",
+        "rejected_qty": "0",
+        "remarks": "QC passed w/ minor outer label smudge, all units usable"
+      }
+    ],
+    "remarks": "Batch 1 of 2; batch #44B checked; seal intact, no shortage noticed"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0187",
+    "po_no": "PO-HLD-2026-0175",
+    "date": "2026-10-10",
+    "lines": [
+      {
+        "sku": "SKU-TRV-501",
+        "description": "Organic Turmeric Finger Grade A 1kg",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "54",
+        "rejected_qty": "0",
+        "remarks": "QC passed w/ minor outer label smudge, all units usable"
+      }
+    ],
+    "remarks": "Batch 2 of 2; Count verified manually at dock B; driver arrived 40 mins past slot"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0188",
+    "po_no": "PO-HLD-2026-0176",
+    "date": "2026-10-20",
+    "lines": [
+      {
+        "sku": "SKU-NKS-302",
+        "description": "Bamboo Lid Glass Canister Set",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "132",
+        "rejected_qty": "0",
+        "remarks": "pallet 2 had loose strapping, recounted pcs = ok"
+      },
+      {
+        "sku": "SKU-AUR-802",
+        "description": "Soy Wax Scented Jar Candle 200g",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "36",
+        "rejected_qty": "0",
+        "remarks": "rcvd ok by Ramesh gate 3, 2 cartons slightly dented on corner but inner pcs fine"
+      }
+    ],
+    "remarks": "pallet 2 had loose strapping, recounted pcs = ok"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0189",
+    "po_no": "PO-HLD-2026-0177",
+    "date": "2026-11-01",
+    "lines": [
+      {
+        "sku": "SKU-ZST-601",
+        "description": "Sparkling Ginger Kombucha 330ml Can",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "105",
+        "rejected_qty": "0",
+        "remarks": "packaging slightly crushed on top layer, contents undamaged"
+      },
+      {
+        "sku": "SKU-NKS-302",
+        "description": "Bamboo Lid Glass Canister Set",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "92",
+        "rejected_qty": "0",
+        "remarks": "Unloaded in rain - outer shrinkwrap wet, inner boxes dry & intact"
+      }
+    ],
+    "remarks": "recd late evening, supervisor signed provisional slip"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0190",
+    "po_no": "PO-HLD-2026-0178",
+    "date": "2026-09-12",
+    "lines": [
+      {
+        "sku": "SKU-PRN-701",
+        "description": "Herbal Handwash Refill Pouch 750ml",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "81",
+        "rejected_qty": "0",
+        "remarks": null
+      }
+    ],
+    "remarks": "partial deliv - balance truck stuck at Bhiwandi checkpost"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0191",
+    "po_no": "PO-HLD-2026-0179",
+    "date": "2026-11-02",
+    "lines": [
+      {
+        "sku": "SKU-VLC-101",
+        "description": "Whey Isolate Standup Pouch 1kg",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "20",
+        "rejected_qty": "0",
+        "remarks": "pallet 2 had loose strapping, recounted pcs = ok"
+      },
+      {
+        "sku": "SKU-VLC-102",
+        "description": "Electrolyte Sachet Box 30ct",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "60",
+        "rejected_qty": "0",
+        "remarks": "partial deliv - balance truck stuck at Bhiwandi checkpost"
+      }
+    ],
+    "remarks": "recd late evening, supervisor signed provisional slip"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0192",
+    "po_no": "PO-HLD-2026-0180",
+    "date": "2026-11-01",
+    "lines": [
+      {
+        "sku": "SKU-SLS-402",
+        "description": "Recycled Poly Mailer 12x16in",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "113",
+        "rejected_qty": "0",
+        "remarks": "partial deliv - balance truck stuck at Bhiwandi checkpost"
+      }
+    ],
+    "remarks": "batch #44B checked; seal intact, no shortage noticed"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0193",
+    "po_no": "PO-HLD-2026-0181",
+    "date": "2026-10-15",
+    "lines": [
+      {
+        "sku": "SKU-SLS-402",
+        "description": "Recycled Poly Mailer 12x16in",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "25",
+        "rejected_qty": "3",
+        "remarks": "3 pcs rejected on QC; net accepted=22"
+      }
+    ],
+    "remarks": "rcvd ok by Ramesh gate 3, 2 cartons slightly dented on corner but inner pcs fine"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0194",
+    "po_no": "PO-HLD-2026-0182",
+    "date": "2026-11-12",
+    "lines": [
+      {
+        "sku": "SKU-ZST-601",
+        "description": "Sparkling Ginger Kombucha 330ml Can",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "23",
+        "rejected_qty": "0",
+        "remarks": null
+      }
+    ],
+    "remarks": "packaging slightly crushed on top layer, contents undamaged"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0195",
+    "po_no": "PO-HLD-2026-0183",
+    "date": "2026-10-26",
+    "lines": [
+      {
+        "sku": "SKU-VLC-101",
+        "description": "Whey Isolate Standup Pouch 1kg",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "101",
+        "rejected_qty": "0",
+        "remarks": "4 units dmg in transit kept aside in quarantine bay"
+      }
+    ],
+    "remarks": "QC passed w/ minor outer label smudge, all units usable"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0196",
+    "po_no": "PO-HLD-2026-0184",
+    "date": "2026-10-13",
+    "lines": [
+      {
+        "sku": "SKU-VLC-102",
+        "description": "Electrolyte Sachet Box 30ct",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "131",
+        "rejected_qty": "0",
+        "remarks": null
+      }
+    ],
+    "remarks": "QC passed w/ minor outer label smudge, all units usable"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0197",
+    "po_no": "PO-HLD-2026-0185",
+    "date": "2026-10-27",
+    "lines": [
+      {
+        "sku": "SKU-VLC-102",
+        "description": "Electrolyte Sachet Box 30ct",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "138",
+        "rejected_qty": "0",
+        "remarks": "rcvd ok by Ramesh gate 3, 2 cartons slightly dented on corner but inner pcs fine"
+      }
+    ],
+    "remarks": "rcvd ok by Ramesh gate 3, 2 cartons slightly dented on corner but inner pcs fine"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0198",
+    "po_no": "PO-HLD-2026-0186",
+    "date": "2026-10-23",
+    "lines": [
+      {
+        "sku": "SKU-ZST-602",
+        "description": "Corrugated 24-Can Master Carton",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "10",
+        "rejected_qty": "0",
+        "remarks": "pallet 2 had loose strapping, recounted pcs = ok"
+      }
+    ],
+    "remarks": "Batch 1 of 2; pallet 2 had loose strapping, recounted pcs = ok"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0199",
+    "po_no": "PO-HLD-2026-0186",
+    "date": "2026-10-28",
+    "lines": [
+      {
+        "sku": "SKU-ZST-602",
+        "description": "Corrugated 24-Can Master Carton",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "11",
+        "rejected_qty": "0",
+        "remarks": "recvd w/o packing list, matched against PO printout"
+      }
+    ],
+    "remarks": "Batch 2 of 2; 4 units dmg in transit kept aside in quarantine bay"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0200",
+    "po_no": "PO-HLD-2026-0187",
+    "date": "2026-10-23",
+    "lines": [
+      {
+        "sku": "SKU-KVR-201",
+        "description": "Cold Pressed Neem Oil 500ml Bottle",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "52",
+        "rejected_qty": "0",
+        "remarks": "recvd w/o packing list, matched against PO printout"
+      }
+    ],
+    "remarks": "gate entry #8821; forklift delayed, tally completed next morning"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0201",
+    "po_no": "PO-HLD-2026-0188",
+    "date": "2026-10-20",
+    "lines": [
+      {
+        "sku": "SKU-KVR-202",
+        "description": "Ashwagandha Root Powder Tin 250g",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "60",
+        "rejected_qty": "3",
+        "remarks": "3 pcs rejected on QC; net accepted=57"
+      }
+    ],
+    "remarks": "rcvd ok by Ramesh gate 3, 2 cartons slightly dented on corner but inner pcs fine"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0202",
+    "po_no": "PO-HLD-2026-0189",
+    "date": "2026-10-29",
+    "lines": [
+      {
+        "sku": "SKU-ZST-602",
+        "description": "Corrugated 24-Can Master Carton",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "109",
+        "rejected_qty": "0",
+        "remarks": null
+      }
+    ],
+    "remarks": "Unloaded in rain - outer shrinkwrap wet, inner boxes dry & intact"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0203",
+    "po_no": "PO-HLD-2026-0190",
+    "date": "2026-11-14",
+    "lines": [
+      {
+        "sku": "SKU-PRN-702",
+        "description": "HDPE Flip-Top Dispensing Cap 28mm",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "54",
+        "rejected_qty": "0",
+        "remarks": "recvd w/o packing list, matched against PO printout"
+      }
+    ],
+    "remarks": "QC passed w/ minor outer label smudge, all units usable"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0204",
+    "po_no": "PO-HLD-2026-0191",
+    "date": "2026-11-17",
+    "lines": [
+      {
+        "sku": "SKU-TRV-502",
+        "description": "Jaggery Powder Kraft Bag 5kg",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "82",
+        "rejected_qty": "0",
+        "remarks": null
+      },
+      {
+        "sku": "SKU-SLS-402",
+        "description": "Recycled Poly Mailer 12x16in",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "47",
+        "rejected_qty": "0",
+        "remarks": "4 units dmg in transit kept aside in quarantine bay"
+      }
+    ],
+    "remarks": "batch #44B checked; seal intact, no shortage noticed"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0205",
+    "po_no": "PO-HLD-2026-0192",
+    "date": "2026-10-08",
+    "lines": [
+      {
+        "sku": "SKU-ZST-602",
+        "description": "Corrugated 24-Can Master Carton",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "53",
+        "rejected_qty": "0",
+        "remarks": null
+      }
+    ],
+    "remarks": "recvd w/o packing list, matched against PO printout"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0206",
+    "po_no": "PO-HLD-2026-0193",
+    "date": "2026-11-06",
+    "lines": [
+      {
+        "sku": "SKU-PRN-702",
+        "description": "HDPE Flip-Top Dispensing Cap 28mm",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "88",
+        "rejected_qty": "0",
+        "remarks": "packaging slightly crushed on top layer, contents undamaged"
+      },
+      {
+        "sku": "SKU-VLC-101",
+        "description": "Whey Isolate Standup Pouch 1kg",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "139",
+        "rejected_qty": "0",
+        "remarks": null
+      }
+    ],
+    "remarks": "partial deliv - balance truck stuck at Bhiwandi checkpost"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0207",
+    "po_no": "PO-HLD-2026-0194",
+    "date": "2026-10-28",
+    "lines": [
+      {
+        "sku": "SKU-ZST-601",
+        "description": "Sparkling Ginger Kombucha 330ml Can",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "132",
+        "rejected_qty": "0",
+        "remarks": "Unloaded in rain - outer shrinkwrap wet, inner boxes dry & intact"
+      }
+    ],
+    "remarks": "Count verified manually at dock B; driver arrived 40 mins past slot"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0208",
+    "po_no": "PO-HLD-2026-0195",
+    "date": "2026-09-07",
+    "lines": [
+      {
+        "sku": "SKU-ZST-602",
+        "description": "Corrugated 24-Can Master Carton",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "70",
+        "rejected_qty": "0",
+        "remarks": "rcvd ok by Ramesh gate 3, 2 cartons slightly dented on corner but inner pcs fine"
+      }
+    ],
+    "remarks": "pallet 2 had loose strapping, recounted pcs = ok"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0209",
+    "po_no": "PO-HLD-2026-0196",
+    "date": "2026-11-03",
+    "lines": [
+      {
+        "sku": "SKU-VLC-101",
+        "description": "Whey Isolate Standup Pouch 1kg",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "360",
+        "rejected_qty": "0",
+        "remarks": null
+      }
+    ],
+    "remarks": "4 units dmg in transit kept aside in quarantine bay"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0210",
+    "po_no": "PO-HLD-2026-0197",
+    "date": "2026-11-06",
+    "lines": [
+      {
+        "sku": "SKU-AUR-801",
+        "description": "Handwoven Jute Gift Hamper Basket",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "51",
+        "rejected_qty": "0",
+        "remarks": null
+      },
+      {
+        "sku": "SKU-NKS-301",
+        "description": "Borosilicate Storage Jar 1200ml",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "142",
+        "rejected_qty": "0",
+        "remarks": null
+      }
+    ],
+    "remarks": "gate entry #8821; forklift delayed, tally completed next morning"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0211",
+    "po_no": "PO-HLD-2026-0198",
+    "date": "2026-11-04",
+    "lines": [
+      {
+        "sku": "SKU-VLC-102",
+        "description": "Electrolyte Sachet Box 30ct",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "111",
+        "rejected_qty": "0",
+        "remarks": "recd late evening, supervisor signed provisional slip"
+      }
+    ],
+    "remarks": "batch #44B checked; seal intact, no shortage noticed"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0212",
+    "po_no": "PO-HLD-2026-0199",
+    "date": "2026-10-22",
+    "lines": [
+      {
+        "sku": "SKU-SLS-402",
+        "description": "Recycled Poly Mailer 12x16in",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "146",
+        "rejected_qty": "0",
+        "remarks": null
+      }
+    ],
+    "remarks": "partial deliv - balance truck stuck at Bhiwandi checkpost"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0213",
+    "po_no": "PO-HLD-2026-0200",
+    "date": "2026-10-07",
+    "lines": [
+      {
+        "sku": "SKU-VLC-101",
+        "description": "Whey Isolate Standup Pouch 1kg",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "75",
+        "rejected_qty": "0",
+        "remarks": null
+      },
+      {
+        "sku": "SKU-KVR-201",
+        "description": "Cold Pressed Neem Oil 500ml Bottle",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "79",
+        "rejected_qty": "0",
+        "remarks": "4 units dmg in transit kept aside in quarantine bay"
+      }
+    ],
+    "remarks": "pallet 2 had loose strapping, recounted pcs = ok"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0214",
+    "po_no": "PO-HLD-2026-0201",
+    "date": "2026-11-18",
+    "lines": [
+      {
+        "sku": "SKU-PRN-701",
+        "description": "Herbal Handwash Refill Pouch 750ml",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "108",
+        "rejected_qty": "0",
+        "remarks": "partial deliv - balance truck stuck at Bhiwandi checkpost"
+      },
+      {
+        "sku": "SKU-KVR-202",
+        "description": "Ashwagandha Root Powder Tin 250g",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "120",
+        "rejected_qty": "0",
+        "remarks": "gate entry #8821; forklift delayed, tally completed next morning"
+      }
+    ],
+    "remarks": "batch #44B checked; seal intact, no shortage noticed"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0215",
+    "po_no": "PO-HLD-2026-0202",
+    "date": "2026-09-17",
+    "lines": [
+      {
+        "sku": "SKU-SLS-402",
+        "description": "Recycled Poly Mailer 12x16in",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "94",
+        "rejected_qty": "0",
+        "remarks": null
+      }
+    ],
+    "remarks": "Count verified manually at dock B; driver arrived 40 mins past slot"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0216",
+    "po_no": "PO-HLD-2026-0203",
+    "date": "2026-10-26",
+    "lines": [
+      {
+        "sku": "SKU-AUR-801",
+        "description": "Handwoven Jute Gift Hamper Basket",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "116",
+        "rejected_qty": "0",
+        "remarks": "gate entry #8821; forklift delayed, tally completed next morning"
+      },
+      {
+        "sku": "SKU-PRN-702",
+        "description": "HDPE Flip-Top Dispensing Cap 28mm",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "146",
+        "rejected_qty": "0",
+        "remarks": "partial deliv - balance truck stuck at Bhiwandi checkpost"
+      }
+    ],
+    "remarks": "packaging slightly crushed on top layer, contents undamaged"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0217",
+    "po_no": "PO-HLD-2026-0204",
+    "date": "2026-09-27",
+    "lines": [
+      {
+        "sku": "SKU-ZST-601",
+        "description": "Sparkling Ginger Kombucha 330ml Can",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "118",
+        "rejected_qty": "0",
+        "remarks": "4 units dmg in transit kept aside in quarantine bay"
+      },
+      {
+        "sku": "SKU-AUR-801",
+        "description": "Handwoven Jute Gift Hamper Basket",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "129",
+        "rejected_qty": "0",
+        "remarks": null
+      }
+    ],
+    "remarks": "Unloaded in rain - outer shrinkwrap wet, inner boxes dry & intact"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0218",
+    "po_no": "PO-HLD-2026-0205",
+    "date": "2026-09-30",
+    "lines": [
+      {
+        "sku": "SKU-KVR-201",
+        "description": "Cold Pressed Neem Oil 500ml Bottle",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "22",
+        "rejected_qty": "0",
+        "remarks": "QC passed w/ minor outer label smudge, all units usable"
+      }
+    ],
+    "remarks": "Batch 1 of 2; gate entry #8821; forklift delayed, tally completed next morning"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0219",
+    "po_no": "PO-HLD-2026-0205",
+    "date": "2026-10-05",
+    "lines": [
+      {
+        "sku": "SKU-KVR-201",
+        "description": "Cold Pressed Neem Oil 500ml Bottle",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "23",
+        "rejected_qty": "0",
+        "remarks": "Count verified manually at dock B; driver arrived 40 mins past slot"
+      }
+    ],
+    "remarks": "Batch 2 of 2; QC passed w/ minor outer label smudge, all units usable"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0220",
+    "po_no": "PO-HLD-2026-0206",
+    "date": "2026-10-29",
+    "lines": [
+      {
+        "sku": "SKU-VLC-102",
+        "description": "Electrolyte Sachet Box 30ct",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "129",
+        "rejected_qty": "3",
+        "remarks": "3 pcs rejected on QC; net accepted=126"
+      },
+      {
+        "sku": "SKU-KVR-201",
+        "description": "Cold Pressed Neem Oil 500ml Bottle",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "103",
+        "rejected_qty": "3",
+        "remarks": "3 pcs rejected on QC; net accepted=100"
+      }
+    ],
+    "remarks": "QC passed w/ minor outer label smudge, all units usable"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0221",
+    "po_no": "PO-HLD-2026-0207",
+    "date": "2026-10-01",
+    "lines": [
+      {
+        "sku": "SKU-NKS-302",
+        "description": "Bamboo Lid Glass Canister Set",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "43",
+        "rejected_qty": "0",
+        "remarks": "batch #44B checked; seal intact, no shortage noticed"
+      },
+      {
+        "sku": "SKU-ZST-602",
+        "description": "Corrugated 24-Can Master Carton",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "127",
+        "rejected_qty": "0",
+        "remarks": "recvd w/o packing list, matched against PO printout"
+      }
+    ],
+    "remarks": "pallet 2 had loose strapping, recounted pcs = ok"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0222",
+    "po_no": "PO-HLD-2026-0208",
+    "date": "2026-11-02",
+    "lines": [
+      {
+        "sku": "SKU-AUR-802",
+        "description": "Soy Wax Scented Jar Candle 200g",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "20",
+        "rejected_qty": "0",
+        "remarks": null
+      },
+      {
+        "sku": "SKU-VLC-102",
+        "description": "Electrolyte Sachet Box 30ct",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "23",
+        "rejected_qty": "0",
+        "remarks": "gate entry #8821; forklift delayed, tally completed next morning"
+      }
+    ],
+    "remarks": "Unloaded in rain - outer shrinkwrap wet, inner boxes dry & intact"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0223",
+    "po_no": "PO-HLD-2026-0209",
+    "date": "2026-10-18",
+    "lines": [
+      {
+        "sku": "SKU-AUR-801",
+        "description": "Handwoven Jute Gift Hamper Basket",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "102",
+        "rejected_qty": "0",
+        "remarks": null
+      },
+      {
+        "sku": "SKU-SLS-401",
+        "description": "Combed Cotton Crew Tee Blank",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "114",
+        "rejected_qty": "0",
+        "remarks": null
+      }
+    ],
+    "remarks": "4 units dmg in transit kept aside in quarantine bay"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0224",
+    "po_no": "PO-HLD-2026-0210",
+    "date": "2026-11-08",
+    "lines": [
+      {
+        "sku": "SKU-AUR-801",
+        "description": "Handwoven Jute Gift Hamper Basket",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "20",
+        "rejected_qty": "0",
+        "remarks": null
+      },
+      {
+        "sku": "SKU-NKS-301",
+        "description": "Borosilicate Storage Jar 1200ml",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "74",
+        "rejected_qty": "0",
+        "remarks": null
+      }
+    ],
+    "remarks": "rcvd ok by Ramesh gate 3, 2 cartons slightly dented on corner but inner pcs fine"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0225",
+    "po_no": "PO-HLD-2026-0211",
+    "date": "2026-09-21",
+    "lines": [
+      {
+        "sku": "SKU-ZST-602",
+        "description": "Corrugated 24-Can Master Carton",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "107",
+        "rejected_qty": "0",
+        "remarks": null
+      }
+    ],
+    "remarks": "recvd w/o packing list, matched against PO printout"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0226",
+    "po_no": "PO-HLD-2026-0212",
+    "date": "2026-11-16",
+    "lines": [
+      {
+        "sku": "SKU-VLC-101",
+        "description": "Whey Isolate Standup Pouch 1kg",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "94",
+        "rejected_qty": "0",
+        "remarks": "QC passed w/ minor outer label smudge, all units usable"
+      }
+    ],
+    "remarks": "pallet 2 had loose strapping, recounted pcs = ok"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0227",
+    "po_no": "PO-HLD-2026-0213",
+    "date": "2026-10-12",
+    "lines": [
+      {
+        "sku": "SKU-TRV-502",
+        "description": "Jaggery Powder Kraft Bag 5kg",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "39",
+        "rejected_qty": "0",
+        "remarks": null
+      }
+    ],
+    "remarks": "recd late evening, supervisor signed provisional slip"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0228",
+    "po_no": "PO-HLD-2026-0214",
+    "date": "2026-11-12",
+    "lines": [
+      {
+        "sku": "SKU-NKS-301",
+        "description": "Borosilicate Storage Jar 1200ml",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "55",
+        "rejected_qty": "0",
+        "remarks": "batch #44B checked; seal intact, no shortage noticed"
+      },
+      {
+        "sku": "SKU-VLC-102",
+        "description": "Electrolyte Sachet Box 30ct",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "114",
+        "rejected_qty": "0",
+        "remarks": "batch #44B checked; seal intact, no shortage noticed"
+      }
+    ],
+    "remarks": "Unloaded in rain - outer shrinkwrap wet, inner boxes dry & intact"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0229",
+    "po_no": "PO-HLD-2026-0215",
+    "date": "2026-10-14",
+    "lines": [
+      {
+        "sku": "SKU-KVR-201",
+        "description": "Cold Pressed Neem Oil 500ml Bottle",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "118",
+        "rejected_qty": "3",
+        "remarks": "3 pcs rejected on QC; net accepted=115"
+      }
+    ],
+    "remarks": "recvd w/o packing list, matched against PO printout"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0230",
+    "po_no": "PO-HLD-2026-0216",
+    "date": "2026-09-26",
+    "lines": [
+      {
+        "sku": "SKU-SLS-401",
+        "description": "Combed Cotton Crew Tee Blank",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "133",
+        "rejected_qty": "0",
+        "remarks": null
+      },
+      {
+        "sku": "SKU-PRN-701",
+        "description": "Herbal Handwash Refill Pouch 750ml",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "115",
+        "rejected_qty": "0",
+        "remarks": "QC passed w/ minor outer label smudge, all units usable"
+      }
+    ],
+    "remarks": "QC passed w/ minor outer label smudge, all units usable"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0231",
+    "po_no": "PO-HLD-2026-0217",
+    "date": "2026-10-22",
+    "lines": [
+      {
+        "sku": "SKU-AUR-802",
+        "description": "Soy Wax Scented Jar Candle 200g",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "42",
+        "rejected_qty": "0",
+        "remarks": "partial deliv - balance truck stuck at Bhiwandi checkpost"
+      }
+    ],
+    "remarks": "Count verified manually at dock B; driver arrived 40 mins past slot"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0232",
+    "po_no": "PO-HLD-2026-0218",
+    "date": "2026-09-08",
+    "lines": [
+      {
+        "sku": "SKU-KVR-202",
+        "description": "Ashwagandha Root Powder Tin 250g",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "104",
+        "rejected_qty": "0",
+        "remarks": "Unloaded in rain - outer shrinkwrap wet, inner boxes dry & intact"
+      },
+      {
+        "sku": "SKU-TRV-502",
+        "description": "Jaggery Powder Kraft Bag 5kg",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "117",
+        "rejected_qty": "0",
+        "remarks": null
+      }
+    ],
+    "remarks": "pallet 2 had loose strapping, recounted pcs = ok"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0233",
+    "po_no": "PO-HLD-2026-0219",
+    "date": "2026-10-22",
+    "lines": [
+      {
+        "sku": "SKU-SLS-402",
+        "description": "Recycled Poly Mailer 12x16in",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "22",
+        "rejected_qty": "0",
+        "remarks": "QC passed w/ minor outer label smudge, all units usable"
+      },
+      {
+        "sku": "SKU-ZST-602",
+        "description": "Corrugated 24-Can Master Carton",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "49",
+        "rejected_qty": "0",
+        "remarks": "gate entry #8821; forklift delayed, tally completed next morning"
+      }
+    ],
+    "remarks": "Batch 1 of 2; packaging slightly crushed on top layer, contents undamaged"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0234",
+    "po_no": "PO-HLD-2026-0219",
+    "date": "2026-10-27",
+    "lines": [
+      {
+        "sku": "SKU-SLS-402",
+        "description": "Recycled Poly Mailer 12x16in",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "23",
+        "rejected_qty": "0",
+        "remarks": "recvd w/o packing list, matched against PO printout"
+      },
+      {
+        "sku": "SKU-ZST-602",
+        "description": "Corrugated 24-Can Master Carton",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "50",
+        "rejected_qty": "0",
+        "remarks": "rcvd ok by Ramesh gate 3, 2 cartons slightly dented on corner but inner pcs fine"
+      }
+    ],
+    "remarks": "Batch 2 of 2; recvd w/o packing list, matched against PO printout"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0235",
+    "po_no": "PO-HLD-2026-0220",
+    "date": "2026-09-19",
+    "lines": [
+      {
+        "sku": "SKU-PRN-702",
+        "description": "HDPE Flip-Top Dispensing Cap 28mm",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "126",
+        "rejected_qty": "0",
+        "remarks": null
+      },
+      {
+        "sku": "SKU-ZST-601",
+        "description": "Sparkling Ginger Kombucha 330ml Can",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "133",
+        "rejected_qty": "0",
+        "remarks": null
+      }
+    ],
+    "remarks": "pallet 2 had loose strapping, recounted pcs = ok"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0236",
+    "po_no": "PO-HLD-2026-0221",
+    "date": "2026-09-25",
+    "lines": [
+      {
+        "sku": "SKU-PRN-702",
+        "description": "HDPE Flip-Top Dispensing Cap 28mm",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "69",
+        "rejected_qty": "0",
+        "remarks": null
+      }
+    ],
+    "remarks": "Unloaded in rain - outer shrinkwrap wet, inner boxes dry & intact"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0237",
+    "po_no": "PO-HLD-2026-0222",
+    "date": "2026-11-15",
+    "lines": [
+      {
+        "sku": "SKU-KVR-201",
+        "description": "Cold Pressed Neem Oil 500ml Bottle",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "135",
+        "rejected_qty": "0",
+        "remarks": "Count verified manually at dock B; driver arrived 40 mins past slot"
+      },
+      {
+        "sku": "SKU-ZST-602",
+        "description": "Corrugated 24-Can Master Carton",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "140",
+        "rejected_qty": "0",
+        "remarks": "pallet 2 had loose strapping, recounted pcs = ok"
+      }
+    ],
+    "remarks": "QC passed w/ minor outer label smudge, all units usable"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0238",
+    "po_no": "PO-HLD-2026-0223",
+    "date": "2026-10-01",
+    "lines": [
+      {
+        "sku": "SKU-VLC-101",
+        "description": "Whey Isolate Standup Pouch 1kg",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "89",
+        "rejected_qty": "0",
+        "remarks": null
+      }
+    ],
+    "remarks": "rcvd ok by Ramesh gate 3, 2 cartons slightly dented on corner but inner pcs fine"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0239",
+    "po_no": "PO-HLD-2026-0224",
+    "date": "2026-11-03",
+    "lines": [
+      {
+        "sku": "SKU-PRN-702",
+        "description": "HDPE Flip-Top Dispensing Cap 28mm",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "40",
+        "rejected_qty": "0",
+        "remarks": "gate entry #8821; forklift delayed, tally completed next morning"
+      },
+      {
+        "sku": "SKU-VLC-102",
+        "description": "Electrolyte Sachet Box 30ct",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "28",
+        "rejected_qty": "0",
+        "remarks": "batch #44B checked; seal intact, no shortage noticed"
+      }
+    ],
+    "remarks": "Unloaded in rain - outer shrinkwrap wet, inner boxes dry & intact"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0240",
+    "po_no": "PO-HLD-2026-0225",
+    "date": "2026-10-19",
+    "lines": [
+      {
+        "sku": "SKU-AUR-802",
+        "description": "Soy Wax Scented Jar Candle 200g",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "132",
+        "rejected_qty": "0",
+        "remarks": null
+      }
+    ],
+    "remarks": "gate entry #8821; forklift delayed, tally completed next morning"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0241",
+    "po_no": "PO-HLD-2026-0226",
+    "date": "2026-09-14",
+    "lines": [
+      {
+        "sku": "SKU-ZST-602",
+        "description": "Corrugated 24-Can Master Carton",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "146",
+        "rejected_qty": "0",
+        "remarks": "batch #44B checked; seal intact, no shortage noticed"
+      }
+    ],
+    "remarks": "packaging slightly crushed on top layer, contents undamaged"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0242",
+    "po_no": "PO-HLD-2026-0227",
+    "date": "2026-11-05",
+    "lines": [
+      {
+        "sku": "SKU-PRN-702",
+        "description": "HDPE Flip-Top Dispensing Cap 28mm",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "74",
+        "rejected_qty": "0",
+        "remarks": "pallet 2 had loose strapping, recounted pcs = ok"
+      },
+      {
+        "sku": "SKU-NKS-301",
+        "description": "Borosilicate Storage Jar 1200ml",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "64",
+        "rejected_qty": "0",
+        "remarks": "4 units dmg in transit kept aside in quarantine bay"
+      }
+    ],
+    "remarks": "4 units dmg in transit kept aside in quarantine bay"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0243",
+    "po_no": "PO-HLD-2026-0228",
+    "date": "2026-10-13",
+    "lines": [
+      {
+        "sku": "SKU-SLS-401",
+        "description": "Combed Cotton Crew Tee Blank",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "63",
+        "rejected_qty": "0",
+        "remarks": null
+      }
+    ],
+    "remarks": "Count verified manually at dock B; driver arrived 40 mins past slot"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0244",
+    "po_no": "PO-HLD-2026-0229",
+    "date": "2026-10-19",
+    "lines": [
+      {
+        "sku": "SKU-KVR-202",
+        "description": "Ashwagandha Root Powder Tin 250g",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "54",
+        "rejected_qty": "0",
+        "remarks": null
+      }
+    ],
+    "remarks": "batch #44B checked; seal intact, no shortage noticed"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0245",
+    "po_no": "PO-HLD-2026-0230",
+    "date": "2026-11-13",
+    "lines": [
+      {
+        "sku": "SKU-PRN-702",
+        "description": "HDPE Flip-Top Dispensing Cap 28mm",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "118",
+        "rejected_qty": "0",
+        "remarks": "pallet 2 had loose strapping, recounted pcs = ok"
+      },
+      {
+        "sku": "SKU-TRV-502",
+        "description": "Jaggery Powder Kraft Bag 5kg",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "66",
+        "rejected_qty": "0",
+        "remarks": null
+      }
+    ],
+    "remarks": "Unloaded in rain - outer shrinkwrap wet, inner boxes dry & intact"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0246",
+    "po_no": "PO-HLD-2026-0231",
+    "date": "2026-10-03",
+    "lines": [
+      {
+        "sku": "SKU-NKS-302",
+        "description": "Bamboo Lid Glass Canister Set",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "139",
+        "rejected_qty": "0",
+        "remarks": "recd late evening, supervisor signed provisional slip"
+      }
+    ],
+    "remarks": "pallet 2 had loose strapping, recounted pcs = ok"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0247",
+    "po_no": "PO-HLD-2026-0232",
+    "date": "2026-09-28",
+    "lines": [
+      {
+        "sku": "SKU-KVR-202",
+        "description": "Ashwagandha Root Powder Tin 250g",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "78",
+        "rejected_qty": "0",
+        "remarks": null
+      },
+      {
+        "sku": "SKU-SLS-401",
+        "description": "Combed Cotton Crew Tee Blank",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "105",
+        "rejected_qty": "0",
+        "remarks": null
+      }
+    ],
+    "remarks": "rcvd ok by Ramesh gate 3, 2 cartons slightly dented on corner but inner pcs fine"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0248",
+    "po_no": "PO-HLD-2026-0233",
+    "date": "2026-09-16",
+    "lines": [
+      {
+        "sku": "SKU-VLC-101",
+        "description": "Whey Isolate Standup Pouch 1kg",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "112",
+        "rejected_qty": "0",
+        "remarks": "QC passed w/ minor outer label smudge, all units usable"
+      }
+    ],
+    "remarks": "QC passed w/ minor outer label smudge, all units usable"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0249",
+    "po_no": "PO-HLD-2026-0234",
+    "date": "2026-09-23",
+    "lines": [
+      {
+        "sku": "SKU-KVR-202",
+        "description": "Ashwagandha Root Powder Tin 250g",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "108",
+        "rejected_qty": "0",
+        "remarks": "pallet 2 had loose strapping, recounted pcs = ok"
+      }
+    ],
+    "remarks": "4 units dmg in transit kept aside in quarantine bay"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0250",
+    "po_no": "PO-HLD-2026-0235",
+    "date": "2026-09-26",
+    "lines": [
+      {
+        "sku": "SKU-NKS-302",
+        "description": "Bamboo Lid Glass Canister Set",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "99",
+        "rejected_qty": "0",
+        "remarks": "partial deliv - balance truck stuck at Bhiwandi checkpost"
+      },
+      {
+        "sku": "SKU-PRN-702",
+        "description": "HDPE Flip-Top Dispensing Cap 28mm",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "74",
+        "rejected_qty": "0",
+        "remarks": null
+      }
+    ],
+    "remarks": "gate entry #8821; forklift delayed, tally completed next morning"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0251",
+    "po_no": "PO-HLD-2026-0236",
+    "date": "2026-09-12",
+    "lines": [
+      {
+        "sku": "SKU-VLC-101",
+        "description": "Whey Isolate Standup Pouch 1kg",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "50",
+        "rejected_qty": "0",
+        "remarks": "packaging slightly crushed on top layer, contents undamaged"
+      }
+    ],
+    "remarks": "rcvd ok by Ramesh gate 3, 2 cartons slightly dented on corner but inner pcs fine"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0252",
+    "po_no": "PO-HLD-2026-0237",
+    "date": "2026-10-01",
+    "lines": [
+      {
+        "sku": "SKU-VLC-102",
+        "description": "Electrolyte Sachet Box 30ct",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "50",
+        "rejected_qty": "0",
+        "remarks": "partial deliv - balance truck stuck at Bhiwandi checkpost"
+      }
+    ],
+    "remarks": "recd late evening, supervisor signed provisional slip"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0253",
+    "po_no": "PO-HLD-2026-0238",
+    "date": "2026-11-04",
+    "lines": [
+      {
+        "sku": "SKU-KVR-201",
+        "description": "Cold Pressed Neem Oil 500ml Bottle",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "50",
+        "rejected_qty": "0",
+        "remarks": "pallet 2 had loose strapping, recounted pcs = ok"
+      }
+    ],
+    "remarks": "Count verified manually at dock B; driver arrived 40 mins past slot"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0254",
+    "po_no": "PO-HLD-2026-0239",
+    "date": "2026-10-08",
+    "lines": [
+      {
+        "sku": "SKU-KVR-202",
+        "description": "Ashwagandha Root Powder Tin 250g",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "50",
+        "rejected_qty": "0",
+        "remarks": "partial deliv - balance truck stuck at Bhiwandi checkpost"
+      }
+    ],
+    "remarks": "gate entry #8821; forklift delayed, tally completed next morning"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0255",
+    "po_no": "PO-HLD-2026-0240",
+    "date": "2026-10-09",
+    "lines": [
+      {
+        "sku": "SKU-NKS-301",
+        "description": "Borosilicate Storage Jar 1200ml",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "50",
+        "rejected_qty": "0",
+        "remarks": "pallet 2 had loose strapping, recounted pcs = ok"
+      }
+    ],
+    "remarks": "recd late evening, supervisor signed provisional slip"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0256",
+    "po_no": "PO-HLD-2026-0241",
+    "date": "2026-10-08",
+    "lines": [
+      {
+        "sku": "SKU-NKS-302",
+        "description": "Bamboo Lid Glass Canister Set",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "50",
+        "rejected_qty": "0",
+        "remarks": "4 units dmg in transit kept aside in quarantine bay"
+      }
+    ],
+    "remarks": "pallet 2 had loose strapping, recounted pcs = ok"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0257",
+    "po_no": "PO-HLD-2026-0242",
+    "date": "2026-11-08",
+    "lines": [
+      {
+        "sku": "SKU-SLS-401",
+        "description": "Combed Cotton Crew Tee Blank",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "50",
+        "rejected_qty": "0",
+        "remarks": "4 units dmg in transit kept aside in quarantine bay"
+      }
+    ],
+    "remarks": "Unloaded in rain - outer shrinkwrap wet, inner boxes dry & intact"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0258",
+    "po_no": "PO-HLD-2026-0243",
+    "date": "2026-10-15",
+    "lines": [
+      {
+        "sku": "SKU-SLS-402",
+        "description": "Recycled Poly Mailer 12x16in",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "50",
+        "rejected_qty": "0",
+        "remarks": "pallet 2 had loose strapping, recounted pcs = ok"
+      }
+    ],
+    "remarks": "QC passed w/ minor outer label smudge, all units usable"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0259",
+    "po_no": "PO-HLD-2026-0244",
+    "date": "2026-10-11",
+    "lines": [
+      {
+        "sku": "SKU-TRV-501",
+        "description": "Organic Turmeric Finger Grade A 1kg",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "50",
+        "rejected_qty": "0",
+        "remarks": "Unloaded in rain - outer shrinkwrap wet, inner boxes dry & intact"
+      }
+    ],
+    "remarks": "recvd w/o packing list, matched against PO printout"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0260",
+    "po_no": "PO-HLD-2026-0245",
+    "date": "2026-10-06",
+    "lines": [
+      {
+        "sku": "SKU-TRV-502",
+        "description": "Jaggery Powder Kraft Bag 5kg",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "50",
+        "rejected_qty": "0",
+        "remarks": "rcvd ok by Ramesh gate 3, 2 cartons slightly dented on corner but inner pcs fine"
+      }
+    ],
+    "remarks": "gate entry #8821; forklift delayed, tally completed next morning"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0261",
+    "po_no": "PO-HLD-2026-0246",
+    "date": "2026-11-03",
+    "lines": [
+      {
+        "sku": "SKU-ZST-601",
+        "description": "Sparkling Ginger Kombucha 330ml Can",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "50",
+        "rejected_qty": "0",
+        "remarks": "pallet 2 had loose strapping, recounted pcs = ok"
+      }
+    ],
+    "remarks": "Count verified manually at dock B; driver arrived 40 mins past slot"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0262",
+    "po_no": "PO-HLD-2026-0247",
+    "date": "2026-09-18",
+    "lines": [
+      {
+        "sku": "SKU-ZST-602",
+        "description": "Corrugated 24-Can Master Carton",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "50",
+        "rejected_qty": "0",
+        "remarks": "packaging slightly crushed on top layer, contents undamaged"
+      }
+    ],
+    "remarks": "pallet 2 had loose strapping, recounted pcs = ok"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0263",
+    "po_no": "PO-HLD-2026-0248",
+    "date": "2026-11-03",
+    "lines": [
+      {
+        "sku": "SKU-VLC-101",
+        "description": "Whey Isolate Standup Pouch 1kg",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "50",
+        "rejected_qty": "0",
+        "remarks": "batch #44B checked; seal intact, no shortage noticed"
+      }
+    ],
+    "remarks": "QC passed w/ minor outer label smudge, all units usable"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0264",
+    "po_no": "PO-HLD-2026-0249",
+    "date": "2026-11-08",
+    "lines": [
+      {
+        "sku": "SKU-VLC-102",
+        "description": "Electrolyte Sachet Box 30ct",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "50",
+        "rejected_qty": "0",
+        "remarks": "QC passed w/ minor outer label smudge, all units usable"
+      }
+    ],
+    "remarks": "QC passed w/ minor outer label smudge, all units usable"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0265",
+    "po_no": "PO-HLD-2026-0250",
+    "date": "2026-10-29",
+    "lines": [
+      {
+        "sku": "SKU-KVR-201",
+        "description": "Cold Pressed Neem Oil 500ml Bottle",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "50",
+        "rejected_qty": "0",
+        "remarks": "recvd w/o packing list, matched against PO printout"
+      }
+    ],
+    "remarks": "4 units dmg in transit kept aside in quarantine bay"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0266",
+    "po_no": "PO-HLD-2026-0251",
+    "date": "2026-10-05",
+    "lines": [
+      {
+        "sku": "SKU-KVR-202",
+        "description": "Ashwagandha Root Powder Tin 250g",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "50",
+        "rejected_qty": "0",
+        "remarks": "packaging slightly crushed on top layer, contents undamaged"
+      }
+    ],
+    "remarks": "QC passed w/ minor outer label smudge, all units usable"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0267",
+    "po_no": "PO-HLD-2026-0252",
+    "date": "2026-10-03",
+    "lines": [
+      {
+        "sku": "SKU-NKS-301",
+        "description": "Borosilicate Storage Jar 1200ml",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "50",
+        "rejected_qty": "0",
+        "remarks": "rcvd ok by Ramesh gate 3, 2 cartons slightly dented on corner but inner pcs fine"
+      }
+    ],
+    "remarks": "gate entry #8821; forklift delayed, tally completed next morning"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0268",
+    "po_no": "PO-HLD-2026-0253",
+    "date": "2026-10-12",
+    "lines": [
+      {
+        "sku": "SKU-NKS-302",
+        "description": "Bamboo Lid Glass Canister Set",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "50",
+        "rejected_qty": "0",
+        "remarks": "gate entry #8821; forklift delayed, tally completed next morning"
+      }
+    ],
+    "remarks": "gate entry #8821; forklift delayed, tally completed next morning"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0269",
+    "po_no": "PO-HLD-2026-0254",
+    "date": "2026-11-05",
+    "lines": [
+      {
+        "sku": "SKU-SLS-401",
+        "description": "Combed Cotton Crew Tee Blank",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "50",
+        "rejected_qty": "0",
+        "remarks": "batch #44B checked; seal intact, no shortage noticed"
+      }
+    ],
+    "remarks": "recvd w/o packing list, matched against PO printout"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0270",
+    "po_no": "PO-HLD-2026-0255",
+    "date": "2026-09-18",
+    "lines": [
+      {
+        "sku": "SKU-SLS-402",
+        "description": "Recycled Poly Mailer 12x16in",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "50",
+        "rejected_qty": "0",
+        "remarks": "recvd w/o packing list, matched against PO printout"
+      }
+    ],
+    "remarks": "rcvd ok by Ramesh gate 3, 2 cartons slightly dented on corner but inner pcs fine"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0271",
+    "po_no": "PO-HLD-2026-0256",
+    "date": "2026-10-25",
+    "lines": [
+      {
+        "sku": "SKU-TRV-501",
+        "description": "Organic Turmeric Finger Grade A 1kg",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "50",
+        "rejected_qty": "0",
+        "remarks": "gate entry #8821; forklift delayed, tally completed next morning"
+      }
+    ],
+    "remarks": "partial deliv - balance truck stuck at Bhiwandi checkpost"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0272",
+    "po_no": "PO-HLD-2026-0257",
+    "date": "2026-10-24",
+    "lines": [
+      {
+        "sku": "SKU-TRV-502",
+        "description": "Jaggery Powder Kraft Bag 5kg",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "50",
+        "rejected_qty": "0",
+        "remarks": "QC passed w/ minor outer label smudge, all units usable"
+      }
+    ],
+    "remarks": "Unloaded in rain - outer shrinkwrap wet, inner boxes dry & intact"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0273",
+    "po_no": "PO-HLD-2026-0258",
+    "date": "2026-09-22",
+    "lines": [
+      {
+        "sku": "SKU-ZST-601",
+        "description": "Sparkling Ginger Kombucha 330ml Can",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "50",
+        "rejected_qty": "0",
+        "remarks": "Unloaded in rain - outer shrinkwrap wet, inner boxes dry & intact"
+      }
+    ],
+    "remarks": "Unloaded in rain - outer shrinkwrap wet, inner boxes dry & intact"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0274",
+    "po_no": "PO-HLD-2026-0259",
+    "date": "2026-11-01",
+    "lines": [
+      {
+        "sku": "SKU-ZST-602",
+        "description": "Corrugated 24-Can Master Carton",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "50",
+        "rejected_qty": "0",
+        "remarks": "Unloaded in rain - outer shrinkwrap wet, inner boxes dry & intact"
+      }
+    ],
+    "remarks": "QC passed w/ minor outer label smudge, all units usable"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0275",
+    "po_no": "PO-HLD-2026-0260",
+    "date": "2026-11-03",
+    "lines": [
+      {
+        "sku": "SKU-PRN-701",
+        "description": "Herbal Handwash Refill Pouch 750ml",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "50",
+        "rejected_qty": "0",
+        "remarks": "partial deliv - balance truck stuck at Bhiwandi checkpost"
+      }
+    ],
+    "remarks": "batch #44B checked; seal intact, no shortage noticed"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0276",
+    "po_no": "PO-HLD-2026-0261",
+    "date": "2026-10-10",
+    "lines": [
+      {
+        "sku": "SKU-PRN-702",
+        "description": "HDPE Flip-Top Dispensing Cap 28mm",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "50",
+        "rejected_qty": "0",
+        "remarks": "recvd w/o packing list, matched against PO printout"
+      }
+    ],
+    "remarks": "pallet 2 had loose strapping, recounted pcs = ok"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0277",
+    "po_no": "PO-HLD-2026-0262",
+    "date": "2026-11-02",
+    "lines": [
+      {
+        "sku": "SKU-AUR-801",
+        "description": "Handwoven Jute Gift Hamper Basket",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "50",
+        "rejected_qty": "0",
+        "remarks": "Unloaded in rain - outer shrinkwrap wet, inner boxes dry & intact"
+      }
+    ],
+    "remarks": "packaging slightly crushed on top layer, contents undamaged"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0278",
+    "po_no": "PO-HLD-2026-0263",
+    "date": "2026-10-08",
+    "lines": [
+      {
+        "sku": "SKU-AUR-802",
+        "description": "Soy Wax Scented Jar Candle 200g",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "50",
+        "rejected_qty": "0",
+        "remarks": "pallet 2 had loose strapping, recounted pcs = ok"
+      }
+    ],
+    "remarks": "batch #44B checked; seal intact, no shortage noticed"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0279",
+    "po_no": "PO-HLD-2026-0264",
+    "date": "2026-11-01",
+    "lines": [
+      {
+        "sku": "SKU-VLC-101",
+        "description": "Whey Isolate Standup Pouch 1kg",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "50",
+        "rejected_qty": "0",
+        "remarks": "Unloaded in rain - outer shrinkwrap wet, inner boxes dry & intact"
+      }
+    ],
+    "remarks": "partial deliv - balance truck stuck at Bhiwandi checkpost"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0280",
+    "po_no": "PO-HLD-2026-0265",
+    "date": "2026-09-24",
+    "lines": [
+      {
+        "sku": "SKU-VLC-102",
+        "description": "Electrolyte Sachet Box 30ct",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "50",
+        "rejected_qty": "0",
+        "remarks": "QC passed w/ minor outer label smudge, all units usable"
+      }
+    ],
+    "remarks": "packaging slightly crushed on top layer, contents undamaged"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0281",
+    "po_no": "PO-HLD-2026-0266",
+    "date": "2026-10-01",
+    "lines": [
+      {
+        "sku": "SKU-KVR-201",
+        "description": "Cold Pressed Neem Oil 500ml Bottle",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "50",
+        "rejected_qty": "0",
+        "remarks": "rcvd ok by Ramesh gate 3, 2 cartons slightly dented on corner but inner pcs fine"
+      }
+    ],
+    "remarks": "gate entry #8821; forklift delayed, tally completed next morning"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0282",
+    "po_no": "PO-HLD-2026-0267",
+    "date": "2026-09-14",
+    "lines": [
+      {
+        "sku": "SKU-KVR-202",
+        "description": "Ashwagandha Root Powder Tin 250g",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "60",
+        "rejected_qty": "0",
+        "remarks": "4 units dmg in transit kept aside in quarantine bay"
+      }
+    ],
+    "remarks": "4 units dmg in transit kept aside in quarantine bay"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0283",
+    "po_no": "PO-HLD-2026-0268",
+    "date": "2026-10-28",
+    "lines": [
+      {
+        "sku": "SKU-NKS-301",
+        "description": "Borosilicate Storage Jar 1200ml",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "30",
+        "rejected_qty": "0",
+        "remarks": "rcvd ok by Ramesh gate 3, 2 cartons slightly dented on corner but inner pcs fine"
+      }
+    ],
+    "remarks": "recd late evening, supervisor signed provisional slip"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0284",
+    "po_no": "PO-HLD-2026-0269",
+    "date": "2026-10-18",
+    "lines": [
+      {
+        "sku": "SKU-NKS-302",
+        "description": "Bamboo Lid Glass Canister Set",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "35",
+        "rejected_qty": "0",
+        "remarks": "recvd w/o packing list, matched against PO printout"
+      }
+    ],
+    "remarks": "recvd w/o packing list, matched against PO printout"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0285",
+    "po_no": "PO-HLD-2026-0270",
+    "date": "2026-10-21",
+    "lines": [
+      {
+        "sku": "SKU-SLS-401",
+        "description": "Combed Cotton Crew Tee Blank",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "50",
+        "rejected_qty": "0",
+        "remarks": "pallet 2 had loose strapping, recounted pcs = ok"
+      }
+    ],
+    "remarks": "batch #44B checked; seal intact, no shortage noticed"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0286",
+    "po_no": "PO-HLD-2026-0271",
+    "date": "2026-10-12",
+    "lines": [
+      {
+        "sku": "SKU-SLS-402",
+        "description": "Recycled Poly Mailer 12x16in",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "50",
+        "rejected_qty": "0",
+        "remarks": "batch #44B checked; seal intact, no shortage noticed"
+      }
+    ],
+    "remarks": "batch #44B checked; seal intact, no shortage noticed"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0287",
+    "po_no": "PO-HLD-2026-0272",
+    "date": "2026-10-02",
+    "lines": [
+      {
+        "sku": "SKU-TRV-501",
+        "description": "Organic Turmeric Finger Grade A 1kg",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "100",
+        "rejected_qty": "0",
+        "remarks": "gate entry #8821; forklift delayed, tally completed next morning"
+      }
+    ],
+    "remarks": "Unloaded in rain - outer shrinkwrap wet, inner boxes dry & intact"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0288",
+    "po_no": "PO-HLD-2026-0273",
+    "date": "2026-09-28",
+    "lines": [
+      {
+        "sku": "SKU-TRV-502",
+        "description": "Jaggery Powder Kraft Bag 5kg",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "100",
+        "rejected_qty": "0",
+        "remarks": "Unloaded in rain - outer shrinkwrap wet, inner boxes dry & intact"
+      }
+    ],
+    "remarks": "partial deliv - balance truck stuck at Bhiwandi checkpost"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0289",
+    "po_no": "PO-HLD-2026-0274",
+    "date": "2026-09-21",
+    "lines": [
+      {
+        "sku": "SKU-ZST-601",
+        "description": "Sparkling Ginger Kombucha 330ml Can",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "50",
+        "rejected_qty": "0",
+        "remarks": "Count verified manually at dock B; driver arrived 40 mins past slot"
+      }
+    ],
+    "remarks": "rcvd ok by Ramesh gate 3, 2 cartons slightly dented on corner but inner pcs fine"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0290",
+    "po_no": "PO-HLD-2026-0275",
+    "date": "2026-09-11",
+    "lines": [
+      {
+        "sku": "SKU-ZST-602",
+        "description": "Corrugated 24-Can Master Carton",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "30",
+        "rejected_qty": "0",
+        "remarks": "4 units dmg in transit kept aside in quarantine bay"
+      }
+    ],
+    "remarks": "recvd w/o packing list, matched against PO printout"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0291",
+    "po_no": "PO-HLD-2026-0276",
+    "date": "2026-10-06",
+    "lines": [
+      {
+        "sku": "SKU-PRN-701",
+        "description": "Herbal Handwash Refill Pouch 750ml",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "50",
+        "rejected_qty": "0",
+        "remarks": "recvd w/o packing list, matched against PO printout"
+      }
+    ],
+    "remarks": "pallet 2 had loose strapping, recounted pcs = ok"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0292",
+    "po_no": "PO-HLD-2026-0277",
+    "date": "2026-10-06",
+    "lines": [
+      {
+        "sku": "SKU-PRN-702",
+        "description": "HDPE Flip-Top Dispensing Cap 28mm",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "50",
+        "rejected_qty": "0",
+        "remarks": "recd late evening, supervisor signed provisional slip"
+      }
+    ],
+    "remarks": "recd late evening, supervisor signed provisional slip"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0293",
+    "po_no": "PO-HLD-2026-0278",
+    "date": "2026-09-20",
+    "lines": [
+      {
+        "sku": "SKU-AUR-801",
+        "description": "Handwoven Jute Gift Hamper Basket",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "50",
+        "rejected_qty": "0",
+        "remarks": "batch #44B checked; seal intact, no shortage noticed"
+      }
+    ],
+    "remarks": "QC passed w/ minor outer label smudge, all units usable"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0294",
+    "po_no": "PO-HLD-2026-0279",
+    "date": "2026-10-01",
+    "lines": [
+      {
+        "sku": "SKU-AUR-802",
+        "description": "Soy Wax Scented Jar Candle 200g",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "50",
+        "rejected_qty": "0",
+        "remarks": "packaging slightly crushed on top layer, contents undamaged"
+      }
+    ],
+    "remarks": "recd late evening, supervisor signed provisional slip"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0295",
+    "po_no": "PO-HLD-2026-0280",
+    "date": "2026-10-13",
+    "lines": [
+      {
+        "sku": "SKU-VLC-101",
+        "description": "Whey Isolate Standup Pouch 1kg",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "50",
+        "rejected_qty": "5",
+        "remarks": "4 units dmg in transit kept aside in quarantine bay"
+      }
+    ],
+    "remarks": "QC passed w/ minor outer label smudge, all units usable"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0296",
+    "po_no": "PO-HLD-2026-0281",
+    "date": "2026-09-17",
+    "lines": [
+      {
+        "sku": "SKU-VLC-102",
+        "description": "Electrolyte Sachet Box 30ct",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "50",
+        "rejected_qty": "5",
+        "remarks": "gate entry #8821; forklift delayed, tally completed next morning"
+      }
+    ],
+    "remarks": "QC passed w/ minor outer label smudge, all units usable"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0297",
+    "po_no": "PO-HLD-2026-0282",
+    "date": "2026-10-30",
+    "lines": [
+      {
+        "sku": "SKU-KVR-201",
+        "description": "Cold Pressed Neem Oil 500ml Bottle",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "50",
+        "rejected_qty": "5",
+        "remarks": "gate entry #8821; forklift delayed, tally completed next morning"
+      }
+    ],
+    "remarks": "gate entry #8821; forklift delayed, tally completed next morning"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0298",
+    "po_no": "PO-HLD-2026-0283",
+    "date": "2026-10-05",
+    "lines": [
+      {
+        "sku": "SKU-KVR-202",
+        "description": "Ashwagandha Root Powder Tin 250g",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "50",
+        "rejected_qty": "5",
+        "remarks": "4 units dmg in transit kept aside in quarantine bay"
+      }
+    ],
+    "remarks": "Unloaded in rain - outer shrinkwrap wet, inner boxes dry & intact"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0299",
+    "po_no": "PO-HLD-2026-0284",
+    "date": "2026-11-01",
+    "lines": [
+      {
+        "sku": "SKU-NKS-301",
+        "description": "Borosilicate Storage Jar 1200ml",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "60",
+        "rejected_qty": "5",
+        "remarks": "packaging slightly crushed on top layer, contents undamaged"
+      }
+    ],
+    "remarks": "4 units dmg in transit kept aside in quarantine bay"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0300",
+    "po_no": "PO-HLD-2026-0285",
+    "date": "2026-09-20",
+    "lines": [
+      {
+        "sku": "SKU-NKS-302",
+        "description": "Bamboo Lid Glass Canister Set",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "60",
+        "rejected_qty": "5",
+        "remarks": "Count verified manually at dock B; driver arrived 40 mins past slot"
+      }
+    ],
+    "remarks": "4 units dmg in transit kept aside in quarantine bay"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0301",
+    "po_no": "PO-HLD-2026-0286",
+    "date": "2026-10-02",
+    "lines": [
+      {
+        "sku": "SKU-SLS-401",
+        "description": "Combed Cotton Crew Tee Blank",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "60",
+        "rejected_qty": "5",
+        "remarks": "rcvd ok by Ramesh gate 3, 2 cartons slightly dented on corner but inner pcs fine"
+      }
+    ],
+    "remarks": "partial deliv - balance truck stuck at Bhiwandi checkpost"
+  },
+  {
+    "grn_no": "GRN-HLD-2026-0302",
+    "po_no": "PO-HLD-2026-0287",
+    "date": "2026-09-27",
+    "lines": [
+      {
+        "sku": "SKU-SLS-402",
+        "description": "Recycled Poly Mailer 12x16in",
+        "pack_size": 1,
+        "unit": "pcs",
+        "received_qty": "60",
+        "rejected_qty": "5",
+        "remarks": "batch #44B checked; seal intact, no shortage noticed"
+      }
+    ],
+    "remarks": "recd late evening, supervisor signed provisional slip"
+  }
+]

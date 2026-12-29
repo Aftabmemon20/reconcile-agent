@@ -182,12 +182,13 @@ def run_eval(
                 sku_margin=meta.sku_margin,
             )
             lbl = labels[inv.id]
+            expected_dec = lbl.get("expected_decision") or lbl["decision"]
             records.append(
                 {
                     "invoice_id": inv.id,
                     "brand": inv.brand,
                     "invoice_total": str(inv.total),
-                    "expected": lbl["expected_decision"],
+                    "expected": expected_dec,
                     "scenario": lbl.get("scenario", ""),
                     "predicted": routed.decision.value,
                     "in_review_queue": routed.in_review_queue,

@@ -1,0 +1,7049 @@
+[
+  {
+    "po_no": "PO-HLD-2026-0001",
+    "brand": "Veloce Nutrition",
+    "supplier": "Shree Ganesh Packaging Pvt Ltd",
+    "supplier_gstin": "27AABCS1429B1Z5",
+    "buyer_gstin": "07AAACA5566D1Z3",
+    "lines": [
+      {
+        "sku": "SKU-VLC-101",
+        "description": "Whey Isolate Standup Pouch 1kg",
+        "pack_size": 1,
+        "qty": "100",
+        "unit": "pcs",
+        "unit_price": "850.00",
+        "gst_rate": "18",
+        "line_total": "85000.00"
+      }
+    ],
+    "agreed_freight": "500.00",
+    "delivery_window_end": "2026-10-02"
+  },
+  {
+    "po_no": "PO-HLD-2026-0002",
+    "brand": "Kaveri Botanics",
+    "supplier": "Deccan Polyplast LLP",
+    "supplier_gstin": "29AABCD4812K1Z9",
+    "buyer_gstin": "29AAACA3344C1Z2",
+    "lines": [
+      {
+        "sku": "SKU-VLC-102",
+        "description": "Electrolyte Sachet Box 30ct",
+        "pack_size": 1,
+        "qty": "100",
+        "unit": "pcs",
+        "unit_price": "240.00",
+        "gst_rate": "12",
+        "line_total": "24000.00"
+      }
+    ],
+    "agreed_freight": "500.00",
+    "delivery_window_end": "2026-10-24"
+  },
+  {
+    "po_no": "PO-HLD-2026-0003",
+    "brand": "Nakshatra Homeware",
+    "supplier": "Narmada Botanicals & Extracts",
+    "supplier_gstin": "24AABCN7731M1Z2",
+    "buyer_gstin": "33AAACA7788E1Z4",
+    "lines": [
+      {
+        "sku": "SKU-KVR-201",
+        "description": "Cold Pressed Neem Oil 500ml Bottle",
+        "pack_size": 1,
+        "qty": "100",
+        "unit": "pcs",
+        "unit_price": "195.00",
+        "gst_rate": "18",
+        "line_total": "19500.00"
+      }
+    ],
+    "agreed_freight": "500.00",
+    "delivery_window_end": "2026-10-25"
+  },
+  {
+    "po_no": "PO-HLD-2026-0004",
+    "brand": "Solstice Apparel",
+    "supplier": "Vindhya Corrugators Pvt Ltd",
+    "supplier_gstin": "27AABCV9014R1Z8",
+    "buyer_gstin": "29AAACA3344C1Z2",
+    "lines": [
+      {
+        "sku": "SKU-KVR-202",
+        "description": "Ashwagandha Root Powder Tin 250g",
+        "pack_size": 1,
+        "qty": "100",
+        "unit": "pcs",
+        "unit_price": "310.00",
+        "gst_rate": "12",
+        "line_total": "31000.00"
+      }
+    ],
+    "agreed_freight": "500.00",
+    "delivery_window_end": "2026-11-13"
+  },
+  {
+    "po_no": "PO-HLD-2026-0005",
+    "brand": "Taruver Agro",
+    "supplier": "Saraswati Precision Fasteners",
+    "supplier_gstin": "07AABCS3320P1Z1",
+    "buyer_gstin": "33AAACA7788E1Z4",
+    "lines": [
+      {
+        "sku": "SKU-NKS-301",
+        "description": "Borosilicate Storage Jar 1200ml",
+        "pack_size": 1,
+        "qty": "100",
+        "unit": "pcs",
+        "unit_price": "145.00",
+        "gst_rate": "18",
+        "line_total": "14500.00"
+      }
+    ],
+    "agreed_freight": "500.00",
+    "delivery_window_end": "2026-10-03"
+  },
+  {
+    "po_no": "PO-HLD-2026-0006",
+    "brand": "Solstice Apparel",
+    "supplier": "Narmada Botanicals & Extracts",
+    "supplier_gstin": "24AABCN7731M1Z2",
+    "buyer_gstin": "29AAACA3344C1Z2",
+    "lines": [
+      {
+        "sku": "SKU-PRN-702",
+        "description": "HDPE Flip-Top Dispensing Cap 28mm",
+        "pack_size": 1,
+        "qty": "58",
+        "unit": "pcs",
+        "unit_price": "6.50",
+        "gst_rate": "18",
+        "line_total": "377.00"
+      }
+    ],
+    "agreed_freight": "1200.00",
+    "delivery_window_end": "2026-11-27"
+  },
+  {
+    "po_no": "PO-HLD-2026-0007",
+    "brand": "Taruver Agro",
+    "supplier": "Vindhya Corrugators Pvt Ltd",
+    "supplier_gstin": "27AABCV9014R1Z8",
+    "buyer_gstin": "27AAACA1122B1Z1",
+    "lines": [
+      {
+        "sku": "SKU-VLC-101",
+        "description": "Whey Isolate Standup Pouch 1kg",
+        "pack_size": 1,
+        "qty": "39",
+        "unit": "pcs",
+        "unit_price": "850.00",
+        "gst_rate": "18",
+        "line_total": "33150.00"
+      },
+      {
+        "sku": "SKU-SLS-401",
+        "description": "Combed Cotton Crew Tee Blank",
+        "pack_size": 1,
+        "qty": "70",
+        "unit": "pcs",
+        "unit_price": "185.00",
+        "gst_rate": "5",
+        "line_total": "12950.00"
+      }
+    ],
+    "agreed_freight": "750.00",
+    "delivery_window_end": "2026-10-27"
+  },
+  {
+    "po_no": "PO-HLD-2026-0008",
+    "brand": "Zestora Beverages",
+    "supplier": "Saraswati Precision Fasteners",
+    "supplier_gstin": "07AABCS3320P1Z1",
+    "buyer_gstin": "33AAACA7788E1Z4",
+    "lines": [
+      {
+        "sku": "SKU-PRN-701",
+        "description": "Herbal Handwash Refill Pouch 750ml",
+        "pack_size": 1,
+        "qty": "129",
+        "unit": "pcs",
+        "unit_price": "115.00",
+        "gst_rate": "18",
+        "line_total": "14835.00"
+      },
+      {
+        "sku": "SKU-VLC-101",
+        "description": "Whey Isolate Standup Pouch 1kg",
+        "pack_size": 1,
+        "qty": "108",
+        "unit": "pcs",
+        "unit_price": "850.00",
+        "gst_rate": "18",
+        "line_total": "91800.00"
+      }
+    ],
+    "agreed_freight": "750.00",
+    "delivery_window_end": "2026-10-17"
+  },
+  {
+    "po_no": "PO-HLD-2026-0009",
+    "brand": "PranaCare Labs",
+    "supplier": "Malabar Spice & Oil Co",
+    "supplier_gstin": "32AABCM6182L1Z4",
+    "buyer_gstin": "27AAACA1122B1Z1",
+    "lines": [
+      {
+        "sku": "SKU-PRN-701",
+        "description": "Herbal Handwash Refill Pouch 750ml",
+        "pack_size": 1,
+        "qty": "31",
+        "unit": "pcs",
+        "unit_price": "115.00",
+        "gst_rate": "18",
+        "line_total": "3565.00"
+      }
+    ],
+    "agreed_freight": "250.00",
+    "delivery_window_end": "2026-11-12"
+  },
+  {
+    "po_no": "PO-HLD-2026-0010",
+    "brand": "Aurelia Crafts",
+    "supplier": "Indus Valley Glassworks",
+    "supplier_gstin": "06AABCI2294D1Z7",
+    "buyer_gstin": "33AAACA7788E1Z4",
+    "lines": [
+      {
+        "sku": "SKU-KVR-202",
+        "description": "Ashwagandha Root Powder Tin 250g",
+        "pack_size": 1,
+        "qty": "90",
+        "unit": "pcs",
+        "unit_price": "310.00",
+        "gst_rate": "12",
+        "line_total": "27900.00"
+      }
+    ],
+    "agreed_freight": "750.00",
+    "delivery_window_end": "2026-09-22"
+  },
+  {
+    "po_no": "PO-HLD-2026-0011",
+    "brand": "Veloce Nutrition",
+    "supplier": "Kalinga Logistics & Crates",
+    "supplier_gstin": "21AABCK5508N1Z3",
+    "buyer_gstin": "27AAACA1122B1Z1",
+    "lines": [
+      {
+        "sku": "SKU-ZST-601",
+        "description": "Sparkling Ginger Kombucha 330ml Can",
+        "pack_size": 1,
+        "qty": "56",
+        "unit": "pcs",
+        "unit_price": "48.00",
+        "gst_rate": "12",
+        "line_total": "2688.00"
+      },
+      {
+        "sku": "SKU-PRN-701",
+        "description": "Herbal Handwash Refill Pouch 750ml",
+        "pack_size": 1,
+        "qty": "137",
+        "unit": "pcs",
+        "unit_price": "115.00",
+        "gst_rate": "18",
+        "line_total": "15755.00"
+      }
+    ],
+    "agreed_freight": "250.00",
+    "delivery_window_end": "2026-10-30"
+  },
+  {
+    "po_no": "PO-HLD-2026-0012",
+    "brand": "Kaveri Botanics",
+    "supplier": "Aravalli Paper Mills",
+    "supplier_gstin": "08AABCA8841E1Z6",
+    "buyer_gstin": "07AAACA5566D1Z3",
+    "lines": [
+      {
+        "sku": "SKU-PRN-702",
+        "description": "HDPE Flip-Top Dispensing Cap 28mm",
+        "pack_size": 1,
+        "qty": "60",
+        "unit": "pcs",
+        "unit_price": "6.50",
+        "gst_rate": "18",
+        "line_total": "390.00"
+      },
+      {
+        "sku": "SKU-ZST-601",
+        "description": "Sparkling Ginger Kombucha 330ml Can",
+        "pack_size": 1,
+        "qty": "57",
+        "unit": "pcs",
+        "unit_price": "48.00",
+        "gst_rate": "12",
+        "line_total": "2736.00"
+      }
+    ],
+    "agreed_freight": "0.00",
+    "delivery_window_end": "2026-10-02"
+  },
+  {
+    "po_no": "PO-HLD-2026-0013",
+    "brand": "Nakshatra Homeware",
+    "supplier": "Cauvery Textile Weavers",
+    "supplier_gstin": "33AABCC1975H1Z0",
+    "buyer_gstin": "07AAACA5566D1Z3",
+    "lines": [
+      {
+        "sku": "SKU-VLC-102",
+        "description": "Electrolyte Sachet Box 30ct",
+        "pack_size": 1,
+        "qty": "70",
+        "unit": "pcs",
+        "unit_price": "240.00",
+        "gst_rate": "12",
+        "line_total": "16800.00"
+      },
+      {
+        "sku": "SKU-PRN-702",
+        "description": "HDPE Flip-Top Dispensing Cap 28mm",
+        "pack_size": 1,
+        "qty": "133",
+        "unit": "pcs",
+        "unit_price": "6.50",
+        "gst_rate": "18",
+        "line_total": "864.50"
+      }
+    ],
+    "agreed_freight": "0.00",
+    "delivery_window_end": "2026-11-19"
+  },
+  {
+    "po_no": "PO-HLD-2026-0014",
+    "brand": "Solstice Apparel",
+    "supplier": "Sahyadri Cold Chain Supplies",
+    "supplier_gstin": "27AABCS6410F1Z2",
+    "buyer_gstin": "27AAACA1122B1Z1",
+    "lines": [
+      {
+        "sku": "SKU-SLS-402",
+        "description": "Recycled Poly Mailer 12x16in",
+        "pack_size": 1,
+        "qty": "94",
+        "unit": "pcs",
+        "unit_price": "12.50",
+        "gst_rate": "18",
+        "line_total": "1175.00"
+      },
+      {
+        "sku": "SKU-TRV-501",
+        "description": "Organic Turmeric Finger Grade A 1kg",
+        "pack_size": 1,
+        "qty": "62",
+        "unit": "pcs",
+        "unit_price": "260.00",
+        "gst_rate": "5",
+        "line_total": "16120.00"
+      }
+    ],
+    "agreed_freight": "250.00",
+    "delivery_window_end": "2026-10-22"
+  },
+  {
+    "po_no": "PO-HLD-2026-0015",
+    "brand": "Taruver Agro",
+    "supplier": "Brahmaputra Tea & Herbs",
+    "supplier_gstin": "18AABCB4109J1Z5",
+    "buyer_gstin": "33AAACA7788E1Z4",
+    "lines": [
+      {
+        "sku": "SKU-SLS-401",
+        "description": "Combed Cotton Crew Tee Blank",
+        "pack_size": 1,
+        "qty": "79",
+        "unit": "pcs",
+        "unit_price": "185.00",
+        "gst_rate": "5",
+        "line_total": "14615.00"
+      }
+    ],
+    "agreed_freight": "250.00",
+    "delivery_window_end": "2026-10-04"
+  },
+  {
+    "po_no": "PO-HLD-2026-0016",
+    "brand": "Zestora Beverages",
+    "supplier": "Shree Ganesh Packaging Pvt Ltd",
+    "supplier_gstin": "27AABCS1429B1Z5",
+    "buyer_gstin": "29AAACA3344C1Z2",
+    "lines": [
+      {
+        "sku": "SKU-AUR-802",
+        "description": "Soy Wax Scented Jar Candle 200g",
+        "pack_size": 1,
+        "qty": "44",
+        "unit": "pcs",
+        "unit_price": "210.00",
+        "gst_rate": "18",
+        "line_total": "9240.00"
+      },
+      {
+        "sku": "SKU-PRN-702",
+        "description": "HDPE Flip-Top Dispensing Cap 28mm",
+        "pack_size": 1,
+        "qty": "63",
+        "unit": "pcs",
+        "unit_price": "6.50",
+        "gst_rate": "18",
+        "line_total": "409.50"
+      }
+    ],
+    "agreed_freight": "0.00",
+    "delivery_window_end": "2026-11-18"
+  },
+  {
+    "po_no": "PO-HLD-2026-0017",
+    "brand": "PranaCare Labs",
+    "supplier": "Deccan Polyplast LLP",
+    "supplier_gstin": "29AABCD4812K1Z9",
+    "buyer_gstin": "29AAACA3344C1Z2",
+    "lines": [
+      {
+        "sku": "SKU-PRN-701",
+        "description": "Herbal Handwash Refill Pouch 750ml",
+        "pack_size": 1,
+        "qty": "35",
+        "unit": "pcs",
+        "unit_price": "115.00",
+        "gst_rate": "18",
+        "line_total": "4025.00"
+      }
+    ],
+    "agreed_freight": "450.00",
+    "delivery_window_end": "2026-10-11"
+  },
+  {
+    "po_no": "PO-HLD-2026-0018",
+    "brand": "Aurelia Crafts",
+    "supplier": "Narmada Botanicals & Extracts",
+    "supplier_gstin": "24AABCN7731M1Z2",
+    "buyer_gstin": "29AAACA3344C1Z2",
+    "lines": [
+      {
+        "sku": "SKU-ZST-601",
+        "description": "Sparkling Ginger Kombucha 330ml Can",
+        "pack_size": 1,
+        "qty": "23",
+        "unit": "pcs",
+        "unit_price": "48.00",
+        "gst_rate": "12",
+        "line_total": "1104.00"
+      }
+    ],
+    "agreed_freight": "450.00",
+    "delivery_window_end": "2026-09-23"
+  },
+  {
+    "po_no": "PO-HLD-2026-0019",
+    "brand": "Veloce Nutrition",
+    "supplier": "Vindhya Corrugators Pvt Ltd",
+    "supplier_gstin": "27AABCV9014R1Z8",
+    "buyer_gstin": "33AAACA7788E1Z4",
+    "lines": [
+      {
+        "sku": "SKU-PRN-701",
+        "description": "Herbal Handwash Refill Pouch 750ml",
+        "pack_size": 1,
+        "qty": "104",
+        "unit": "pcs",
+        "unit_price": "115.00",
+        "gst_rate": "18",
+        "line_total": "11960.00"
+      }
+    ],
+    "agreed_freight": "1200.00",
+    "delivery_window_end": "2026-11-23"
+  },
+  {
+    "po_no": "PO-HLD-2026-0020",
+    "brand": "Kaveri Botanics",
+    "supplier": "Saraswati Precision Fasteners",
+    "supplier_gstin": "07AABCS3320P1Z1",
+    "buyer_gstin": "27AAACA1122B1Z1",
+    "lines": [
+      {
+        "sku": "SKU-KVR-201",
+        "description": "Cold Pressed Neem Oil 500ml Bottle",
+        "pack_size": 1,
+        "qty": "41",
+        "unit": "pcs",
+        "unit_price": "195.00",
+        "gst_rate": "18",
+        "line_total": "7995.00"
+      }
+    ],
+    "agreed_freight": "0.00",
+    "delivery_window_end": "2026-10-10"
+  },
+  {
+    "po_no": "PO-HLD-2026-0021",
+    "brand": "Nakshatra Homeware",
+    "supplier": "Malabar Spice & Oil Co",
+    "supplier_gstin": "32AABCM6182L1Z4",
+    "buyer_gstin": "29AAACA3344C1Z2",
+    "lines": [
+      {
+        "sku": "SKU-ZST-601",
+        "description": "Sparkling Ginger Kombucha 330ml Can",
+        "pack_size": 1,
+        "qty": "33",
+        "unit": "pcs",
+        "unit_price": "48.00",
+        "gst_rate": "12",
+        "line_total": "1584.00"
+      },
+      {
+        "sku": "SKU-VLC-101",
+        "description": "Whey Isolate Standup Pouch 1kg",
+        "pack_size": 1,
+        "qty": "54",
+        "unit": "pcs",
+        "unit_price": "850.00",
+        "gst_rate": "18",
+        "line_total": "45900.00"
+      }
+    ],
+    "agreed_freight": "0.00",
+    "delivery_window_end": "2026-10-07"
+  },
+  {
+    "po_no": "PO-HLD-2026-0022",
+    "brand": "Solstice Apparel",
+    "supplier": "Indus Valley Glassworks",
+    "supplier_gstin": "06AABCI2294D1Z7",
+    "buyer_gstin": "27AAACA1122B1Z1",
+    "lines": [
+      {
+        "sku": "SKU-AUR-801",
+        "description": "Handwoven Jute Gift Hamper Basket",
+        "pack_size": 1,
+        "qty": "73",
+        "unit": "pcs",
+        "unit_price": "165.00",
+        "gst_rate": "12",
+        "line_total": "12045.00"
+      }
+    ],
+    "agreed_freight": "450.00",
+    "delivery_window_end": "2026-10-24"
+  },
+  {
+    "po_no": "PO-HLD-2026-0023",
+    "brand": "Taruver Agro",
+    "supplier": "Kalinga Logistics & Crates",
+    "supplier_gstin": "21AABCK5508N1Z3",
+    "buyer_gstin": "07AAACA5566D1Z3",
+    "lines": [
+      {
+        "sku": "SKU-ZST-601",
+        "description": "Sparkling Ginger Kombucha 330ml Can",
+        "pack_size": 1,
+        "qty": "146",
+        "unit": "pcs",
+        "unit_price": "48.00",
+        "gst_rate": "12",
+        "line_total": "7008.00"
+      },
+      {
+        "sku": "SKU-SLS-401",
+        "description": "Combed Cotton Crew Tee Blank",
+        "pack_size": 1,
+        "qty": "75",
+        "unit": "pcs",
+        "unit_price": "185.00",
+        "gst_rate": "5",
+        "line_total": "13875.00"
+      }
+    ],
+    "agreed_freight": "0.00",
+    "delivery_window_end": "2026-11-03"
+  },
+  {
+    "po_no": "PO-HLD-2026-0024",
+    "brand": "Zestora Beverages",
+    "supplier": "Aravalli Paper Mills",
+    "supplier_gstin": "08AABCA8841E1Z6",
+    "buyer_gstin": "07AAACA5566D1Z3",
+    "lines": [
+      {
+        "sku": "SKU-TRV-502",
+        "description": "Jaggery Powder Kraft Bag 5kg",
+        "pack_size": 1,
+        "qty": "118",
+        "unit": "pcs",
+        "unit_price": "340.00",
+        "gst_rate": "5",
+        "line_total": "40120.00"
+      }
+    ],
+    "agreed_freight": "0.00",
+    "delivery_window_end": "2026-10-30"
+  },
+  {
+    "po_no": "PO-HLD-2026-0025",
+    "brand": "PranaCare Labs",
+    "supplier": "Cauvery Textile Weavers",
+    "supplier_gstin": "33AABCC1975H1Z0",
+    "buyer_gstin": "33AAACA7788E1Z4",
+    "lines": [
+      {
+        "sku": "SKU-NKS-301",
+        "description": "Borosilicate Storage Jar 1200ml",
+        "pack_size": 1,
+        "qty": "71",
+        "unit": "pcs",
+        "unit_price": "145.00",
+        "gst_rate": "18",
+        "line_total": "10295.00"
+      }
+    ],
+    "agreed_freight": "0.00",
+    "delivery_window_end": "2026-11-03"
+  },
+  {
+    "po_no": "PO-HLD-2026-0026",
+    "brand": "Aurelia Crafts",
+    "supplier": "Sahyadri Cold Chain Supplies",
+    "supplier_gstin": "27AABCS6410F1Z2",
+    "buyer_gstin": "29AAACA3344C1Z2",
+    "lines": [
+      {
+        "sku": "SKU-KVR-202",
+        "description": "Ashwagandha Root Powder Tin 250g",
+        "pack_size": 1,
+        "qty": "131",
+        "unit": "pcs",
+        "unit_price": "310.00",
+        "gst_rate": "12",
+        "line_total": "40610.00"
+      }
+    ],
+    "agreed_freight": "450.00",
+    "delivery_window_end": "2026-10-06"
+  },
+  {
+    "po_no": "PO-HLD-2026-0027",
+    "brand": "Veloce Nutrition",
+    "supplier": "Brahmaputra Tea & Herbs",
+    "supplier_gstin": "18AABCB4109J1Z5",
+    "buyer_gstin": "33AAACA7788E1Z4",
+    "lines": [
+      {
+        "sku": "SKU-VLC-101",
+        "description": "Whey Isolate Standup Pouch 1kg",
+        "pack_size": 1,
+        "qty": "140",
+        "unit": "pcs",
+        "unit_price": "850.00",
+        "gst_rate": "18",
+        "line_total": "119000.00"
+      }
+    ],
+    "agreed_freight": "1200.00",
+    "delivery_window_end": "2026-11-08"
+  },
+  {
+    "po_no": "PO-HLD-2026-0028",
+    "brand": "Kaveri Botanics",
+    "supplier": "Shree Ganesh Packaging Pvt Ltd",
+    "supplier_gstin": "27AABCS1429B1Z5",
+    "buyer_gstin": "29AAACA3344C1Z2",
+    "lines": [
+      {
+        "sku": "SKU-VLC-101",
+        "description": "Whey Isolate Standup Pouch 1kg",
+        "pack_size": 1,
+        "qty": "96",
+        "unit": "pcs",
+        "unit_price": "850.00",
+        "gst_rate": "18",
+        "line_total": "81600.00"
+      },
+      {
+        "sku": "SKU-SLS-401",
+        "description": "Combed Cotton Crew Tee Blank",
+        "pack_size": 1,
+        "qty": "76",
+        "unit": "pcs",
+        "unit_price": "185.00",
+        "gst_rate": "5",
+        "line_total": "14060.00"
+      }
+    ],
+    "agreed_freight": "0.00",
+    "delivery_window_end": "2026-10-11"
+  },
+  {
+    "po_no": "PO-HLD-2026-0029",
+    "brand": "Nakshatra Homeware",
+    "supplier": "Deccan Polyplast LLP",
+    "supplier_gstin": "29AABCD4812K1Z9",
+    "buyer_gstin": "29AAACA3344C1Z2",
+    "lines": [
+      {
+        "sku": "SKU-ZST-601",
+        "description": "Sparkling Ginger Kombucha 330ml Can",
+        "pack_size": 1,
+        "qty": "47",
+        "unit": "pcs",
+        "unit_price": "48.00",
+        "gst_rate": "12",
+        "line_total": "2256.00"
+      },
+      {
+        "sku": "SKU-SLS-401",
+        "description": "Combed Cotton Crew Tee Blank",
+        "pack_size": 1,
+        "qty": "32",
+        "unit": "pcs",
+        "unit_price": "185.00",
+        "gst_rate": "5",
+        "line_total": "5920.00"
+      }
+    ],
+    "agreed_freight": "1200.00",
+    "delivery_window_end": "2026-09-20"
+  },
+  {
+    "po_no": "PO-HLD-2026-0030",
+    "brand": "Solstice Apparel",
+    "supplier": "Narmada Botanicals & Extracts",
+    "supplier_gstin": "24AABCN7731M1Z2",
+    "buyer_gstin": "33AAACA7788E1Z4",
+    "lines": [
+      {
+        "sku": "SKU-SLS-401",
+        "description": "Combed Cotton Crew Tee Blank",
+        "pack_size": 1,
+        "qty": "39",
+        "unit": "pcs",
+        "unit_price": "185.00",
+        "gst_rate": "5",
+        "line_total": "7215.00"
+      }
+    ],
+    "agreed_freight": "750.00",
+    "delivery_window_end": "2026-10-14"
+  },
+  {
+    "po_no": "PO-HLD-2026-0031",
+    "brand": "Taruver Agro",
+    "supplier": "Vindhya Corrugators Pvt Ltd",
+    "supplier_gstin": "27AABCV9014R1Z8",
+    "buyer_gstin": "27AAACA1122B1Z1",
+    "lines": [
+      {
+        "sku": "SKU-TRV-501",
+        "description": "Organic Turmeric Finger Grade A 1kg",
+        "pack_size": 1,
+        "qty": "149",
+        "unit": "pcs",
+        "unit_price": "260.00",
+        "gst_rate": "5",
+        "line_total": "38740.00"
+      },
+      {
+        "sku": "SKU-NKS-301",
+        "description": "Borosilicate Storage Jar 1200ml",
+        "pack_size": 1,
+        "qty": "134",
+        "unit": "pcs",
+        "unit_price": "145.00",
+        "gst_rate": "18",
+        "line_total": "19430.00"
+      }
+    ],
+    "agreed_freight": "1200.00",
+    "delivery_window_end": "2026-11-22"
+  },
+  {
+    "po_no": "PO-HLD-2026-0032",
+    "brand": "Zestora Beverages",
+    "supplier": "Saraswati Precision Fasteners",
+    "supplier_gstin": "07AABCS3320P1Z1",
+    "buyer_gstin": "33AAACA7788E1Z4",
+    "lines": [
+      {
+        "sku": "SKU-PRN-702",
+        "description": "HDPE Flip-Top Dispensing Cap 28mm",
+        "pack_size": 1,
+        "qty": "71",
+        "unit": "pcs",
+        "unit_price": "6.50",
+        "gst_rate": "18",
+        "line_total": "461.50"
+      },
+      {
+        "sku": "SKU-VLC-102",
+        "description": "Electrolyte Sachet Box 30ct",
+        "pack_size": 1,
+        "qty": "136",
+        "unit": "pcs",
+        "unit_price": "240.00",
+        "gst_rate": "12",
+        "line_total": "32640.00"
+      }
+    ],
+    "agreed_freight": "750.00",
+    "delivery_window_end": "2026-10-27"
+  },
+  {
+    "po_no": "PO-HLD-2026-0033",
+    "brand": "PranaCare Labs",
+    "supplier": "Malabar Spice & Oil Co",
+    "supplier_gstin": "32AABCM6182L1Z4",
+    "buyer_gstin": "27AAACA1122B1Z1",
+    "lines": [
+      {
+        "sku": "SKU-KVR-201",
+        "description": "Cold Pressed Neem Oil 500ml Bottle",
+        "pack_size": 1,
+        "qty": "129",
+        "unit": "pcs",
+        "unit_price": "195.00",
+        "gst_rate": "18",
+        "line_total": "25155.00"
+      },
+      {
+        "sku": "SKU-PRN-701",
+        "description": "Herbal Handwash Refill Pouch 750ml",
+        "pack_size": 1,
+        "qty": "61",
+        "unit": "pcs",
+        "unit_price": "115.00",
+        "gst_rate": "18",
+        "line_total": "7015.00"
+      }
+    ],
+    "agreed_freight": "450.00",
+    "delivery_window_end": "2026-09-27"
+  },
+  {
+    "po_no": "PO-HLD-2026-0034",
+    "brand": "Aurelia Crafts",
+    "supplier": "Indus Valley Glassworks",
+    "supplier_gstin": "06AABCI2294D1Z7",
+    "buyer_gstin": "07AAACA5566D1Z3",
+    "lines": [
+      {
+        "sku": "SKU-VLC-101",
+        "description": "Whey Isolate Standup Pouch 1kg",
+        "pack_size": 1,
+        "qty": "65",
+        "unit": "pcs",
+        "unit_price": "850.00",
+        "gst_rate": "18",
+        "line_total": "55250.00"
+      }
+    ],
+    "agreed_freight": "450.00",
+    "delivery_window_end": "2026-10-03"
+  },
+  {
+    "po_no": "PO-HLD-2026-0035",
+    "brand": "Veloce Nutrition",
+    "supplier": "Kalinga Logistics & Crates",
+    "supplier_gstin": "21AABCK5508N1Z3",
+    "buyer_gstin": "07AAACA5566D1Z3",
+    "lines": [
+      {
+        "sku": "SKU-TRV-502",
+        "description": "Jaggery Powder Kraft Bag 5kg",
+        "pack_size": 1,
+        "qty": "99",
+        "unit": "pcs",
+        "unit_price": "340.00",
+        "gst_rate": "5",
+        "line_total": "33660.00"
+      },
+      {
+        "sku": "SKU-ZST-602",
+        "description": "Corrugated 24-Can Master Carton",
+        "pack_size": 1,
+        "qty": "42",
+        "unit": "pcs",
+        "unit_price": "36.00",
+        "gst_rate": "18",
+        "line_total": "1512.00"
+      }
+    ],
+    "agreed_freight": "750.00",
+    "delivery_window_end": "2026-09-29"
+  },
+  {
+    "po_no": "PO-HLD-2026-0036",
+    "brand": "Kaveri Botanics",
+    "supplier": "Aravalli Paper Mills",
+    "supplier_gstin": "08AABCA8841E1Z6",
+    "buyer_gstin": "27AAACA1122B1Z1",
+    "lines": [
+      {
+        "sku": "SKU-KVR-201",
+        "description": "Cold Pressed Neem Oil 500ml Bottle",
+        "pack_size": 1,
+        "qty": "145",
+        "unit": "pcs",
+        "unit_price": "195.00",
+        "gst_rate": "18",
+        "line_total": "28275.00"
+      }
+    ],
+    "agreed_freight": "0.00",
+    "delivery_window_end": "2026-11-15"
+  },
+  {
+    "po_no": "PO-HLD-2026-0037",
+    "brand": "Nakshatra Homeware",
+    "supplier": "Cauvery Textile Weavers",
+    "supplier_gstin": "33AABCC1975H1Z0",
+    "buyer_gstin": "29AAACA3344C1Z2",
+    "lines": [
+      {
+        "sku": "SKU-PRN-701",
+        "description": "Herbal Handwash Refill Pouch 750ml",
+        "pack_size": 1,
+        "qty": "61",
+        "unit": "pcs",
+        "unit_price": "115.00",
+        "gst_rate": "18",
+        "line_total": "7015.00"
+      },
+      {
+        "sku": "SKU-VLC-102",
+        "description": "Electrolyte Sachet Box 30ct",
+        "pack_size": 1,
+        "qty": "74",
+        "unit": "pcs",
+        "unit_price": "240.00",
+        "gst_rate": "12",
+        "line_total": "17760.00"
+      }
+    ],
+    "agreed_freight": "250.00",
+    "delivery_window_end": "2026-12-01"
+  },
+  {
+    "po_no": "PO-HLD-2026-0038",
+    "brand": "Solstice Apparel",
+    "supplier": "Sahyadri Cold Chain Supplies",
+    "supplier_gstin": "27AABCS6410F1Z2",
+    "buyer_gstin": "29AAACA3344C1Z2",
+    "lines": [
+      {
+        "sku": "SKU-VLC-102",
+        "description": "Electrolyte Sachet Box 30ct",
+        "pack_size": 1,
+        "qty": "58",
+        "unit": "pcs",
+        "unit_price": "240.00",
+        "gst_rate": "12",
+        "line_total": "13920.00"
+      }
+    ],
+    "agreed_freight": "250.00",
+    "delivery_window_end": "2026-11-24"
+  },
+  {
+    "po_no": "PO-HLD-2026-0039",
+    "brand": "Taruver Agro",
+    "supplier": "Brahmaputra Tea & Herbs",
+    "supplier_gstin": "18AABCB4109J1Z5",
+    "buyer_gstin": "29AAACA3344C1Z2",
+    "lines": [
+      {
+        "sku": "SKU-TRV-501",
+        "description": "Organic Turmeric Finger Grade A 1kg",
+        "pack_size": 1,
+        "qty": "33",
+        "unit": "pcs",
+        "unit_price": "260.00",
+        "gst_rate": "5",
+        "line_total": "8580.00"
+      }
+    ],
+    "agreed_freight": "0.00",
+    "delivery_window_end": "2026-10-01"
+  },
+  {
+    "po_no": "PO-HLD-2026-0040",
+    "brand": "Zestora Beverages",
+    "supplier": "Shree Ganesh Packaging Pvt Ltd",
+    "supplier_gstin": "27AABCS1429B1Z5",
+    "buyer_gstin": "33AAACA7788E1Z4",
+    "lines": [
+      {
+        "sku": "SKU-PRN-701",
+        "description": "Herbal Handwash Refill Pouch 750ml",
+        "pack_size": 1,
+        "qty": "106",
+        "unit": "pcs",
+        "unit_price": "115.00",
+        "gst_rate": "18",
+        "line_total": "12190.00"
+      }
+    ],
+    "agreed_freight": "250.00",
+    "delivery_window_end": "2026-09-29"
+  },
+  {
+    "po_no": "PO-HLD-2026-0041",
+    "brand": "PranaCare Labs",
+    "supplier": "Deccan Polyplast LLP",
+    "supplier_gstin": "29AABCD4812K1Z9",
+    "buyer_gstin": "27AAACA1122B1Z1",
+    "lines": [
+      {
+        "sku": "SKU-SLS-402",
+        "description": "Recycled Poly Mailer 12x16in",
+        "pack_size": 1,
+        "qty": "23",
+        "unit": "pcs",
+        "unit_price": "12.50",
+        "gst_rate": "18",
+        "line_total": "287.50"
+      },
+      {
+        "sku": "SKU-VLC-101",
+        "description": "Whey Isolate Standup Pouch 1kg",
+        "pack_size": 1,
+        "qty": "130",
+        "unit": "pcs",
+        "unit_price": "850.00",
+        "gst_rate": "18",
+        "line_total": "110500.00"
+      }
+    ],
+    "agreed_freight": "750.00",
+    "delivery_window_end": "2026-10-08"
+  },
+  {
+    "po_no": "PO-HLD-2026-0042",
+    "brand": "Aurelia Crafts",
+    "supplier": "Narmada Botanicals & Extracts",
+    "supplier_gstin": "24AABCN7731M1Z2",
+    "buyer_gstin": "07AAACA5566D1Z3",
+    "lines": [
+      {
+        "sku": "SKU-VLC-102",
+        "description": "Electrolyte Sachet Box 30ct",
+        "pack_size": 1,
+        "qty": "102",
+        "unit": "pcs",
+        "unit_price": "240.00",
+        "gst_rate": "12",
+        "line_total": "24480.00"
+      },
+      {
+        "sku": "SKU-SLS-402",
+        "description": "Recycled Poly Mailer 12x16in",
+        "pack_size": 1,
+        "qty": "20",
+        "unit": "pcs",
+        "unit_price": "12.50",
+        "gst_rate": "18",
+        "line_total": "250.00"
+      }
+    ],
+    "agreed_freight": "0.00",
+    "delivery_window_end": "2026-10-28"
+  },
+  {
+    "po_no": "PO-HLD-2026-0043",
+    "brand": "Veloce Nutrition",
+    "supplier": "Vindhya Corrugators Pvt Ltd",
+    "supplier_gstin": "27AABCV9014R1Z8",
+    "buyer_gstin": "33AAACA7788E1Z4",
+    "lines": [
+      {
+        "sku": "SKU-VLC-101",
+        "description": "Whey Isolate Standup Pouch 1kg",
+        "pack_size": 1,
+        "qty": "360",
+        "unit": "pcs",
+        "unit_price": "850.00",
+        "gst_rate": "18",
+        "line_total": "306000.00"
+      }
+    ],
+    "agreed_freight": "0.00",
+    "delivery_window_end": "2026-10-31"
+  },
+  {
+    "po_no": "PO-HLD-2026-0044",
+    "brand": "Kaveri Botanics",
+    "supplier": "Saraswati Precision Fasteners",
+    "supplier_gstin": "07AABCS3320P1Z1",
+    "buyer_gstin": "07AAACA5566D1Z3",
+    "lines": [
+      {
+        "sku": "SKU-SLS-402",
+        "description": "Recycled Poly Mailer 12x16in",
+        "pack_size": 1,
+        "qty": "27",
+        "unit": "pcs",
+        "unit_price": "12.50",
+        "gst_rate": "18",
+        "line_total": "337.50"
+      }
+    ],
+    "agreed_freight": "1200.00",
+    "delivery_window_end": "2026-09-28"
+  },
+  {
+    "po_no": "PO-HLD-2026-0045",
+    "brand": "Nakshatra Homeware",
+    "supplier": "Malabar Spice & Oil Co",
+    "supplier_gstin": "32AABCM6182L1Z4",
+    "buyer_gstin": "07AAACA5566D1Z3",
+    "lines": [
+      {
+        "sku": "SKU-PRN-701",
+        "description": "Herbal Handwash Refill Pouch 750ml",
+        "pack_size": 1,
+        "qty": "37",
+        "unit": "pcs",
+        "unit_price": "115.00",
+        "gst_rate": "18",
+        "line_total": "4255.00"
+      }
+    ],
+    "agreed_freight": "450.00",
+    "delivery_window_end": "2026-11-28"
+  },
+  {
+    "po_no": "PO-HLD-2026-0046",
+    "brand": "Solstice Apparel",
+    "supplier": "Indus Valley Glassworks",
+    "supplier_gstin": "06AABCI2294D1Z7",
+    "buyer_gstin": "07AAACA5566D1Z3",
+    "lines": [
+      {
+        "sku": "SKU-KVR-202",
+        "description": "Ashwagandha Root Powder Tin 250g",
+        "pack_size": 1,
+        "qty": "1000",
+        "unit": "pcs",
+        "unit_price": "310.00",
+        "gst_rate": "12",
+        "line_total": "310000.00"
+      }
+    ],
+    "agreed_freight": "250.00",
+    "delivery_window_end": "2026-10-01"
+  },
+  {
+    "po_no": "PO-HLD-2026-0047",
+    "brand": "Taruver Agro",
+    "supplier": "Kalinga Logistics & Crates",
+    "supplier_gstin": "21AABCK5508N1Z3",
+    "buyer_gstin": "27AAACA1122B1Z1",
+    "lines": [
+      {
+        "sku": "SKU-SLS-402",
+        "description": "Recycled Poly Mailer 12x16in",
+        "pack_size": 1,
+        "qty": "78",
+        "unit": "pcs",
+        "unit_price": "12.50",
+        "gst_rate": "18",
+        "line_total": "975.00"
+      }
+    ],
+    "agreed_freight": "250.00",
+    "delivery_window_end": "2026-10-11"
+  },
+  {
+    "po_no": "PO-HLD-2026-0048",
+    "brand": "Zestora Beverages",
+    "supplier": "Aravalli Paper Mills",
+    "supplier_gstin": "08AABCA8841E1Z6",
+    "buyer_gstin": "07AAACA5566D1Z3",
+    "lines": [
+      {
+        "sku": "SKU-KVR-201",
+        "description": "Cold Pressed Neem Oil 500ml Bottle",
+        "pack_size": 1,
+        "qty": "68",
+        "unit": "pcs",
+        "unit_price": "195.00",
+        "gst_rate": "18",
+        "line_total": "13260.00"
+      }
+    ],
+    "agreed_freight": "250.00",
+    "delivery_window_end": "2026-10-25"
+  },
+  {
+    "po_no": "PO-HLD-2026-0049",
+    "brand": "PranaCare Labs",
+    "supplier": "Cauvery Textile Weavers",
+    "supplier_gstin": "33AABCC1975H1Z0",
+    "buyer_gstin": "29AAACA3344C1Z2",
+    "lines": [
+      {
+        "sku": "SKU-SLS-401",
+        "description": "Combed Cotton Crew Tee Blank",
+        "pack_size": 1,
+        "qty": "91",
+        "unit": "pcs",
+        "unit_price": "185.00",
+        "gst_rate": "5",
+        "line_total": "16835.00"
+      },
+      {
+        "sku": "SKU-VLC-101",
+        "description": "Whey Isolate Standup Pouch 1kg",
+        "pack_size": 1,
+        "qty": "121",
+        "unit": "pcs",
+        "unit_price": "850.00",
+        "gst_rate": "18",
+        "line_total": "102850.00"
+      }
+    ],
+    "agreed_freight": "750.00",
+    "delivery_window_end": "2026-11-01"
+  },
+  {
+    "po_no": "PO-HLD-2026-0050",
+    "brand": "Aurelia Crafts",
+    "supplier": "Sahyadri Cold Chain Supplies",
+    "supplier_gstin": "27AABCS6410F1Z2",
+    "buyer_gstin": "07AAACA5566D1Z3",
+    "lines": [
+      {
+        "sku": "SKU-NKS-301",
+        "description": "Borosilicate Storage Jar 1200ml",
+        "pack_size": 1,
+        "qty": "74",
+        "unit": "pcs",
+        "unit_price": "145.00",
+        "gst_rate": "18",
+        "line_total": "10730.00"
+      }
+    ],
+    "agreed_freight": "450.00",
+    "delivery_window_end": "2026-11-18"
+  },
+  {
+    "po_no": "PO-HLD-2026-0051",
+    "brand": "Veloce Nutrition",
+    "supplier": "Brahmaputra Tea & Herbs",
+    "supplier_gstin": "18AABCB4109J1Z5",
+    "buyer_gstin": "07AAACA5566D1Z3",
+    "lines": [
+      {
+        "sku": "SKU-KVR-201",
+        "description": "Cold Pressed Neem Oil 500ml Bottle",
+        "pack_size": 1,
+        "qty": "114",
+        "unit": "pcs",
+        "unit_price": "195.00",
+        "gst_rate": "18",
+        "line_total": "22230.00"
+      },
+      {
+        "sku": "SKU-ZST-601",
+        "description": "Sparkling Ginger Kombucha 330ml Can",
+        "pack_size": 1,
+        "qty": "100",
+        "unit": "pcs",
+        "unit_price": "48.00",
+        "gst_rate": "12",
+        "line_total": "4800.00"
+      }
+    ],
+    "agreed_freight": "0.00",
+    "delivery_window_end": "2026-11-08"
+  },
+  {
+    "po_no": "PO-HLD-2026-0052",
+    "brand": "Kaveri Botanics",
+    "supplier": "Shree Ganesh Packaging Pvt Ltd",
+    "supplier_gstin": "27AABCS1429B1Z5",
+    "buyer_gstin": "07AAACA5566D1Z3",
+    "lines": [
+      {
+        "sku": "SKU-AUR-801",
+        "description": "Handwoven Jute Gift Hamper Basket",
+        "pack_size": 1,
+        "qty": "25",
+        "unit": "pcs",
+        "unit_price": "165.00",
+        "gst_rate": "12",
+        "line_total": "4125.00"
+      }
+    ],
+    "agreed_freight": "1200.00",
+    "delivery_window_end": "2026-11-21"
+  },
+  {
+    "po_no": "PO-HLD-2026-0053",
+    "brand": "Nakshatra Homeware",
+    "supplier": "Deccan Polyplast LLP",
+    "supplier_gstin": "29AABCD4812K1Z9",
+    "buyer_gstin": "29AAACA3344C1Z2",
+    "lines": [
+      {
+        "sku": "SKU-KVR-201",
+        "description": "Cold Pressed Neem Oil 500ml Bottle",
+        "pack_size": 1,
+        "qty": "39",
+        "unit": "pcs",
+        "unit_price": "195.00",
+        "gst_rate": "18",
+        "line_total": "7605.00"
+      }
+    ],
+    "agreed_freight": "250.00",
+    "delivery_window_end": "2026-10-11"
+  },
+  {
+    "po_no": "PO-HLD-2026-0054",
+    "brand": "Solstice Apparel",
+    "supplier": "Narmada Botanicals & Extracts",
+    "supplier_gstin": "24AABCN7731M1Z2",
+    "buyer_gstin": "07AAACA5566D1Z3",
+    "lines": [
+      {
+        "sku": "SKU-TRV-502",
+        "description": "Jaggery Powder Kraft Bag 5kg",
+        "pack_size": 1,
+        "qty": "28",
+        "unit": "pcs",
+        "unit_price": "340.00",
+        "gst_rate": "5",
+        "line_total": "9520.00"
+      },
+      {
+        "sku": "SKU-NKS-301",
+        "description": "Borosilicate Storage Jar 1200ml",
+        "pack_size": 1,
+        "qty": "131",
+        "unit": "pcs",
+        "unit_price": "145.00",
+        "gst_rate": "18",
+        "line_total": "18995.00"
+      }
+    ],
+    "agreed_freight": "450.00",
+    "delivery_window_end": "2026-10-31"
+  },
+  {
+    "po_no": "PO-HLD-2026-0055",
+    "brand": "Taruver Agro",
+    "supplier": "Vindhya Corrugators Pvt Ltd",
+    "supplier_gstin": "27AABCV9014R1Z8",
+    "buyer_gstin": "07AAACA5566D1Z3",
+    "lines": [
+      {
+        "sku": "SKU-SLS-402",
+        "description": "Recycled Poly Mailer 12x16in",
+        "pack_size": 1,
+        "qty": "93",
+        "unit": "pcs",
+        "unit_price": "12.50",
+        "gst_rate": "18",
+        "line_total": "1162.50"
+      }
+    ],
+    "agreed_freight": "750.00",
+    "delivery_window_end": "2026-10-31"
+  },
+  {
+    "po_no": "PO-HLD-2026-0056",
+    "brand": "Zestora Beverages",
+    "supplier": "Saraswati Precision Fasteners",
+    "supplier_gstin": "07AABCS3320P1Z1",
+    "buyer_gstin": "07AAACA5566D1Z3",
+    "lines": [
+      {
+        "sku": "SKU-NKS-302",
+        "description": "Bamboo Lid Glass Canister Set",
+        "pack_size": 1,
+        "qty": "25",
+        "unit": "pcs",
+        "unit_price": "420.00",
+        "gst_rate": "18",
+        "line_total": "10500.00"
+      },
+      {
+        "sku": "SKU-NKS-301",
+        "description": "Borosilicate Storage Jar 1200ml",
+        "pack_size": 1,
+        "qty": "117",
+        "unit": "pcs",
+        "unit_price": "145.00",
+        "gst_rate": "18",
+        "line_total": "16965.00"
+      }
+    ],
+    "agreed_freight": "250.00",
+    "delivery_window_end": "2026-11-03"
+  },
+  {
+    "po_no": "PO-HLD-2026-0057",
+    "brand": "PranaCare Labs",
+    "supplier": "Malabar Spice & Oil Co",
+    "supplier_gstin": "32AABCM6182L1Z4",
+    "buyer_gstin": "27AAACA1122B1Z1",
+    "lines": [
+      {
+        "sku": "SKU-KVR-201",
+        "description": "Cold Pressed Neem Oil 500ml Bottle",
+        "pack_size": 1,
+        "qty": "35",
+        "unit": "pcs",
+        "unit_price": "195.00",
+        "gst_rate": "18",
+        "line_total": "6825.00"
+      },
+      {
+        "sku": "SKU-TRV-501",
+        "description": "Organic Turmeric Finger Grade A 1kg",
+        "pack_size": 1,
+        "qty": "65",
+        "unit": "pcs",
+        "unit_price": "260.00",
+        "gst_rate": "5",
+        "line_total": "16900.00"
+      }
+    ],
+    "agreed_freight": "0.00",
+    "delivery_window_end": "2026-11-29"
+  },
+  {
+    "po_no": "PO-HLD-2026-0058",
+    "brand": "Aurelia Crafts",
+    "supplier": "Indus Valley Glassworks",
+    "supplier_gstin": "06AABCI2294D1Z7",
+    "buyer_gstin": "07AAACA5566D1Z3",
+    "lines": [
+      {
+        "sku": "SKU-SLS-401",
+        "description": "Combed Cotton Crew Tee Blank",
+        "pack_size": 1,
+        "qty": "102",
+        "unit": "pcs",
+        "unit_price": "185.00",
+        "gst_rate": "5",
+        "line_total": "18870.00"
+      },
+      {
+        "sku": "SKU-SLS-402",
+        "description": "Recycled Poly Mailer 12x16in",
+        "pack_size": 1,
+        "qty": "23",
+        "unit": "pcs",
+        "unit_price": "12.50",
+        "gst_rate": "18",
+        "line_total": "287.50"
+      }
+    ],
+    "agreed_freight": "0.00",
+    "delivery_window_end": "2026-10-06"
+  },
+  {
+    "po_no": "PO-HLD-2026-0059",
+    "brand": "Veloce Nutrition",
+    "supplier": "Kalinga Logistics & Crates",
+    "supplier_gstin": "21AABCK5508N1Z3",
+    "buyer_gstin": "07AAACA5566D1Z3",
+    "lines": [
+      {
+        "sku": "SKU-KVR-201",
+        "description": "Cold Pressed Neem Oil 500ml Bottle",
+        "pack_size": 1,
+        "qty": "121",
+        "unit": "pcs",
+        "unit_price": "195.00",
+        "gst_rate": "18",
+        "line_total": "23595.00"
+      }
+    ],
+    "agreed_freight": "750.00",
+    "delivery_window_end": "2026-10-09"
+  },
+  {
+    "po_no": "PO-HLD-2026-0060",
+    "brand": "Kaveri Botanics",
+    "supplier": "Aravalli Paper Mills",
+    "supplier_gstin": "08AABCA8841E1Z6",
+    "buyer_gstin": "33AAACA7788E1Z4",
+    "lines": [
+      {
+        "sku": "SKU-NKS-301",
+        "description": "Borosilicate Storage Jar 1200ml",
+        "pack_size": 1,
+        "qty": "102",
+        "unit": "pcs",
+        "unit_price": "145.00",
+        "gst_rate": "18",
+        "line_total": "14790.00"
+      }
+    ],
+    "agreed_freight": "250.00",
+    "delivery_window_end": "2026-11-23"
+  },
+  {
+    "po_no": "PO-HLD-2026-0061",
+    "brand": "Nakshatra Homeware",
+    "supplier": "Cauvery Textile Weavers",
+    "supplier_gstin": "33AABCC1975H1Z0",
+    "buyer_gstin": "29AAACA3344C1Z2",
+    "lines": [
+      {
+        "sku": "SKU-SLS-402",
+        "description": "Recycled Poly Mailer 12x16in",
+        "pack_size": 1,
+        "qty": "56",
+        "unit": "pcs",
+        "unit_price": "12.50",
+        "gst_rate": "18",
+        "line_total": "700.00"
+      }
+    ],
+    "agreed_freight": "750.00",
+    "delivery_window_end": "2026-12-04"
+  },
+  {
+    "po_no": "PO-HLD-2026-0062",
+    "brand": "Solstice Apparel",
+    "supplier": "Sahyadri Cold Chain Supplies",
+    "supplier_gstin": "27AABCS6410F1Z2",
+    "buyer_gstin": "27AAACA1122B1Z1",
+    "lines": [
+      {
+        "sku": "SKU-KVR-201",
+        "description": "Cold Pressed Neem Oil 500ml Bottle",
+        "pack_size": 1,
+        "qty": "117",
+        "unit": "pcs",
+        "unit_price": "195.00",
+        "gst_rate": "18",
+        "line_total": "22815.00"
+      },
+      {
+        "sku": "SKU-ZST-601",
+        "description": "Sparkling Ginger Kombucha 330ml Can",
+        "pack_size": 1,
+        "qty": "56",
+        "unit": "pcs",
+        "unit_price": "48.00",
+        "gst_rate": "12",
+        "line_total": "2688.00"
+      }
+    ],
+    "agreed_freight": "250.00",
+    "delivery_window_end": "2026-10-31"
+  },
+  {
+    "po_no": "PO-HLD-2026-0063",
+    "brand": "Taruver Agro",
+    "supplier": "Brahmaputra Tea & Herbs",
+    "supplier_gstin": "18AABCB4109J1Z5",
+    "buyer_gstin": "33AAACA7788E1Z4",
+    "lines": [
+      {
+        "sku": "SKU-VLC-102",
+        "description": "Electrolyte Sachet Box 30ct",
+        "pack_size": 1,
+        "qty": "69",
+        "unit": "pcs",
+        "unit_price": "240.00",
+        "gst_rate": "12",
+        "line_total": "16560.00"
+      }
+    ],
+    "agreed_freight": "450.00",
+    "delivery_window_end": "2026-11-06"
+  },
+  {
+    "po_no": "PO-HLD-2026-0064",
+    "brand": "Zestora Beverages",
+    "supplier": "Shree Ganesh Packaging Pvt Ltd",
+    "supplier_gstin": "27AABCS1429B1Z5",
+    "buyer_gstin": "33AAACA7788E1Z4",
+    "lines": [
+      {
+        "sku": "SKU-ZST-602",
+        "description": "Corrugated 24-Can Master Carton",
+        "pack_size": 1,
+        "qty": "126",
+        "unit": "pcs",
+        "unit_price": "36.00",
+        "gst_rate": "18",
+        "line_total": "4536.00"
+      }
+    ],
+    "agreed_freight": "450.00",
+    "delivery_window_end": "2026-10-21"
+  },
+  {
+    "po_no": "PO-HLD-2026-0065",
+    "brand": "PranaCare Labs",
+    "supplier": "Deccan Polyplast LLP",
+    "supplier_gstin": "29AABCD4812K1Z9",
+    "buyer_gstin": "07AAACA5566D1Z3",
+    "lines": [
+      {
+        "sku": "SKU-VLC-101",
+        "description": "Whey Isolate Standup Pouch 1kg",
+        "pack_size": 1,
+        "qty": "77",
+        "unit": "pcs",
+        "unit_price": "850.00",
+        "gst_rate": "18",
+        "line_total": "65450.00"
+      },
+      {
+        "sku": "SKU-SLS-402",
+        "description": "Recycled Poly Mailer 12x16in",
+        "pack_size": 1,
+        "qty": "121",
+        "unit": "pcs",
+        "unit_price": "12.50",
+        "gst_rate": "18",
+        "line_total": "1512.50"
+      }
+    ],
+    "agreed_freight": "750.00",
+    "delivery_window_end": "2026-11-08"
+  },
+  {
+    "po_no": "PO-HLD-2026-0066",
+    "brand": "Aurelia Crafts",
+    "supplier": "Narmada Botanicals & Extracts",
+    "supplier_gstin": "24AABCN7731M1Z2",
+    "buyer_gstin": "27AAACA1122B1Z1",
+    "lines": [
+      {
+        "sku": "SKU-PRN-702",
+        "description": "HDPE Flip-Top Dispensing Cap 28mm",
+        "pack_size": 1,
+        "qty": "34",
+        "unit": "pcs",
+        "unit_price": "6.50",
+        "gst_rate": "18",
+        "line_total": "221.00"
+      }
+    ],
+    "agreed_freight": "750.00",
+    "delivery_window_end": "2026-11-17"
+  },
+  {
+    "po_no": "PO-HLD-2026-0067",
+    "brand": "Veloce Nutrition",
+    "supplier": "Vindhya Corrugators Pvt Ltd",
+    "supplier_gstin": "27AABCV9014R1Z8",
+    "buyer_gstin": "29AAACA3344C1Z2",
+    "lines": [
+      {
+        "sku": "SKU-SLS-401",
+        "description": "Combed Cotton Crew Tee Blank",
+        "pack_size": 1,
+        "qty": "33",
+        "unit": "pcs",
+        "unit_price": "185.00",
+        "gst_rate": "5",
+        "line_total": "6105.00"
+      },
+      {
+        "sku": "SKU-VLC-101",
+        "description": "Whey Isolate Standup Pouch 1kg",
+        "pack_size": 1,
+        "qty": "63",
+        "unit": "pcs",
+        "unit_price": "850.00",
+        "gst_rate": "18",
+        "line_total": "53550.00"
+      }
+    ],
+    "agreed_freight": "750.00",
+    "delivery_window_end": "2026-10-22"
+  },
+  {
+    "po_no": "PO-HLD-2026-0068",
+    "brand": "Kaveri Botanics",
+    "supplier": "Saraswati Precision Fasteners",
+    "supplier_gstin": "07AABCS3320P1Z1",
+    "buyer_gstin": "07AAACA5566D1Z3",
+    "lines": [
+      {
+        "sku": "SKU-AUR-801",
+        "description": "Handwoven Jute Gift Hamper Basket",
+        "pack_size": 1,
+        "qty": "240",
+        "unit": "pcs",
+        "unit_price": "165.00",
+        "gst_rate": "12",
+        "line_total": "39600.00"
+      }
+    ],
+    "agreed_freight": "0.00",
+    "delivery_window_end": "2026-10-24"
+  },
+  {
+    "po_no": "PO-HLD-2026-0069",
+    "brand": "Nakshatra Homeware",
+    "supplier": "Malabar Spice & Oil Co",
+    "supplier_gstin": "32AABCM6182L1Z4",
+    "buyer_gstin": "27AAACA1122B1Z1",
+    "lines": [
+      {
+        "sku": "SKU-SLS-401",
+        "description": "Combed Cotton Crew Tee Blank",
+        "pack_size": 1,
+        "qty": "109",
+        "unit": "pcs",
+        "unit_price": "185.00",
+        "gst_rate": "5",
+        "line_total": "20165.00"
+      }
+    ],
+    "agreed_freight": "0.00",
+    "delivery_window_end": "2026-10-13"
+  },
+  {
+    "po_no": "PO-HLD-2026-0070",
+    "brand": "Solstice Apparel",
+    "supplier": "Indus Valley Glassworks",
+    "supplier_gstin": "06AABCI2294D1Z7",
+    "buyer_gstin": "29AAACA3344C1Z2",
+    "lines": [
+      {
+        "sku": "SKU-PRN-701",
+        "description": "Herbal Handwash Refill Pouch 750ml",
+        "pack_size": 1,
+        "qty": "42",
+        "unit": "pcs",
+        "unit_price": "115.00",
+        "gst_rate": "18",
+        "line_total": "4830.00"
+      },
+      {
+        "sku": "SKU-PRN-702",
+        "description": "HDPE Flip-Top Dispensing Cap 28mm",
+        "pack_size": 1,
+        "qty": "124",
+        "unit": "pcs",
+        "unit_price": "6.50",
+        "gst_rate": "18",
+        "line_total": "806.00"
+      }
+    ],
+    "agreed_freight": "250.00",
+    "delivery_window_end": "2026-10-01"
+  },
+  {
+    "po_no": "PO-HLD-2026-0071",
+    "brand": "Taruver Agro",
+    "supplier": "Kalinga Logistics & Crates",
+    "supplier_gstin": "21AABCK5508N1Z3",
+    "buyer_gstin": "33AAACA7788E1Z4",
+    "lines": [
+      {
+        "sku": "SKU-KVR-202",
+        "description": "Ashwagandha Root Powder Tin 250g",
+        "pack_size": 1,
+        "qty": "107",
+        "unit": "pcs",
+        "unit_price": "310.00",
+        "gst_rate": "12",
+        "line_total": "33170.00"
+      },
+      {
+        "sku": "SKU-PRN-702",
+        "description": "HDPE Flip-Top Dispensing Cap 28mm",
+        "pack_size": 1,
+        "qty": "49",
+        "unit": "pcs",
+        "unit_price": "6.50",
+        "gst_rate": "18",
+        "line_total": "318.50"
+      }
+    ],
+    "agreed_freight": "450.00",
+    "delivery_window_end": "2026-10-30"
+  },
+  {
+    "po_no": "PO-HLD-2026-0072",
+    "brand": "Zestora Beverages",
+    "supplier": "Aravalli Paper Mills",
+    "supplier_gstin": "08AABCA8841E1Z6",
+    "buyer_gstin": "27AAACA1122B1Z1",
+    "lines": [
+      {
+        "sku": "SKU-KVR-201",
+        "description": "Cold Pressed Neem Oil 500ml Bottle",
+        "pack_size": 1,
+        "qty": "101",
+        "unit": "pcs",
+        "unit_price": "195.00",
+        "gst_rate": "18",
+        "line_total": "19695.00"
+      }
+    ],
+    "agreed_freight": "250.00",
+    "delivery_window_end": "2026-12-01"
+  },
+  {
+    "po_no": "PO-HLD-2026-0073",
+    "brand": "PranaCare Labs",
+    "supplier": "Cauvery Textile Weavers",
+    "supplier_gstin": "33AABCC1975H1Z0",
+    "buyer_gstin": "29AAACA3344C1Z2",
+    "lines": [
+      {
+        "sku": "SKU-VLC-101",
+        "description": "Whey Isolate Standup Pouch 1kg",
+        "pack_size": 1,
+        "qty": "74",
+        "unit": "pcs",
+        "unit_price": "850.00",
+        "gst_rate": "18",
+        "line_total": "62900.00"
+      },
+      {
+        "sku": "SKU-SLS-402",
+        "description": "Recycled Poly Mailer 12x16in",
+        "pack_size": 1,
+        "qty": "111",
+        "unit": "pcs",
+        "unit_price": "12.50",
+        "gst_rate": "18",
+        "line_total": "1387.50"
+      }
+    ],
+    "agreed_freight": "250.00",
+    "delivery_window_end": "2026-11-13"
+  },
+  {
+    "po_no": "PO-HLD-2026-0074",
+    "brand": "Aurelia Crafts",
+    "supplier": "Sahyadri Cold Chain Supplies",
+    "supplier_gstin": "27AABCS6410F1Z2",
+    "buyer_gstin": "27AAACA1122B1Z1",
+    "lines": [
+      {
+        "sku": "SKU-SLS-402",
+        "description": "Recycled Poly Mailer 12x16in",
+        "pack_size": 1,
+        "qty": "84",
+        "unit": "pcs",
+        "unit_price": "12.50",
+        "gst_rate": "18",
+        "line_total": "1050.00"
+      }
+    ],
+    "agreed_freight": "450.00",
+    "delivery_window_end": "2026-10-05"
+  },
+  {
+    "po_no": "PO-HLD-2026-0075",
+    "brand": "Veloce Nutrition",
+    "supplier": "Brahmaputra Tea & Herbs",
+    "supplier_gstin": "18AABCB4109J1Z5",
+    "buyer_gstin": "33AAACA7788E1Z4",
+    "lines": [
+      {
+        "sku": "SKU-PRN-701",
+        "description": "Herbal Handwash Refill Pouch 750ml",
+        "pack_size": 1,
+        "qty": "134",
+        "unit": "pcs",
+        "unit_price": "115.00",
+        "gst_rate": "18",
+        "line_total": "15410.00"
+      },
+      {
+        "sku": "SKU-TRV-501",
+        "description": "Organic Turmeric Finger Grade A 1kg",
+        "pack_size": 1,
+        "qty": "143",
+        "unit": "pcs",
+        "unit_price": "260.00",
+        "gst_rate": "5",
+        "line_total": "37180.00"
+      }
+    ],
+    "agreed_freight": "450.00",
+    "delivery_window_end": "2026-09-29"
+  },
+  {
+    "po_no": "PO-HLD-2026-0076",
+    "brand": "Kaveri Botanics",
+    "supplier": "Shree Ganesh Packaging Pvt Ltd",
+    "supplier_gstin": "27AABCS1429B1Z5",
+    "buyer_gstin": "29AAACA3344C1Z2",
+    "lines": [
+      {
+        "sku": "SKU-VLC-102",
+        "description": "Electrolyte Sachet Box 30ct",
+        "pack_size": 1,
+        "qty": "89",
+        "unit": "pcs",
+        "unit_price": "240.00",
+        "gst_rate": "12",
+        "line_total": "21360.00"
+      }
+    ],
+    "agreed_freight": "250.00",
+    "delivery_window_end": "2026-10-11"
+  },
+  {
+    "po_no": "PO-HLD-2026-0077",
+    "brand": "Nakshatra Homeware",
+    "supplier": "Deccan Polyplast LLP",
+    "supplier_gstin": "29AABCD4812K1Z9",
+    "buyer_gstin": "29AAACA3344C1Z2",
+    "lines": [
+      {
+        "sku": "SKU-AUR-801",
+        "description": "Handwoven Jute Gift Hamper Basket",
+        "pack_size": 1,
+        "qty": "33",
+        "unit": "pcs",
+        "unit_price": "165.00",
+        "gst_rate": "12",
+        "line_total": "5445.00"
+      },
+      {
+        "sku": "SKU-TRV-502",
+        "description": "Jaggery Powder Kraft Bag 5kg",
+        "pack_size": 1,
+        "qty": "25",
+        "unit": "pcs",
+        "unit_price": "340.00",
+        "gst_rate": "5",
+        "line_total": "8500.00"
+      }
+    ],
+    "agreed_freight": "0.00",
+    "delivery_window_end": "2026-11-15"
+  },
+  {
+    "po_no": "PO-HLD-2026-0078",
+    "brand": "Solstice Apparel",
+    "supplier": "Narmada Botanicals & Extracts",
+    "supplier_gstin": "24AABCN7731M1Z2",
+    "buyer_gstin": "29AAACA3344C1Z2",
+    "lines": [
+      {
+        "sku": "SKU-ZST-602",
+        "description": "Corrugated 24-Can Master Carton",
+        "pack_size": 1,
+        "qty": "1000",
+        "unit": "pcs",
+        "unit_price": "36.00",
+        "gst_rate": "18",
+        "line_total": "36000.00"
+      }
+    ],
+    "agreed_freight": "450.00",
+    "delivery_window_end": "2026-10-06"
+  },
+  {
+    "po_no": "PO-HLD-2026-0079",
+    "brand": "Taruver Agro",
+    "supplier": "Vindhya Corrugators Pvt Ltd",
+    "supplier_gstin": "27AABCV9014R1Z8",
+    "buyer_gstin": "27AAACA1122B1Z1",
+    "lines": [
+      {
+        "sku": "SKU-ZST-601",
+        "description": "Sparkling Ginger Kombucha 330ml Can",
+        "pack_size": 1,
+        "qty": "54",
+        "unit": "pcs",
+        "unit_price": "48.00",
+        "gst_rate": "12",
+        "line_total": "2592.00"
+      },
+      {
+        "sku": "SKU-VLC-101",
+        "description": "Whey Isolate Standup Pouch 1kg",
+        "pack_size": 1,
+        "qty": "112",
+        "unit": "pcs",
+        "unit_price": "850.00",
+        "gst_rate": "18",
+        "line_total": "95200.00"
+      }
+    ],
+    "agreed_freight": "1200.00",
+    "delivery_window_end": "2026-11-04"
+  },
+  {
+    "po_no": "PO-HLD-2026-0080",
+    "brand": "Zestora Beverages",
+    "supplier": "Saraswati Precision Fasteners",
+    "supplier_gstin": "07AABCS3320P1Z1",
+    "buyer_gstin": "33AAACA7788E1Z4",
+    "lines": [
+      {
+        "sku": "SKU-PRN-701",
+        "description": "Herbal Handwash Refill Pouch 750ml",
+        "pack_size": 1,
+        "qty": "142",
+        "unit": "pcs",
+        "unit_price": "115.00",
+        "gst_rate": "18",
+        "line_total": "16330.00"
+      }
+    ],
+    "agreed_freight": "0.00",
+    "delivery_window_end": "2026-09-22"
+  },
+  {
+    "po_no": "PO-HLD-2026-0081",
+    "brand": "PranaCare Labs",
+    "supplier": "Malabar Spice & Oil Co",
+    "supplier_gstin": "32AABCM6182L1Z4",
+    "buyer_gstin": "27AAACA1122B1Z1",
+    "lines": [
+      {
+        "sku": "SKU-AUR-802",
+        "description": "Soy Wax Scented Jar Candle 200g",
+        "pack_size": 1,
+        "qty": "148",
+        "unit": "pcs",
+        "unit_price": "210.00",
+        "gst_rate": "18",
+        "line_total": "31080.00"
+      },
+      {
+        "sku": "SKU-SLS-401",
+        "description": "Combed Cotton Crew Tee Blank",
+        "pack_size": 1,
+        "qty": "98",
+        "unit": "pcs",
+        "unit_price": "185.00",
+        "gst_rate": "5",
+        "line_total": "18130.00"
+      }
+    ],
+    "agreed_freight": "0.00",
+    "delivery_window_end": "2026-11-21"
+  },
+  {
+    "po_no": "PO-HLD-2026-0082",
+    "brand": "Aurelia Crafts",
+    "supplier": "Indus Valley Glassworks",
+    "supplier_gstin": "06AABCI2294D1Z7",
+    "buyer_gstin": "29AAACA3344C1Z2",
+    "lines": [
+      {
+        "sku": "SKU-NKS-301",
+        "description": "Borosilicate Storage Jar 1200ml",
+        "pack_size": 1,
+        "qty": "81",
+        "unit": "pcs",
+        "unit_price": "145.00",
+        "gst_rate": "18",
+        "line_total": "11745.00"
+      },
+      {
+        "sku": "SKU-VLC-102",
+        "description": "Electrolyte Sachet Box 30ct",
+        "pack_size": 1,
+        "qty": "33",
+        "unit": "pcs",
+        "unit_price": "240.00",
+        "gst_rate": "12",
+        "line_total": "7920.00"
+      }
+    ],
+    "agreed_freight": "0.00",
+    "delivery_window_end": "2026-12-04"
+  },
+  {
+    "po_no": "PO-HLD-2026-0083",
+    "brand": "Veloce Nutrition",
+    "supplier": "Kalinga Logistics & Crates",
+    "supplier_gstin": "21AABCK5508N1Z3",
+    "buyer_gstin": "33AAACA7788E1Z4",
+    "lines": [
+      {
+        "sku": "SKU-PRN-702",
+        "description": "HDPE Flip-Top Dispensing Cap 28mm",
+        "pack_size": 1,
+        "qty": "29",
+        "unit": "pcs",
+        "unit_price": "6.50",
+        "gst_rate": "18",
+        "line_total": "188.50"
+      }
+    ],
+    "agreed_freight": "450.00",
+    "delivery_window_end": "2026-11-20"
+  },
+  {
+    "po_no": "PO-HLD-2026-0084",
+    "brand": "Kaveri Botanics",
+    "supplier": "Aravalli Paper Mills",
+    "supplier_gstin": "08AABCA8841E1Z6",
+    "buyer_gstin": "27AAACA1122B1Z1",
+    "lines": [
+      {
+        "sku": "SKU-NKS-301",
+        "description": "Borosilicate Storage Jar 1200ml",
+        "pack_size": 1,
+        "qty": "112",
+        "unit": "pcs",
+        "unit_price": "145.00",
+        "gst_rate": "18",
+        "line_total": "16240.00"
+      }
+    ],
+    "agreed_freight": "450.00",
+    "delivery_window_end": "2026-09-22"
+  },
+  {
+    "po_no": "PO-HLD-2026-0085",
+    "brand": "Nakshatra Homeware",
+    "supplier": "Cauvery Textile Weavers",
+    "supplier_gstin": "33AABCC1975H1Z0",
+    "buyer_gstin": "27AAACA1122B1Z1",
+    "lines": [
+      {
+        "sku": "SKU-VLC-101",
+        "description": "Whey Isolate Standup Pouch 1kg",
+        "pack_size": 1,
+        "qty": "143",
+        "unit": "pcs",
+        "unit_price": "850.00",
+        "gst_rate": "18",
+        "line_total": "121550.00"
+      }
+    ],
+    "agreed_freight": "250.00",
+    "delivery_window_end": "2026-11-20"
+  },
+  {
+    "po_no": "PO-HLD-2026-0086",
+    "brand": "Solstice Apparel",
+    "supplier": "Sahyadri Cold Chain Supplies",
+    "supplier_gstin": "27AABCS6410F1Z2",
+    "buyer_gstin": "27AAACA1122B1Z1",
+    "lines": [
+      {
+        "sku": "SKU-PRN-701",
+        "description": "Herbal Handwash Refill Pouch 750ml",
+        "pack_size": 1,
+        "qty": "39",
+        "unit": "pcs",
+        "unit_price": "115.00",
+        "gst_rate": "18",
+        "line_total": "4485.00"
+      }
+    ],
+    "agreed_freight": "250.00",
+    "delivery_window_end": "2026-11-17"
+  },
+  {
+    "po_no": "PO-HLD-2026-0087",
+    "brand": "Taruver Agro",
+    "supplier": "Brahmaputra Tea & Herbs",
+    "supplier_gstin": "18AABCB4109J1Z5",
+    "buyer_gstin": "29AAACA3344C1Z2",
+    "lines": [
+      {
+        "sku": "SKU-TRV-501",
+        "description": "Organic Turmeric Finger Grade A 1kg",
+        "pack_size": 1,
+        "qty": "120",
+        "unit": "pcs",
+        "unit_price": "260.00",
+        "gst_rate": "5",
+        "line_total": "31200.00"
+      },
+      {
+        "sku": "SKU-AUR-802",
+        "description": "Soy Wax Scented Jar Candle 200g",
+        "pack_size": 1,
+        "qty": "69",
+        "unit": "pcs",
+        "unit_price": "210.00",
+        "gst_rate": "18",
+        "line_total": "14490.00"
+      }
+    ],
+    "agreed_freight": "450.00",
+    "delivery_window_end": "2026-11-09"
+  },
+  {
+    "po_no": "PO-HLD-2026-0088",
+    "brand": "Zestora Beverages",
+    "supplier": "Shree Ganesh Packaging Pvt Ltd",
+    "supplier_gstin": "27AABCS1429B1Z5",
+    "buyer_gstin": "33AAACA7788E1Z4",
+    "lines": [
+      {
+        "sku": "SKU-ZST-601",
+        "description": "Sparkling Ginger Kombucha 330ml Can",
+        "pack_size": 1,
+        "qty": "44",
+        "unit": "pcs",
+        "unit_price": "48.00",
+        "gst_rate": "12",
+        "line_total": "2112.00"
+      },
+      {
+        "sku": "SKU-KVR-202",
+        "description": "Ashwagandha Root Powder Tin 250g",
+        "pack_size": 1,
+        "qty": "83",
+        "unit": "pcs",
+        "unit_price": "310.00",
+        "gst_rate": "12",
+        "line_total": "25730.00"
+      }
+    ],
+    "agreed_freight": "1200.00",
+    "delivery_window_end": "2026-09-29"
+  },
+  {
+    "po_no": "PO-HLD-2026-0089",
+    "brand": "PranaCare Labs",
+    "supplier": "Deccan Polyplast LLP",
+    "supplier_gstin": "29AABCD4812K1Z9",
+    "buyer_gstin": "29AAACA3344C1Z2",
+    "lines": [
+      {
+        "sku": "SKU-PRN-701",
+        "description": "Herbal Handwash Refill Pouch 750ml",
+        "pack_size": 1,
+        "qty": "93",
+        "unit": "pcs",
+        "unit_price": "115.00",
+        "gst_rate": "18",
+        "line_total": "10695.00"
+      }
+    ],
+    "agreed_freight": "450.00",
+    "delivery_window_end": "2026-09-27"
+  },
+  {
+    "po_no": "PO-HLD-2026-0090",
+    "brand": "Aurelia Crafts",
+    "supplier": "Narmada Botanicals & Extracts",
+    "supplier_gstin": "24AABCN7731M1Z2",
+    "buyer_gstin": "33AAACA7788E1Z4",
+    "lines": [
+      {
+        "sku": "SKU-VLC-102",
+        "description": "Electrolyte Sachet Box 30ct",
+        "pack_size": 1,
+        "qty": "29",
+        "unit": "pcs",
+        "unit_price": "240.00",
+        "gst_rate": "12",
+        "line_total": "6960.00"
+      }
+    ],
+    "agreed_freight": "0.00",
+    "delivery_window_end": "2026-10-05"
+  },
+  {
+    "po_no": "PO-HLD-2026-0091",
+    "brand": "Veloce Nutrition",
+    "supplier": "Vindhya Corrugators Pvt Ltd",
+    "supplier_gstin": "27AABCV9014R1Z8",
+    "buyer_gstin": "27AAACA1122B1Z1",
+    "lines": [
+      {
+        "sku": "SKU-KVR-202",
+        "description": "Ashwagandha Root Powder Tin 250g",
+        "pack_size": 1,
+        "qty": "89",
+        "unit": "pcs",
+        "unit_price": "310.00",
+        "gst_rate": "12",
+        "line_total": "27590.00"
+      }
+    ],
+    "agreed_freight": "1200.00",
+    "delivery_window_end": "2026-10-04"
+  },
+  {
+    "po_no": "PO-HLD-2026-0092",
+    "brand": "Kaveri Botanics",
+    "supplier": "Saraswati Precision Fasteners",
+    "supplier_gstin": "07AABCS3320P1Z1",
+    "buyer_gstin": "29AAACA3344C1Z2",
+    "lines": [
+      {
+        "sku": "SKU-PRN-702",
+        "description": "HDPE Flip-Top Dispensing Cap 28mm",
+        "pack_size": 1,
+        "qty": "110",
+        "unit": "pcs",
+        "unit_price": "6.50",
+        "gst_rate": "18",
+        "line_total": "715.00"
+      }
+    ],
+    "agreed_freight": "250.00",
+    "delivery_window_end": "2026-11-02"
+  },
+  {
+    "po_no": "PO-HLD-2026-0093",
+    "brand": "Nakshatra Homeware",
+    "supplier": "Malabar Spice & Oil Co",
+    "supplier_gstin": "32AABCM6182L1Z4",
+    "buyer_gstin": "27AAACA1122B1Z1",
+    "lines": [
+      {
+        "sku": "SKU-AUR-802",
+        "description": "Soy Wax Scented Jar Candle 200g",
+        "pack_size": 1,
+        "qty": "120",
+        "unit": "pcs",
+        "unit_price": "210.00",
+        "gst_rate": "18",
+        "line_total": "25200.00"
+      },
+      {
+        "sku": "SKU-AUR-801",
+        "description": "Handwoven Jute Gift Hamper Basket",
+        "pack_size": 1,
+        "qty": "73",
+        "unit": "pcs",
+        "unit_price": "165.00",
+        "gst_rate": "12",
+        "line_total": "12045.00"
+      }
+    ],
+    "agreed_freight": "250.00",
+    "delivery_window_end": "2026-10-25"
+  },
+  {
+    "po_no": "PO-HLD-2026-0094",
+    "brand": "Solstice Apparel",
+    "supplier": "Indus Valley Glassworks",
+    "supplier_gstin": "06AABCI2294D1Z7",
+    "buyer_gstin": "27AAACA1122B1Z1",
+    "lines": [
+      {
+        "sku": "SKU-AUR-801",
+        "description": "Handwoven Jute Gift Hamper Basket",
+        "pack_size": 1,
+        "qty": "1000",
+        "unit": "pcs",
+        "unit_price": "165.00",
+        "gst_rate": "12",
+        "line_total": "165000.00"
+      }
+    ],
+    "agreed_freight": "1200.00",
+    "delivery_window_end": "2026-10-12"
+  },
+  {
+    "po_no": "PO-HLD-2026-0095",
+    "brand": "Taruver Agro",
+    "supplier": "Kalinga Logistics & Crates",
+    "supplier_gstin": "21AABCK5508N1Z3",
+    "buyer_gstin": "29AAACA3344C1Z2",
+    "lines": [
+      {
+        "sku": "SKU-ZST-601",
+        "description": "Sparkling Ginger Kombucha 330ml Can",
+        "pack_size": 1,
+        "qty": "97",
+        "unit": "pcs",
+        "unit_price": "48.00",
+        "gst_rate": "12",
+        "line_total": "4656.00"
+      },
+      {
+        "sku": "SKU-SLS-402",
+        "description": "Recycled Poly Mailer 12x16in",
+        "pack_size": 1,
+        "qty": "117",
+        "unit": "pcs",
+        "unit_price": "12.50",
+        "gst_rate": "18",
+        "line_total": "1462.50"
+      }
+    ],
+    "agreed_freight": "1200.00",
+    "delivery_window_end": "2026-10-05"
+  },
+  {
+    "po_no": "PO-HLD-2026-0096",
+    "brand": "Zestora Beverages",
+    "supplier": "Aravalli Paper Mills",
+    "supplier_gstin": "08AABCA8841E1Z6",
+    "buyer_gstin": "07AAACA5566D1Z3",
+    "lines": [
+      {
+        "sku": "SKU-VLC-101",
+        "description": "Whey Isolate Standup Pouch 1kg",
+        "pack_size": 1,
+        "qty": "59",
+        "unit": "pcs",
+        "unit_price": "850.00",
+        "gst_rate": "18",
+        "line_total": "50150.00"
+      }
+    ],
+    "agreed_freight": "1200.00",
+    "delivery_window_end": "2026-10-20"
+  },
+  {
+    "po_no": "PO-HLD-2026-0097",
+    "brand": "PranaCare Labs",
+    "supplier": "Cauvery Textile Weavers",
+    "supplier_gstin": "33AABCC1975H1Z0",
+    "buyer_gstin": "33AAACA7788E1Z4",
+    "lines": [
+      {
+        "sku": "SKU-NKS-301",
+        "description": "Borosilicate Storage Jar 1200ml",
+        "pack_size": 1,
+        "qty": "117",
+        "unit": "pcs",
+        "unit_price": "145.00",
+        "gst_rate": "18",
+        "line_total": "16965.00"
+      },
+      {
+        "sku": "SKU-VLC-101",
+        "description": "Whey Isolate Standup Pouch 1kg",
+        "pack_size": 1,
+        "qty": "144",
+        "unit": "pcs",
+        "unit_price": "850.00",
+        "gst_rate": "18",
+        "line_total": "122400.00"
+      }
+    ],
+    "agreed_freight": "1200.00",
+    "delivery_window_end": "2026-09-24"
+  },
+  {
+    "po_no": "PO-HLD-2026-0098",
+    "brand": "Aurelia Crafts",
+    "supplier": "Sahyadri Cold Chain Supplies",
+    "supplier_gstin": "27AABCS6410F1Z2",
+    "buyer_gstin": "07AAACA5566D1Z3",
+    "lines": [
+      {
+        "sku": "SKU-KVR-202",
+        "description": "Ashwagandha Root Powder Tin 250g",
+        "pack_size": 1,
+        "qty": "72",
+        "unit": "pcs",
+        "unit_price": "310.00",
+        "gst_rate": "12",
+        "line_total": "22320.00"
+      }
+    ],
+    "agreed_freight": "1200.00",
+    "delivery_window_end": "2026-11-21"
+  },
+  {
+    "po_no": "PO-HLD-2026-0099",
+    "brand": "Veloce Nutrition",
+    "supplier": "Brahmaputra Tea & Herbs",
+    "supplier_gstin": "18AABCB4109J1Z5",
+    "buyer_gstin": "33AAACA7788E1Z4",
+    "lines": [
+      {
+        "sku": "SKU-NKS-302",
+        "description": "Bamboo Lid Glass Canister Set",
+        "pack_size": 1,
+        "qty": "52",
+        "unit": "pcs",
+        "unit_price": "420.00",
+        "gst_rate": "18",
+        "line_total": "21840.00"
+      }
+    ],
+    "agreed_freight": "450.00",
+    "delivery_window_end": "2026-11-27"
+  },
+  {
+    "po_no": "PO-HLD-2026-0100",
+    "brand": "Kaveri Botanics",
+    "supplier": "Shree Ganesh Packaging Pvt Ltd",
+    "supplier_gstin": "27AABCS1429B1Z5",
+    "buyer_gstin": "33AAACA7788E1Z4",
+    "lines": [
+      {
+        "sku": "SKU-ZST-602",
+        "description": "Corrugated 24-Can Master Carton",
+        "pack_size": 1,
+        "qty": "119",
+        "unit": "pcs",
+        "unit_price": "36.00",
+        "gst_rate": "18",
+        "line_total": "4284.00"
+      }
+    ],
+    "agreed_freight": "0.00",
+    "delivery_window_end": "2026-10-09"
+  },
+  {
+    "po_no": "PO-HLD-2026-0101",
+    "brand": "Nakshatra Homeware",
+    "supplier": "Deccan Polyplast LLP",
+    "supplier_gstin": "29AABCD4812K1Z9",
+    "buyer_gstin": "29AAACA3344C1Z2",
+    "lines": [
+      {
+        "sku": "SKU-AUR-801",
+        "description": "Handwoven Jute Gift Hamper Basket",
+        "pack_size": 1,
+        "qty": "95",
+        "unit": "pcs",
+        "unit_price": "165.00",
+        "gst_rate": "12",
+        "line_total": "15675.00"
+      }
+    ],
+    "agreed_freight": "1200.00",
+    "delivery_window_end": "2026-10-03"
+  },
+  {
+    "po_no": "PO-HLD-2026-0102",
+    "brand": "Solstice Apparel",
+    "supplier": "Narmada Botanicals & Extracts",
+    "supplier_gstin": "24AABCN7731M1Z2",
+    "buyer_gstin": "27AAACA1122B1Z1",
+    "lines": [
+      {
+        "sku": "SKU-AUR-802",
+        "description": "Soy Wax Scented Jar Candle 200g",
+        "pack_size": 1,
+        "qty": "78",
+        "unit": "pcs",
+        "unit_price": "210.00",
+        "gst_rate": "18",
+        "line_total": "16380.00"
+      },
+      {
+        "sku": "SKU-ZST-601",
+        "description": "Sparkling Ginger Kombucha 330ml Can",
+        "pack_size": 1,
+        "qty": "117",
+        "unit": "pcs",
+        "unit_price": "48.00",
+        "gst_rate": "12",
+        "line_total": "5616.00"
+      }
+    ],
+    "agreed_freight": "0.00",
+    "delivery_window_end": "2026-11-15"
+  },
+  {
+    "po_no": "PO-HLD-2026-0103",
+    "brand": "Taruver Agro",
+    "supplier": "Vindhya Corrugators Pvt Ltd",
+    "supplier_gstin": "27AABCV9014R1Z8",
+    "buyer_gstin": "27AAACA1122B1Z1",
+    "lines": [
+      {
+        "sku": "SKU-ZST-602",
+        "description": "Corrugated 24-Can Master Carton",
+        "pack_size": 1,
+        "qty": "45",
+        "unit": "pcs",
+        "unit_price": "36.00",
+        "gst_rate": "18",
+        "line_total": "1620.00"
+      },
+      {
+        "sku": "SKU-SLS-402",
+        "description": "Recycled Poly Mailer 12x16in",
+        "pack_size": 1,
+        "qty": "76",
+        "unit": "pcs",
+        "unit_price": "12.50",
+        "gst_rate": "18",
+        "line_total": "950.00"
+      }
+    ],
+    "agreed_freight": "1200.00",
+    "delivery_window_end": "2026-11-21"
+  },
+  {
+    "po_no": "PO-HLD-2026-0104",
+    "brand": "Zestora Beverages",
+    "supplier": "Saraswati Precision Fasteners",
+    "supplier_gstin": "07AABCS3320P1Z1",
+    "buyer_gstin": "07AAACA5566D1Z3",
+    "lines": [
+      {
+        "sku": "SKU-AUR-801",
+        "description": "Handwoven Jute Gift Hamper Basket",
+        "pack_size": 1,
+        "qty": "38",
+        "unit": "pcs",
+        "unit_price": "165.00",
+        "gst_rate": "12",
+        "line_total": "6270.00"
+      },
+      {
+        "sku": "SKU-SLS-402",
+        "description": "Recycled Poly Mailer 12x16in",
+        "pack_size": 1,
+        "qty": "127",
+        "unit": "pcs",
+        "unit_price": "12.50",
+        "gst_rate": "18",
+        "line_total": "1587.50"
+      }
+    ],
+    "agreed_freight": "250.00",
+    "delivery_window_end": "2026-10-14"
+  },
+  {
+    "po_no": "PO-HLD-2026-0105",
+    "brand": "PranaCare Labs",
+    "supplier": "Malabar Spice & Oil Co",
+    "supplier_gstin": "32AABCM6182L1Z4",
+    "buyer_gstin": "33AAACA7788E1Z4",
+    "lines": [
+      {
+        "sku": "SKU-AUR-801",
+        "description": "Handwoven Jute Gift Hamper Basket",
+        "pack_size": 1,
+        "qty": "39",
+        "unit": "pcs",
+        "unit_price": "165.00",
+        "gst_rate": "12",
+        "line_total": "6435.00"
+      }
+    ],
+    "agreed_freight": "1200.00",
+    "delivery_window_end": "2026-10-11"
+  },
+  {
+    "po_no": "PO-HLD-2026-0106",
+    "brand": "Aurelia Crafts",
+    "supplier": "Indus Valley Glassworks",
+    "supplier_gstin": "06AABCI2294D1Z7",
+    "buyer_gstin": "33AAACA7788E1Z4",
+    "lines": [
+      {
+        "sku": "SKU-SLS-402",
+        "description": "Recycled Poly Mailer 12x16in",
+        "pack_size": 1,
+        "qty": "39",
+        "unit": "pcs",
+        "unit_price": "12.50",
+        "gst_rate": "18",
+        "line_total": "487.50"
+      }
+    ],
+    "agreed_freight": "750.00",
+    "delivery_window_end": "2026-10-06"
+  },
+  {
+    "po_no": "PO-HLD-2026-0107",
+    "brand": "Veloce Nutrition",
+    "supplier": "Kalinga Logistics & Crates",
+    "supplier_gstin": "21AABCK5508N1Z3",
+    "buyer_gstin": "07AAACA5566D1Z3",
+    "lines": [
+      {
+        "sku": "SKU-VLC-101",
+        "description": "Whey Isolate Standup Pouch 1kg",
+        "pack_size": 1,
+        "qty": "22",
+        "unit": "pcs",
+        "unit_price": "850.00",
+        "gst_rate": "18",
+        "line_total": "18700.00"
+      }
+    ],
+    "agreed_freight": "250.00",
+    "delivery_window_end": "2026-09-16"
+  },
+  {
+    "po_no": "PO-HLD-2026-0108",
+    "brand": "Kaveri Botanics",
+    "supplier": "Aravalli Paper Mills",
+    "supplier_gstin": "08AABCA8841E1Z6",
+    "buyer_gstin": "07AAACA5566D1Z3",
+    "lines": [
+      {
+        "sku": "SKU-TRV-501",
+        "description": "Organic Turmeric Finger Grade A 1kg",
+        "pack_size": 1,
+        "qty": "117",
+        "unit": "pcs",
+        "unit_price": "260.00",
+        "gst_rate": "5",
+        "line_total": "30420.00"
+      },
+      {
+        "sku": "SKU-PRN-701",
+        "description": "Herbal Handwash Refill Pouch 750ml",
+        "pack_size": 1,
+        "qty": "93",
+        "unit": "pcs",
+        "unit_price": "115.00",
+        "gst_rate": "18",
+        "line_total": "10695.00"
+      }
+    ],
+    "agreed_freight": "450.00",
+    "delivery_window_end": "2026-10-13"
+  },
+  {
+    "po_no": "PO-HLD-2026-0109",
+    "brand": "Nakshatra Homeware",
+    "supplier": "Cauvery Textile Weavers",
+    "supplier_gstin": "33AABCC1975H1Z0",
+    "buyer_gstin": "33AAACA7788E1Z4",
+    "lines": [
+      {
+        "sku": "SKU-PRN-702",
+        "description": "HDPE Flip-Top Dispensing Cap 28mm",
+        "pack_size": 1,
+        "qty": "112",
+        "unit": "pcs",
+        "unit_price": "6.50",
+        "gst_rate": "18",
+        "line_total": "728.00"
+      }
+    ],
+    "agreed_freight": "0.00",
+    "delivery_window_end": "2026-11-07"
+  },
+  {
+    "po_no": "PO-HLD-2026-0110",
+    "brand": "Solstice Apparel",
+    "supplier": "Sahyadri Cold Chain Supplies",
+    "supplier_gstin": "27AABCS6410F1Z2",
+    "buyer_gstin": "07AAACA5566D1Z3",
+    "lines": [
+      {
+        "sku": "SKU-KVR-201",
+        "description": "Cold Pressed Neem Oil 500ml Bottle",
+        "pack_size": 1,
+        "qty": "78",
+        "unit": "pcs",
+        "unit_price": "195.00",
+        "gst_rate": "18",
+        "line_total": "15210.00"
+      }
+    ],
+    "agreed_freight": "250.00",
+    "delivery_window_end": "2026-11-10"
+  },
+  {
+    "po_no": "PO-HLD-2026-0111",
+    "brand": "Taruver Agro",
+    "supplier": "Brahmaputra Tea & Herbs",
+    "supplier_gstin": "18AABCB4109J1Z5",
+    "buyer_gstin": "33AAACA7788E1Z4",
+    "lines": [
+      {
+        "sku": "SKU-SLS-401",
+        "description": "Combed Cotton Crew Tee Blank",
+        "pack_size": 1,
+        "qty": "89",
+        "unit": "pcs",
+        "unit_price": "185.00",
+        "gst_rate": "5",
+        "line_total": "16465.00"
+      },
+      {
+        "sku": "SKU-VLC-101",
+        "description": "Whey Isolate Standup Pouch 1kg",
+        "pack_size": 1,
+        "qty": "119",
+        "unit": "pcs",
+        "unit_price": "850.00",
+        "gst_rate": "18",
+        "line_total": "101150.00"
+      }
+    ],
+    "agreed_freight": "750.00",
+    "delivery_window_end": "2026-11-03"
+  },
+  {
+    "po_no": "PO-HLD-2026-0112",
+    "brand": "Zestora Beverages",
+    "supplier": "Shree Ganesh Packaging Pvt Ltd",
+    "supplier_gstin": "27AABCS1429B1Z5",
+    "buyer_gstin": "33AAACA7788E1Z4",
+    "lines": [
+      {
+        "sku": "SKU-AUR-802",
+        "description": "Soy Wax Scented Jar Candle 200g",
+        "pack_size": 1,
+        "qty": "127",
+        "unit": "pcs",
+        "unit_price": "210.00",
+        "gst_rate": "18",
+        "line_total": "26670.00"
+      },
+      {
+        "sku": "SKU-PRN-701",
+        "description": "Herbal Handwash Refill Pouch 750ml",
+        "pack_size": 1,
+        "qty": "116",
+        "unit": "pcs",
+        "unit_price": "115.00",
+        "gst_rate": "18",
+        "line_total": "13340.00"
+      }
+    ],
+    "agreed_freight": "750.00",
+    "delivery_window_end": "2026-10-13"
+  },
+  {
+    "po_no": "PO-HLD-2026-0113",
+    "brand": "PranaCare Labs",
+    "supplier": "Deccan Polyplast LLP",
+    "supplier_gstin": "29AABCD4812K1Z9",
+    "buyer_gstin": "29AAACA3344C1Z2",
+    "lines": [
+      {
+        "sku": "SKU-ZST-601",
+        "description": "Sparkling Ginger Kombucha 330ml Can",
+        "pack_size": 1,
+        "qty": "25",
+        "unit": "pcs",
+        "unit_price": "48.00",
+        "gst_rate": "12",
+        "line_total": "1200.00"
+      }
+    ],
+    "agreed_freight": "1200.00",
+    "delivery_window_end": "2026-10-08"
+  },
+  {
+    "po_no": "PO-HLD-2026-0114",
+    "brand": "Aurelia Crafts",
+    "supplier": "Narmada Botanicals & Extracts",
+    "supplier_gstin": "24AABCN7731M1Z2",
+    "buyer_gstin": "27AAACA1122B1Z1",
+    "lines": [
+      {
+        "sku": "SKU-NKS-302",
+        "description": "Bamboo Lid Glass Canister Set",
+        "pack_size": 1,
+        "qty": "47",
+        "unit": "pcs",
+        "unit_price": "420.00",
+        "gst_rate": "18",
+        "line_total": "19740.00"
+      }
+    ],
+    "agreed_freight": "250.00",
+    "delivery_window_end": "2026-10-27"
+  },
+  {
+    "po_no": "PO-HLD-2026-0115",
+    "brand": "Veloce Nutrition",
+    "supplier": "Vindhya Corrugators Pvt Ltd",
+    "supplier_gstin": "27AABCV9014R1Z8",
+    "buyer_gstin": "27AAACA1122B1Z1",
+    "lines": [
+      {
+        "sku": "SKU-AUR-802",
+        "description": "Soy Wax Scented Jar Candle 200g",
+        "pack_size": 1,
+        "qty": "82",
+        "unit": "pcs",
+        "unit_price": "210.00",
+        "gst_rate": "18",
+        "line_total": "17220.00"
+      },
+      {
+        "sku": "SKU-TRV-501",
+        "description": "Organic Turmeric Finger Grade A 1kg",
+        "pack_size": 1,
+        "qty": "126",
+        "unit": "pcs",
+        "unit_price": "260.00",
+        "gst_rate": "5",
+        "line_total": "32760.00"
+      }
+    ],
+    "agreed_freight": "250.00",
+    "delivery_window_end": "2026-11-01"
+  },
+  {
+    "po_no": "PO-HLD-2026-0116",
+    "brand": "Kaveri Botanics",
+    "supplier": "Saraswati Precision Fasteners",
+    "supplier_gstin": "07AABCS3320P1Z1",
+    "buyer_gstin": "07AAACA5566D1Z3",
+    "lines": [
+      {
+        "sku": "SKU-SLS-402",
+        "description": "Recycled Poly Mailer 12x16in",
+        "pack_size": 1,
+        "qty": "31",
+        "unit": "pcs",
+        "unit_price": "12.50",
+        "gst_rate": "18",
+        "line_total": "387.50"
+      }
+    ],
+    "agreed_freight": "750.00",
+    "delivery_window_end": "2026-11-18"
+  },
+  {
+    "po_no": "PO-HLD-2026-0117",
+    "brand": "Nakshatra Homeware",
+    "supplier": "Malabar Spice & Oil Co",
+    "supplier_gstin": "32AABCM6182L1Z4",
+    "buyer_gstin": "27AAACA1122B1Z1",
+    "lines": [
+      {
+        "sku": "SKU-VLC-101",
+        "description": "Whey Isolate Standup Pouch 1kg",
+        "pack_size": 1,
+        "qty": "66",
+        "unit": "pcs",
+        "unit_price": "850.00",
+        "gst_rate": "18",
+        "line_total": "56100.00"
+      }
+    ],
+    "agreed_freight": "250.00",
+    "delivery_window_end": "2026-10-15"
+  },
+  {
+    "po_no": "PO-HLD-2026-0118",
+    "brand": "Solstice Apparel",
+    "supplier": "Indus Valley Glassworks",
+    "supplier_gstin": "06AABCI2294D1Z7",
+    "buyer_gstin": "07AAACA5566D1Z3",
+    "lines": [
+      {
+        "sku": "SKU-AUR-802",
+        "description": "Soy Wax Scented Jar Candle 200g",
+        "pack_size": 1,
+        "qty": "122",
+        "unit": "pcs",
+        "unit_price": "210.00",
+        "gst_rate": "18",
+        "line_total": "25620.00"
+      }
+    ],
+    "agreed_freight": "250.00",
+    "delivery_window_end": "2026-10-05"
+  },
+  {
+    "po_no": "PO-HLD-2026-0119",
+    "brand": "Taruver Agro",
+    "supplier": "Kalinga Logistics & Crates",
+    "supplier_gstin": "21AABCK5508N1Z3",
+    "buyer_gstin": "29AAACA3344C1Z2",
+    "lines": [
+      {
+        "sku": "SKU-TRV-501",
+        "description": "Organic Turmeric Finger Grade A 1kg",
+        "pack_size": 1,
+        "qty": "26",
+        "unit": "pcs",
+        "unit_price": "260.00",
+        "gst_rate": "5",
+        "line_total": "6760.00"
+      },
+      {
+        "sku": "SKU-AUR-802",
+        "description": "Soy Wax Scented Jar Candle 200g",
+        "pack_size": 1,
+        "qty": "81",
+        "unit": "pcs",
+        "unit_price": "210.00",
+        "gst_rate": "18",
+        "line_total": "17010.00"
+      }
+    ],
+    "agreed_freight": "450.00",
+    "delivery_window_end": "2026-10-01"
+  },
+  {
+    "po_no": "PO-HLD-2026-0120",
+    "brand": "Zestora Beverages",
+    "supplier": "Aravalli Paper Mills",
+    "supplier_gstin": "08AABCA8841E1Z6",
+    "buyer_gstin": "07AAACA5566D1Z3",
+    "lines": [
+      {
+        "sku": "SKU-SLS-401",
+        "description": "Combed Cotton Crew Tee Blank",
+        "pack_size": 1,
+        "qty": "46",
+        "unit": "pcs",
+        "unit_price": "185.00",
+        "gst_rate": "5",
+        "line_total": "8510.00"
+      }
+    ],
+    "agreed_freight": "1200.00",
+    "delivery_window_end": "2026-11-25"
+  },
+  {
+    "po_no": "PO-HLD-2026-0121",
+    "brand": "PranaCare Labs",
+    "supplier": "Cauvery Textile Weavers",
+    "supplier_gstin": "33AABCC1975H1Z0",
+    "buyer_gstin": "33AAACA7788E1Z4",
+    "lines": [
+      {
+        "sku": "SKU-PRN-702",
+        "description": "HDPE Flip-Top Dispensing Cap 28mm",
+        "pack_size": 1,
+        "qty": "25",
+        "unit": "pcs",
+        "unit_price": "6.50",
+        "gst_rate": "18",
+        "line_total": "162.50"
+      },
+      {
+        "sku": "SKU-PRN-701",
+        "description": "Herbal Handwash Refill Pouch 750ml",
+        "pack_size": 1,
+        "qty": "136",
+        "unit": "pcs",
+        "unit_price": "115.00",
+        "gst_rate": "18",
+        "line_total": "15640.00"
+      }
+    ],
+    "agreed_freight": "1200.00",
+    "delivery_window_end": "2026-11-24"
+  },
+  {
+    "po_no": "PO-HLD-2026-0122",
+    "brand": "Aurelia Crafts",
+    "supplier": "Sahyadri Cold Chain Supplies",
+    "supplier_gstin": "27AABCS6410F1Z2",
+    "buyer_gstin": "27AAACA1122B1Z1",
+    "lines": [
+      {
+        "sku": "SKU-VLC-101",
+        "description": "Whey Isolate Standup Pouch 1kg",
+        "pack_size": 1,
+        "qty": "135",
+        "unit": "pcs",
+        "unit_price": "850.00",
+        "gst_rate": "18",
+        "line_total": "114750.00"
+      },
+      {
+        "sku": "SKU-ZST-601",
+        "description": "Sparkling Ginger Kombucha 330ml Can",
+        "pack_size": 1,
+        "qty": "144",
+        "unit": "pcs",
+        "unit_price": "48.00",
+        "gst_rate": "12",
+        "line_total": "6912.00"
+      }
+    ],
+    "agreed_freight": "750.00",
+    "delivery_window_end": "2026-11-10"
+  },
+  {
+    "po_no": "PO-HLD-2026-0123",
+    "brand": "Veloce Nutrition",
+    "supplier": "Brahmaputra Tea & Herbs",
+    "supplier_gstin": "18AABCB4109J1Z5",
+    "buyer_gstin": "07AAACA5566D1Z3",
+    "lines": [
+      {
+        "sku": "SKU-ZST-601",
+        "description": "Sparkling Ginger Kombucha 330ml Can",
+        "pack_size": 1,
+        "qty": "98",
+        "unit": "pcs",
+        "unit_price": "48.00",
+        "gst_rate": "12",
+        "line_total": "4704.00"
+      },
+      {
+        "sku": "SKU-PRN-701",
+        "description": "Herbal Handwash Refill Pouch 750ml",
+        "pack_size": 1,
+        "qty": "72",
+        "unit": "pcs",
+        "unit_price": "115.00",
+        "gst_rate": "18",
+        "line_total": "8280.00"
+      }
+    ],
+    "agreed_freight": "250.00",
+    "delivery_window_end": "2026-10-13"
+  },
+  {
+    "po_no": "PO-HLD-2026-0124",
+    "brand": "Kaveri Botanics",
+    "supplier": "Shree Ganesh Packaging Pvt Ltd",
+    "supplier_gstin": "27AABCS1429B1Z5",
+    "buyer_gstin": "29AAACA3344C1Z2",
+    "lines": [
+      {
+        "sku": "SKU-AUR-801",
+        "description": "Handwoven Jute Gift Hamper Basket",
+        "pack_size": 1,
+        "qty": "141",
+        "unit": "pcs",
+        "unit_price": "165.00",
+        "gst_rate": "12",
+        "line_total": "23265.00"
+      }
+    ],
+    "agreed_freight": "0.00",
+    "delivery_window_end": "2026-09-23"
+  },
+  {
+    "po_no": "PO-HLD-2026-0125",
+    "brand": "Nakshatra Homeware",
+    "supplier": "Deccan Polyplast LLP",
+    "supplier_gstin": "29AABCD4812K1Z9",
+    "buyer_gstin": "29AAACA3344C1Z2",
+    "lines": [
+      {
+        "sku": "SKU-KVR-201",
+        "description": "Cold Pressed Neem Oil 500ml Bottle",
+        "pack_size": 1,
+        "qty": "66",
+        "unit": "pcs",
+        "unit_price": "195.00",
+        "gst_rate": "18",
+        "line_total": "12870.00"
+      },
+      {
+        "sku": "SKU-PRN-702",
+        "description": "HDPE Flip-Top Dispensing Cap 28mm",
+        "pack_size": 1,
+        "qty": "73",
+        "unit": "pcs",
+        "unit_price": "6.50",
+        "gst_rate": "18",
+        "line_total": "474.50"
+      }
+    ],
+    "agreed_freight": "1200.00",
+    "delivery_window_end": "2026-12-01"
+  },
+  {
+    "po_no": "PO-HLD-2026-0126",
+    "brand": "Solstice Apparel",
+    "supplier": "Narmada Botanicals & Extracts",
+    "supplier_gstin": "24AABCN7731M1Z2",
+    "buyer_gstin": "33AAACA7788E1Z4",
+    "lines": [
+      {
+        "sku": "SKU-KVR-202",
+        "description": "Ashwagandha Root Powder Tin 250g",
+        "pack_size": 1,
+        "qty": "240",
+        "unit": "pcs",
+        "unit_price": "310.00",
+        "gst_rate": "12",
+        "line_total": "74400.00"
+      }
+    ],
+    "agreed_freight": "1200.00",
+    "delivery_window_end": "2026-10-02"
+  },
+  {
+    "po_no": "PO-HLD-2026-0127",
+    "brand": "Taruver Agro",
+    "supplier": "Vindhya Corrugators Pvt Ltd",
+    "supplier_gstin": "27AABCV9014R1Z8",
+    "buyer_gstin": "33AAACA7788E1Z4",
+    "lines": [
+      {
+        "sku": "SKU-NKS-301",
+        "description": "Borosilicate Storage Jar 1200ml",
+        "pack_size": 1,
+        "qty": "44",
+        "unit": "pcs",
+        "unit_price": "145.00",
+        "gst_rate": "18",
+        "line_total": "6380.00"
+      },
+      {
+        "sku": "SKU-PRN-702",
+        "description": "HDPE Flip-Top Dispensing Cap 28mm",
+        "pack_size": 1,
+        "qty": "75",
+        "unit": "pcs",
+        "unit_price": "6.50",
+        "gst_rate": "18",
+        "line_total": "487.50"
+      }
+    ],
+    "agreed_freight": "450.00",
+    "delivery_window_end": "2026-10-11"
+  },
+  {
+    "po_no": "PO-HLD-2026-0128",
+    "brand": "Zestora Beverages",
+    "supplier": "Saraswati Precision Fasteners",
+    "supplier_gstin": "07AABCS3320P1Z1",
+    "buyer_gstin": "07AAACA5566D1Z3",
+    "lines": [
+      {
+        "sku": "SKU-ZST-602",
+        "description": "Corrugated 24-Can Master Carton",
+        "pack_size": 1,
+        "qty": "93",
+        "unit": "pcs",
+        "unit_price": "36.00",
+        "gst_rate": "18",
+        "line_total": "3348.00"
+      }
+    ],
+    "agreed_freight": "750.00",
+    "delivery_window_end": "2026-10-25"
+  },
+  {
+    "po_no": "PO-HLD-2026-0129",
+    "brand": "PranaCare Labs",
+    "supplier": "Malabar Spice & Oil Co",
+    "supplier_gstin": "32AABCM6182L1Z4",
+    "buyer_gstin": "33AAACA7788E1Z4",
+    "lines": [
+      {
+        "sku": "SKU-TRV-501",
+        "description": "Organic Turmeric Finger Grade A 1kg",
+        "pack_size": 1,
+        "qty": "80",
+        "unit": "pcs",
+        "unit_price": "260.00",
+        "gst_rate": "5",
+        "line_total": "20800.00"
+      },
+      {
+        "sku": "SKU-PRN-701",
+        "description": "Herbal Handwash Refill Pouch 750ml",
+        "pack_size": 1,
+        "qty": "22",
+        "unit": "pcs",
+        "unit_price": "115.00",
+        "gst_rate": "18",
+        "line_total": "2530.00"
+      }
+    ],
+    "agreed_freight": "450.00",
+    "delivery_window_end": "2026-09-24"
+  },
+  {
+    "po_no": "PO-HLD-2026-0130",
+    "brand": "Aurelia Crafts",
+    "supplier": "Indus Valley Glassworks",
+    "supplier_gstin": "06AABCI2294D1Z7",
+    "buyer_gstin": "27AAACA1122B1Z1",
+    "lines": [
+      {
+        "sku": "SKU-ZST-602",
+        "description": "Corrugated 24-Can Master Carton",
+        "pack_size": 1,
+        "qty": "123",
+        "unit": "pcs",
+        "unit_price": "36.00",
+        "gst_rate": "18",
+        "line_total": "4428.00"
+      }
+    ],
+    "agreed_freight": "750.00",
+    "delivery_window_end": "2026-09-23"
+  },
+  {
+    "po_no": "PO-HLD-2026-0131",
+    "brand": "Veloce Nutrition",
+    "supplier": "Kalinga Logistics & Crates",
+    "supplier_gstin": "21AABCK5508N1Z3",
+    "buyer_gstin": "07AAACA5566D1Z3",
+    "lines": [
+      {
+        "sku": "SKU-SLS-401",
+        "description": "Combed Cotton Crew Tee Blank",
+        "pack_size": 1,
+        "qty": "147",
+        "unit": "pcs",
+        "unit_price": "185.00",
+        "gst_rate": "5",
+        "line_total": "27195.00"
+      }
+    ],
+    "agreed_freight": "0.00",
+    "delivery_window_end": "2026-10-25"
+  },
+  {
+    "po_no": "PO-HLD-2026-0132",
+    "brand": "Kaveri Botanics",
+    "supplier": "Aravalli Paper Mills",
+    "supplier_gstin": "08AABCA8841E1Z6",
+    "buyer_gstin": "29AAACA3344C1Z2",
+    "lines": [
+      {
+        "sku": "SKU-AUR-801",
+        "description": "Handwoven Jute Gift Hamper Basket",
+        "pack_size": 1,
+        "qty": "93",
+        "unit": "pcs",
+        "unit_price": "165.00",
+        "gst_rate": "12",
+        "line_total": "15345.00"
+      },
+      {
+        "sku": "SKU-AUR-802",
+        "description": "Soy Wax Scented Jar Candle 200g",
+        "pack_size": 1,
+        "qty": "94",
+        "unit": "pcs",
+        "unit_price": "210.00",
+        "gst_rate": "18",
+        "line_total": "19740.00"
+      }
+    ],
+    "agreed_freight": "250.00",
+    "delivery_window_end": "2026-11-10"
+  },
+  {
+    "po_no": "PO-HLD-2026-0133",
+    "brand": "Nakshatra Homeware",
+    "supplier": "Cauvery Textile Weavers",
+    "supplier_gstin": "33AABCC1975H1Z0",
+    "buyer_gstin": "29AAACA3344C1Z2",
+    "lines": [
+      {
+        "sku": "SKU-AUR-801",
+        "description": "Handwoven Jute Gift Hamper Basket",
+        "pack_size": 1,
+        "qty": "360",
+        "unit": "pcs",
+        "unit_price": "165.00",
+        "gst_rate": "12",
+        "line_total": "59400.00"
+      }
+    ],
+    "agreed_freight": "1200.00",
+    "delivery_window_end": "2026-11-14"
+  },
+  {
+    "po_no": "PO-HLD-2026-0134",
+    "brand": "Solstice Apparel",
+    "supplier": "Sahyadri Cold Chain Supplies",
+    "supplier_gstin": "27AABCS6410F1Z2",
+    "buyer_gstin": "27AAACA1122B1Z1",
+    "lines": [
+      {
+        "sku": "SKU-VLC-101",
+        "description": "Whey Isolate Standup Pouch 1kg",
+        "pack_size": 1,
+        "qty": "110",
+        "unit": "pcs",
+        "unit_price": "850.00",
+        "gst_rate": "18",
+        "line_total": "93500.00"
+      },
+      {
+        "sku": "SKU-KVR-202",
+        "description": "Ashwagandha Root Powder Tin 250g",
+        "pack_size": 1,
+        "qty": "70",
+        "unit": "pcs",
+        "unit_price": "310.00",
+        "gst_rate": "12",
+        "line_total": "21700.00"
+      }
+    ],
+    "agreed_freight": "750.00",
+    "delivery_window_end": "2026-10-28"
+  },
+  {
+    "po_no": "PO-HLD-2026-0135",
+    "brand": "Taruver Agro",
+    "supplier": "Brahmaputra Tea & Herbs",
+    "supplier_gstin": "18AABCB4109J1Z5",
+    "buyer_gstin": "07AAACA5566D1Z3",
+    "lines": [
+      {
+        "sku": "SKU-AUR-801",
+        "description": "Handwoven Jute Gift Hamper Basket",
+        "pack_size": 1,
+        "qty": "46",
+        "unit": "pcs",
+        "unit_price": "165.00",
+        "gst_rate": "12",
+        "line_total": "7590.00"
+      },
+      {
+        "sku": "SKU-SLS-402",
+        "description": "Recycled Poly Mailer 12x16in",
+        "pack_size": 1,
+        "qty": "104",
+        "unit": "pcs",
+        "unit_price": "12.50",
+        "gst_rate": "18",
+        "line_total": "1300.00"
+      }
+    ],
+    "agreed_freight": "250.00",
+    "delivery_window_end": "2026-11-19"
+  },
+  {
+    "po_no": "PO-HLD-2026-0136",
+    "brand": "Zestora Beverages",
+    "supplier": "Shree Ganesh Packaging Pvt Ltd",
+    "supplier_gstin": "27AABCS1429B1Z5",
+    "buyer_gstin": "27AAACA1122B1Z1",
+    "lines": [
+      {
+        "sku": "SKU-VLC-101",
+        "description": "Whey Isolate Standup Pouch 1kg",
+        "pack_size": 1,
+        "qty": "86",
+        "unit": "pcs",
+        "unit_price": "850.00",
+        "gst_rate": "18",
+        "line_total": "73100.00"
+      }
+    ],
+    "agreed_freight": "250.00",
+    "delivery_window_end": "2026-10-14"
+  },
+  {
+    "po_no": "PO-HLD-2026-0137",
+    "brand": "PranaCare Labs",
+    "supplier": "Deccan Polyplast LLP",
+    "supplier_gstin": "29AABCD4812K1Z9",
+    "buyer_gstin": "27AAACA1122B1Z1",
+    "lines": [
+      {
+        "sku": "SKU-SLS-401",
+        "description": "Combed Cotton Crew Tee Blank",
+        "pack_size": 1,
+        "qty": "40",
+        "unit": "pcs",
+        "unit_price": "185.00",
+        "gst_rate": "5",
+        "line_total": "7400.00"
+      }
+    ],
+    "agreed_freight": "0.00",
+    "delivery_window_end": "2026-10-03"
+  },
+  {
+    "po_no": "PO-HLD-2026-0138",
+    "brand": "Aurelia Crafts",
+    "supplier": "Narmada Botanicals & Extracts",
+    "supplier_gstin": "24AABCN7731M1Z2",
+    "buyer_gstin": "33AAACA7788E1Z4",
+    "lines": [
+      {
+        "sku": "SKU-TRV-502",
+        "description": "Jaggery Powder Kraft Bag 5kg",
+        "pack_size": 1,
+        "qty": "90",
+        "unit": "pcs",
+        "unit_price": "340.00",
+        "gst_rate": "5",
+        "line_total": "30600.00"
+      }
+    ],
+    "agreed_freight": "250.00",
+    "delivery_window_end": "2026-10-21"
+  },
+  {
+    "po_no": "PO-HLD-2026-0139",
+    "brand": "Veloce Nutrition",
+    "supplier": "Vindhya Corrugators Pvt Ltd",
+    "supplier_gstin": "27AABCV9014R1Z8",
+    "buyer_gstin": "27AAACA1122B1Z1",
+    "lines": [
+      {
+        "sku": "SKU-NKS-301",
+        "description": "Borosilicate Storage Jar 1200ml",
+        "pack_size": 1,
+        "qty": "132",
+        "unit": "pcs",
+        "unit_price": "145.00",
+        "gst_rate": "18",
+        "line_total": "19140.00"
+      }
+    ],
+    "agreed_freight": "750.00",
+    "delivery_window_end": "2026-10-22"
+  },
+  {
+    "po_no": "PO-HLD-2026-0140",
+    "brand": "Kaveri Botanics",
+    "supplier": "Saraswati Precision Fasteners",
+    "supplier_gstin": "07AABCS3320P1Z1",
+    "buyer_gstin": "33AAACA7788E1Z4",
+    "lines": [
+      {
+        "sku": "SKU-ZST-602",
+        "description": "Corrugated 24-Can Master Carton",
+        "pack_size": 1,
+        "qty": "54",
+        "unit": "pcs",
+        "unit_price": "36.00",
+        "gst_rate": "18",
+        "line_total": "1944.00"
+      },
+      {
+        "sku": "SKU-PRN-701",
+        "description": "Herbal Handwash Refill Pouch 750ml",
+        "pack_size": 1,
+        "qty": "107",
+        "unit": "pcs",
+        "unit_price": "115.00",
+        "gst_rate": "18",
+        "line_total": "12305.00"
+      }
+    ],
+    "agreed_freight": "1200.00",
+    "delivery_window_end": "2026-09-27"
+  },
+  {
+    "po_no": "PO-HLD-2026-0141",
+    "brand": "Nakshatra Homeware",
+    "supplier": "Malabar Spice & Oil Co",
+    "supplier_gstin": "32AABCM6182L1Z4",
+    "buyer_gstin": "27AAACA1122B1Z1",
+    "lines": [
+      {
+        "sku": "SKU-KVR-202",
+        "description": "Ashwagandha Root Powder Tin 250g",
+        "pack_size": 1,
+        "qty": "133",
+        "unit": "pcs",
+        "unit_price": "310.00",
+        "gst_rate": "12",
+        "line_total": "41230.00"
+      }
+    ],
+    "agreed_freight": "250.00",
+    "delivery_window_end": "2026-11-16"
+  },
+  {
+    "po_no": "PO-HLD-2026-0142",
+    "brand": "Solstice Apparel",
+    "supplier": "Indus Valley Glassworks",
+    "supplier_gstin": "06AABCI2294D1Z7",
+    "buyer_gstin": "27AAACA1122B1Z1",
+    "lines": [
+      {
+        "sku": "SKU-PRN-701",
+        "description": "Herbal Handwash Refill Pouch 750ml",
+        "pack_size": 1,
+        "qty": "89",
+        "unit": "pcs",
+        "unit_price": "115.00",
+        "gst_rate": "18",
+        "line_total": "10235.00"
+      }
+    ],
+    "agreed_freight": "0.00",
+    "delivery_window_end": "2026-11-09"
+  },
+  {
+    "po_no": "PO-HLD-2026-0143",
+    "brand": "Taruver Agro",
+    "supplier": "Kalinga Logistics & Crates",
+    "supplier_gstin": "21AABCK5508N1Z3",
+    "buyer_gstin": "07AAACA5566D1Z3",
+    "lines": [
+      {
+        "sku": "SKU-VLC-102",
+        "description": "Electrolyte Sachet Box 30ct",
+        "pack_size": 1,
+        "qty": "39",
+        "unit": "pcs",
+        "unit_price": "240.00",
+        "gst_rate": "12",
+        "line_total": "9360.00"
+      },
+      {
+        "sku": "SKU-ZST-602",
+        "description": "Corrugated 24-Can Master Carton",
+        "pack_size": 1,
+        "qty": "137",
+        "unit": "pcs",
+        "unit_price": "36.00",
+        "gst_rate": "18",
+        "line_total": "4932.00"
+      }
+    ],
+    "agreed_freight": "250.00",
+    "delivery_window_end": "2026-11-12"
+  },
+  {
+    "po_no": "PO-HLD-2026-0144",
+    "brand": "Zestora Beverages",
+    "supplier": "Aravalli Paper Mills",
+    "supplier_gstin": "08AABCA8841E1Z6",
+    "buyer_gstin": "27AAACA1122B1Z1",
+    "lines": [
+      {
+        "sku": "SKU-TRV-501",
+        "description": "Organic Turmeric Finger Grade A 1kg",
+        "pack_size": 1,
+        "qty": "26",
+        "unit": "pcs",
+        "unit_price": "260.00",
+        "gst_rate": "5",
+        "line_total": "6760.00"
+      },
+      {
+        "sku": "SKU-VLC-101",
+        "description": "Whey Isolate Standup Pouch 1kg",
+        "pack_size": 1,
+        "qty": "40",
+        "unit": "pcs",
+        "unit_price": "850.00",
+        "gst_rate": "18",
+        "line_total": "34000.00"
+      }
+    ],
+    "agreed_freight": "1200.00",
+    "delivery_window_end": "2026-11-13"
+  },
+  {
+    "po_no": "PO-HLD-2026-0145",
+    "brand": "PranaCare Labs",
+    "supplier": "Cauvery Textile Weavers",
+    "supplier_gstin": "33AABCC1975H1Z0",
+    "buyer_gstin": "33AAACA7788E1Z4",
+    "lines": [
+      {
+        "sku": "SKU-VLC-101",
+        "description": "Whey Isolate Standup Pouch 1kg",
+        "pack_size": 1,
+        "qty": "35",
+        "unit": "pcs",
+        "unit_price": "850.00",
+        "gst_rate": "18",
+        "line_total": "29750.00"
+      },
+      {
+        "sku": "SKU-SLS-402",
+        "description": "Recycled Poly Mailer 12x16in",
+        "pack_size": 1,
+        "qty": "27",
+        "unit": "pcs",
+        "unit_price": "12.50",
+        "gst_rate": "18",
+        "line_total": "337.50"
+      }
+    ],
+    "agreed_freight": "0.00",
+    "delivery_window_end": "2026-11-07"
+  },
+  {
+    "po_no": "PO-HLD-2026-0146",
+    "brand": "Aurelia Crafts",
+    "supplier": "Sahyadri Cold Chain Supplies",
+    "supplier_gstin": "27AABCS6410F1Z2",
+    "buyer_gstin": "07AAACA5566D1Z3",
+    "lines": [
+      {
+        "sku": "SKU-KVR-202",
+        "description": "Ashwagandha Root Powder Tin 250g",
+        "pack_size": 1,
+        "qty": "39",
+        "unit": "pcs",
+        "unit_price": "310.00",
+        "gst_rate": "12",
+        "line_total": "12090.00"
+      }
+    ],
+    "agreed_freight": "1200.00",
+    "delivery_window_end": "2026-09-16"
+  },
+  {
+    "po_no": "PO-HLD-2026-0147",
+    "brand": "Veloce Nutrition",
+    "supplier": "Brahmaputra Tea & Herbs",
+    "supplier_gstin": "18AABCB4109J1Z5",
+    "buyer_gstin": "27AAACA1122B1Z1",
+    "lines": [
+      {
+        "sku": "SKU-VLC-101",
+        "description": "Whey Isolate Standup Pouch 1kg",
+        "pack_size": 1,
+        "qty": "142",
+        "unit": "pcs",
+        "unit_price": "850.00",
+        "gst_rate": "18",
+        "line_total": "120700.00"
+      },
+      {
+        "sku": "SKU-ZST-602",
+        "description": "Corrugated 24-Can Master Carton",
+        "pack_size": 1,
+        "qty": "65",
+        "unit": "pcs",
+        "unit_price": "36.00",
+        "gst_rate": "18",
+        "line_total": "2340.00"
+      }
+    ],
+    "agreed_freight": "250.00",
+    "delivery_window_end": "2026-10-19"
+  },
+  {
+    "po_no": "PO-HLD-2026-0148",
+    "brand": "Kaveri Botanics",
+    "supplier": "Shree Ganesh Packaging Pvt Ltd",
+    "supplier_gstin": "27AABCS1429B1Z5",
+    "buyer_gstin": "29AAACA3344C1Z2",
+    "lines": [
+      {
+        "sku": "SKU-PRN-701",
+        "description": "Herbal Handwash Refill Pouch 750ml",
+        "pack_size": 1,
+        "qty": "55",
+        "unit": "pcs",
+        "unit_price": "115.00",
+        "gst_rate": "18",
+        "line_total": "6325.00"
+      }
+    ],
+    "agreed_freight": "0.00",
+    "delivery_window_end": "2026-10-28"
+  },
+  {
+    "po_no": "PO-HLD-2026-0149",
+    "brand": "Nakshatra Homeware",
+    "supplier": "Deccan Polyplast LLP",
+    "supplier_gstin": "29AABCD4812K1Z9",
+    "buyer_gstin": "29AAACA3344C1Z2",
+    "lines": [
+      {
+        "sku": "SKU-NKS-301",
+        "description": "Borosilicate Storage Jar 1200ml",
+        "pack_size": 1,
+        "qty": "79",
+        "unit": "pcs",
+        "unit_price": "145.00",
+        "gst_rate": "18",
+        "line_total": "11455.00"
+      },
+      {
+        "sku": "SKU-PRN-701",
+        "description": "Herbal Handwash Refill Pouch 750ml",
+        "pack_size": 1,
+        "qty": "97",
+        "unit": "pcs",
+        "unit_price": "115.00",
+        "gst_rate": "18",
+        "line_total": "11155.00"
+      }
+    ],
+    "agreed_freight": "0.00",
+    "delivery_window_end": "2026-10-28"
+  },
+  {
+    "po_no": "PO-HLD-2026-0150",
+    "brand": "Solstice Apparel",
+    "supplier": "Narmada Botanicals & Extracts",
+    "supplier_gstin": "24AABCN7731M1Z2",
+    "buyer_gstin": "29AAACA3344C1Z2",
+    "lines": [
+      {
+        "sku": "SKU-PRN-702",
+        "description": "HDPE Flip-Top Dispensing Cap 28mm",
+        "pack_size": 1,
+        "qty": "72",
+        "unit": "pcs",
+        "unit_price": "6.50",
+        "gst_rate": "18",
+        "line_total": "468.00"
+      },
+      {
+        "sku": "SKU-KVR-201",
+        "description": "Cold Pressed Neem Oil 500ml Bottle",
+        "pack_size": 1,
+        "qty": "68",
+        "unit": "pcs",
+        "unit_price": "195.00",
+        "gst_rate": "18",
+        "line_total": "13260.00"
+      }
+    ],
+    "agreed_freight": "450.00",
+    "delivery_window_end": "2026-10-23"
+  },
+  {
+    "po_no": "PO-HLD-2026-0151",
+    "brand": "Taruver Agro",
+    "supplier": "Vindhya Corrugators Pvt Ltd",
+    "supplier_gstin": "27AABCV9014R1Z8",
+    "buyer_gstin": "27AAACA1122B1Z1",
+    "lines": [
+      {
+        "sku": "SKU-KVR-202",
+        "description": "Ashwagandha Root Powder Tin 250g",
+        "pack_size": 1,
+        "qty": "59",
+        "unit": "pcs",
+        "unit_price": "310.00",
+        "gst_rate": "12",
+        "line_total": "18290.00"
+      }
+    ],
+    "agreed_freight": "0.00",
+    "delivery_window_end": "2026-11-03"
+  },
+  {
+    "po_no": "PO-HLD-2026-0152",
+    "brand": "Zestora Beverages",
+    "supplier": "Saraswati Precision Fasteners",
+    "supplier_gstin": "07AABCS3320P1Z1",
+    "buyer_gstin": "07AAACA5566D1Z3",
+    "lines": [
+      {
+        "sku": "SKU-SLS-402",
+        "description": "Recycled Poly Mailer 12x16in",
+        "pack_size": 1,
+        "qty": "111",
+        "unit": "pcs",
+        "unit_price": "12.50",
+        "gst_rate": "18",
+        "line_total": "1387.50"
+      }
+    ],
+    "agreed_freight": "250.00",
+    "delivery_window_end": "2026-10-26"
+  },
+  {
+    "po_no": "PO-HLD-2026-0153",
+    "brand": "PranaCare Labs",
+    "supplier": "Malabar Spice & Oil Co",
+    "supplier_gstin": "32AABCM6182L1Z4",
+    "buyer_gstin": "33AAACA7788E1Z4",
+    "lines": [
+      {
+        "sku": "SKU-TRV-501",
+        "description": "Organic Turmeric Finger Grade A 1kg",
+        "pack_size": 1,
+        "qty": "140",
+        "unit": "pcs",
+        "unit_price": "260.00",
+        "gst_rate": "5",
+        "line_total": "36400.00"
+      },
+      {
+        "sku": "SKU-KVR-201",
+        "description": "Cold Pressed Neem Oil 500ml Bottle",
+        "pack_size": 1,
+        "qty": "77",
+        "unit": "pcs",
+        "unit_price": "195.00",
+        "gst_rate": "18",
+        "line_total": "15015.00"
+      }
+    ],
+    "agreed_freight": "0.00",
+    "delivery_window_end": "2026-09-21"
+  },
+  {
+    "po_no": "PO-HLD-2026-0154",
+    "brand": "Aurelia Crafts",
+    "supplier": "Indus Valley Glassworks",
+    "supplier_gstin": "06AABCI2294D1Z7",
+    "buyer_gstin": "27AAACA1122B1Z1",
+    "lines": [
+      {
+        "sku": "SKU-VLC-101",
+        "description": "Whey Isolate Standup Pouch 1kg",
+        "pack_size": 1,
+        "qty": "137",
+        "unit": "pcs",
+        "unit_price": "850.00",
+        "gst_rate": "18",
+        "line_total": "116450.00"
+      }
+    ],
+    "agreed_freight": "1200.00",
+    "delivery_window_end": "2026-11-13"
+  },
+  {
+    "po_no": "PO-HLD-2026-0155",
+    "brand": "Veloce Nutrition",
+    "supplier": "Kalinga Logistics & Crates",
+    "supplier_gstin": "21AABCK5508N1Z3",
+    "buyer_gstin": "27AAACA1122B1Z1",
+    "lines": [
+      {
+        "sku": "SKU-PRN-702",
+        "description": "HDPE Flip-Top Dispensing Cap 28mm",
+        "pack_size": 1,
+        "qty": "61",
+        "unit": "pcs",
+        "unit_price": "6.50",
+        "gst_rate": "18",
+        "line_total": "396.50"
+      },
+      {
+        "sku": "SKU-AUR-801",
+        "description": "Handwoven Jute Gift Hamper Basket",
+        "pack_size": 1,
+        "qty": "120",
+        "unit": "pcs",
+        "unit_price": "165.00",
+        "gst_rate": "12",
+        "line_total": "19800.00"
+      }
+    ],
+    "agreed_freight": "1200.00",
+    "delivery_window_end": "2026-11-17"
+  },
+  {
+    "po_no": "PO-HLD-2026-0156",
+    "brand": "Kaveri Botanics",
+    "supplier": "Aravalli Paper Mills",
+    "supplier_gstin": "08AABCA8841E1Z6",
+    "buyer_gstin": "27AAACA1122B1Z1",
+    "lines": [
+      {
+        "sku": "SKU-PRN-701",
+        "description": "Herbal Handwash Refill Pouch 750ml",
+        "pack_size": 1,
+        "qty": "35",
+        "unit": "pcs",
+        "unit_price": "115.00",
+        "gst_rate": "18",
+        "line_total": "4025.00"
+      }
+    ],
+    "agreed_freight": "1200.00",
+    "delivery_window_end": "2026-11-08"
+  },
+  {
+    "po_no": "PO-HLD-2026-0157",
+    "brand": "Nakshatra Homeware",
+    "supplier": "Cauvery Textile Weavers",
+    "supplier_gstin": "33AABCC1975H1Z0",
+    "buyer_gstin": "33AAACA7788E1Z4",
+    "lines": [
+      {
+        "sku": "SKU-ZST-601",
+        "description": "Sparkling Ginger Kombucha 330ml Can",
+        "pack_size": 1,
+        "qty": "67",
+        "unit": "pcs",
+        "unit_price": "48.00",
+        "gst_rate": "12",
+        "line_total": "3216.00"
+      }
+    ],
+    "agreed_freight": "750.00",
+    "delivery_window_end": "2026-11-24"
+  },
+  {
+    "po_no": "PO-HLD-2026-0158",
+    "brand": "Solstice Apparel",
+    "supplier": "Sahyadri Cold Chain Supplies",
+    "supplier_gstin": "27AABCS6410F1Z2",
+    "buyer_gstin": "27AAACA1122B1Z1",
+    "lines": [
+      {
+        "sku": "SKU-TRV-501",
+        "description": "Organic Turmeric Finger Grade A 1kg",
+        "pack_size": 1,
+        "qty": "97",
+        "unit": "pcs",
+        "unit_price": "260.00",
+        "gst_rate": "5",
+        "line_total": "25220.00"
+      }
+    ],
+    "agreed_freight": "0.00",
+    "delivery_window_end": "2026-11-20"
+  },
+  {
+    "po_no": "PO-HLD-2026-0159",
+    "brand": "Taruver Agro",
+    "supplier": "Brahmaputra Tea & Herbs",
+    "supplier_gstin": "18AABCB4109J1Z5",
+    "buyer_gstin": "07AAACA5566D1Z3",
+    "lines": [
+      {
+        "sku": "SKU-KVR-202",
+        "description": "Ashwagandha Root Powder Tin 250g",
+        "pack_size": 1,
+        "qty": "53",
+        "unit": "pcs",
+        "unit_price": "310.00",
+        "gst_rate": "12",
+        "line_total": "16430.00"
+      }
+    ],
+    "agreed_freight": "0.00",
+    "delivery_window_end": "2026-11-15"
+  },
+  {
+    "po_no": "PO-HLD-2026-0160",
+    "brand": "Zestora Beverages",
+    "supplier": "Shree Ganesh Packaging Pvt Ltd",
+    "supplier_gstin": "27AABCS1429B1Z5",
+    "buyer_gstin": "27AAACA1122B1Z1",
+    "lines": [
+      {
+        "sku": "SKU-NKS-301",
+        "description": "Borosilicate Storage Jar 1200ml",
+        "pack_size": 1,
+        "qty": "99",
+        "unit": "pcs",
+        "unit_price": "145.00",
+        "gst_rate": "18",
+        "line_total": "14355.00"
+      }
+    ],
+    "agreed_freight": "1200.00",
+    "delivery_window_end": "2026-11-25"
+  },
+  {
+    "po_no": "PO-HLD-2026-0161",
+    "brand": "PranaCare Labs",
+    "supplier": "Deccan Polyplast LLP",
+    "supplier_gstin": "29AABCD4812K1Z9",
+    "buyer_gstin": "27AAACA1122B1Z1",
+    "lines": [
+      {
+        "sku": "SKU-AUR-801",
+        "description": "Handwoven Jute Gift Hamper Basket",
+        "pack_size": 1,
+        "qty": "118",
+        "unit": "pcs",
+        "unit_price": "165.00",
+        "gst_rate": "12",
+        "line_total": "19470.00"
+      }
+    ],
+    "agreed_freight": "250.00",
+    "delivery_window_end": "2026-10-26"
+  },
+  {
+    "po_no": "PO-HLD-2026-0162",
+    "brand": "Aurelia Crafts",
+    "supplier": "Narmada Botanicals & Extracts",
+    "supplier_gstin": "24AABCN7731M1Z2",
+    "buyer_gstin": "07AAACA5566D1Z3",
+    "lines": [
+      {
+        "sku": "SKU-NKS-302",
+        "description": "Bamboo Lid Glass Canister Set",
+        "pack_size": 1,
+        "qty": "67",
+        "unit": "pcs",
+        "unit_price": "420.00",
+        "gst_rate": "18",
+        "line_total": "28140.00"
+      }
+    ],
+    "agreed_freight": "450.00",
+    "delivery_window_end": "2026-10-12"
+  },
+  {
+    "po_no": "PO-HLD-2026-0163",
+    "brand": "Veloce Nutrition",
+    "supplier": "Vindhya Corrugators Pvt Ltd",
+    "supplier_gstin": "27AABCV9014R1Z8",
+    "buyer_gstin": "27AAACA1122B1Z1",
+    "lines": [
+      {
+        "sku": "SKU-AUR-802",
+        "description": "Soy Wax Scented Jar Candle 200g",
+        "pack_size": 1,
+        "qty": "138",
+        "unit": "pcs",
+        "unit_price": "210.00",
+        "gst_rate": "18",
+        "line_total": "28980.00"
+      }
+    ],
+    "agreed_freight": "750.00",
+    "delivery_window_end": "2026-10-17"
+  },
+  {
+    "po_no": "PO-HLD-2026-0164",
+    "brand": "Kaveri Botanics",
+    "supplier": "Saraswati Precision Fasteners",
+    "supplier_gstin": "07AABCS3320P1Z1",
+    "buyer_gstin": "07AAACA5566D1Z3",
+    "lines": [
+      {
+        "sku": "SKU-ZST-601",
+        "description": "Sparkling Ginger Kombucha 330ml Can",
+        "pack_size": 1,
+        "qty": "99",
+        "unit": "pcs",
+        "unit_price": "48.00",
+        "gst_rate": "12",
+        "line_total": "4752.00"
+      },
+      {
+        "sku": "SKU-PRN-702",
+        "description": "HDPE Flip-Top Dispensing Cap 28mm",
+        "pack_size": 1,
+        "qty": "44",
+        "unit": "pcs",
+        "unit_price": "6.50",
+        "gst_rate": "18",
+        "line_total": "286.00"
+      }
+    ],
+    "agreed_freight": "1200.00",
+    "delivery_window_end": "2026-09-19"
+  },
+  {
+    "po_no": "PO-HLD-2026-0165",
+    "brand": "Nakshatra Homeware",
+    "supplier": "Malabar Spice & Oil Co",
+    "supplier_gstin": "32AABCM6182L1Z4",
+    "buyer_gstin": "27AAACA1122B1Z1",
+    "lines": [
+      {
+        "sku": "SKU-ZST-601",
+        "description": "Sparkling Ginger Kombucha 330ml Can",
+        "pack_size": 1,
+        "qty": "81",
+        "unit": "pcs",
+        "unit_price": "48.00",
+        "gst_rate": "12",
+        "line_total": "3888.00"
+      },
+      {
+        "sku": "SKU-AUR-802",
+        "description": "Soy Wax Scented Jar Candle 200g",
+        "pack_size": 1,
+        "qty": "74",
+        "unit": "pcs",
+        "unit_price": "210.00",
+        "gst_rate": "18",
+        "line_total": "15540.00"
+      }
+    ],
+    "agreed_freight": "0.00",
+    "delivery_window_end": "2026-11-12"
+  },
+  {
+    "po_no": "PO-HLD-2026-0166",
+    "brand": "Solstice Apparel",
+    "supplier": "Indus Valley Glassworks",
+    "supplier_gstin": "06AABCI2294D1Z7",
+    "buyer_gstin": "27AAACA1122B1Z1",
+    "lines": [
+      {
+        "sku": "SKU-ZST-602",
+        "description": "Corrugated 24-Can Master Carton",
+        "pack_size": 1,
+        "qty": "65",
+        "unit": "pcs",
+        "unit_price": "36.00",
+        "gst_rate": "18",
+        "line_total": "2340.00"
+      },
+      {
+        "sku": "SKU-VLC-101",
+        "description": "Whey Isolate Standup Pouch 1kg",
+        "pack_size": 1,
+        "qty": "109",
+        "unit": "pcs",
+        "unit_price": "850.00",
+        "gst_rate": "18",
+        "line_total": "92650.00"
+      }
+    ],
+    "agreed_freight": "750.00",
+    "delivery_window_end": "2026-10-21"
+  },
+  {
+    "po_no": "PO-HLD-2026-0167",
+    "brand": "Taruver Agro",
+    "supplier": "Kalinga Logistics & Crates",
+    "supplier_gstin": "21AABCK5508N1Z3",
+    "buyer_gstin": "27AAACA1122B1Z1",
+    "lines": [
+      {
+        "sku": "SKU-KVR-201",
+        "description": "Cold Pressed Neem Oil 500ml Bottle",
+        "pack_size": 1,
+        "qty": "93",
+        "unit": "pcs",
+        "unit_price": "195.00",
+        "gst_rate": "18",
+        "line_total": "18135.00"
+      },
+      {
+        "sku": "SKU-PRN-702",
+        "description": "HDPE Flip-Top Dispensing Cap 28mm",
+        "pack_size": 1,
+        "qty": "80",
+        "unit": "pcs",
+        "unit_price": "6.50",
+        "gst_rate": "18",
+        "line_total": "520.00"
+      }
+    ],
+    "agreed_freight": "450.00",
+    "delivery_window_end": "2026-10-31"
+  },
+  {
+    "po_no": "PO-HLD-2026-0168",
+    "brand": "Zestora Beverages",
+    "supplier": "Aravalli Paper Mills",
+    "supplier_gstin": "08AABCA8841E1Z6",
+    "buyer_gstin": "27AAACA1122B1Z1",
+    "lines": [
+      {
+        "sku": "SKU-SLS-402",
+        "description": "Recycled Poly Mailer 12x16in",
+        "pack_size": 1,
+        "qty": "33",
+        "unit": "pcs",
+        "unit_price": "12.50",
+        "gst_rate": "18",
+        "line_total": "412.50"
+      },
+      {
+        "sku": "SKU-SLS-401",
+        "description": "Combed Cotton Crew Tee Blank",
+        "pack_size": 1,
+        "qty": "108",
+        "unit": "pcs",
+        "unit_price": "185.00",
+        "gst_rate": "5",
+        "line_total": "19980.00"
+      }
+    ],
+    "agreed_freight": "250.00",
+    "delivery_window_end": "2026-11-20"
+  },
+  {
+    "po_no": "PO-HLD-2026-0169",
+    "brand": "PranaCare Labs",
+    "supplier": "Cauvery Textile Weavers",
+    "supplier_gstin": "33AABCC1975H1Z0",
+    "buyer_gstin": "33AAACA7788E1Z4",
+    "lines": [
+      {
+        "sku": "SKU-NKS-302",
+        "description": "Bamboo Lid Glass Canister Set",
+        "pack_size": 1,
+        "qty": "148",
+        "unit": "pcs",
+        "unit_price": "420.00",
+        "gst_rate": "18",
+        "line_total": "62160.00"
+      },
+      {
+        "sku": "SKU-TRV-502",
+        "description": "Jaggery Powder Kraft Bag 5kg",
+        "pack_size": 1,
+        "qty": "132",
+        "unit": "pcs",
+        "unit_price": "340.00",
+        "gst_rate": "5",
+        "line_total": "44880.00"
+      }
+    ],
+    "agreed_freight": "1200.00",
+    "delivery_window_end": "2026-10-04"
+  },
+  {
+    "po_no": "PO-HLD-2026-0170",
+    "brand": "Aurelia Crafts",
+    "supplier": "Sahyadri Cold Chain Supplies",
+    "supplier_gstin": "27AABCS6410F1Z2",
+    "buyer_gstin": "33AAACA7788E1Z4",
+    "lines": [
+      {
+        "sku": "SKU-SLS-401",
+        "description": "Combed Cotton Crew Tee Blank",
+        "pack_size": 1,
+        "qty": "147",
+        "unit": "pcs",
+        "unit_price": "185.00",
+        "gst_rate": "5",
+        "line_total": "27195.00"
+      },
+      {
+        "sku": "SKU-NKS-302",
+        "description": "Bamboo Lid Glass Canister Set",
+        "pack_size": 1,
+        "qty": "40",
+        "unit": "pcs",
+        "unit_price": "420.00",
+        "gst_rate": "18",
+        "line_total": "16800.00"
+      }
+    ],
+    "agreed_freight": "750.00",
+    "delivery_window_end": "2026-09-29"
+  },
+  {
+    "po_no": "PO-HLD-2026-0171",
+    "brand": "Veloce Nutrition",
+    "supplier": "Brahmaputra Tea & Herbs",
+    "supplier_gstin": "18AABCB4109J1Z5",
+    "buyer_gstin": "33AAACA7788E1Z4",
+    "lines": [
+      {
+        "sku": "SKU-TRV-501",
+        "description": "Organic Turmeric Finger Grade A 1kg",
+        "pack_size": 1,
+        "qty": "62",
+        "unit": "pcs",
+        "unit_price": "260.00",
+        "gst_rate": "5",
+        "line_total": "16120.00"
+      },
+      {
+        "sku": "SKU-VLC-101",
+        "description": "Whey Isolate Standup Pouch 1kg",
+        "pack_size": 1,
+        "qty": "120",
+        "unit": "pcs",
+        "unit_price": "850.00",
+        "gst_rate": "18",
+        "line_total": "102000.00"
+      }
+    ],
+    "agreed_freight": "1200.00",
+    "delivery_window_end": "2026-10-01"
+  },
+  {
+    "po_no": "PO-HLD-2026-0172",
+    "brand": "Kaveri Botanics",
+    "supplier": "Shree Ganesh Packaging Pvt Ltd",
+    "supplier_gstin": "27AABCS1429B1Z5",
+    "buyer_gstin": "27AAACA1122B1Z1",
+    "lines": [
+      {
+        "sku": "SKU-PRN-702",
+        "description": "HDPE Flip-Top Dispensing Cap 28mm",
+        "pack_size": 1,
+        "qty": "149",
+        "unit": "pcs",
+        "unit_price": "6.50",
+        "gst_rate": "18",
+        "line_total": "968.50"
+      }
+    ],
+    "agreed_freight": "0.00",
+    "delivery_window_end": "2026-09-25"
+  },
+  {
+    "po_no": "PO-HLD-2026-0173",
+    "brand": "Nakshatra Homeware",
+    "supplier": "Deccan Polyplast LLP",
+    "supplier_gstin": "29AABCD4812K1Z9",
+    "buyer_gstin": "33AAACA7788E1Z4",
+    "lines": [
+      {
+        "sku": "SKU-TRV-501",
+        "description": "Organic Turmeric Finger Grade A 1kg",
+        "pack_size": 1,
+        "qty": "145",
+        "unit": "pcs",
+        "unit_price": "260.00",
+        "gst_rate": "5",
+        "line_total": "37700.00"
+      },
+      {
+        "sku": "SKU-SLS-402",
+        "description": "Recycled Poly Mailer 12x16in",
+        "pack_size": 1,
+        "qty": "58",
+        "unit": "pcs",
+        "unit_price": "12.50",
+        "gst_rate": "18",
+        "line_total": "725.00"
+      }
+    ],
+    "agreed_freight": "1200.00",
+    "delivery_window_end": "2026-12-02"
+  },
+  {
+    "po_no": "PO-HLD-2026-0174",
+    "brand": "Solstice Apparel",
+    "supplier": "Narmada Botanicals & Extracts",
+    "supplier_gstin": "24AABCN7731M1Z2",
+    "buyer_gstin": "07AAACA5566D1Z3",
+    "lines": [
+      {
+        "sku": "SKU-SLS-401",
+        "description": "Combed Cotton Crew Tee Blank",
+        "pack_size": 1,
+        "qty": "81",
+        "unit": "pcs",
+        "unit_price": "185.00",
+        "gst_rate": "5",
+        "line_total": "14985.00"
+      },
+      {
+        "sku": "SKU-ZST-601",
+        "description": "Sparkling Ginger Kombucha 330ml Can",
+        "pack_size": 1,
+        "qty": "114",
+        "unit": "pcs",
+        "unit_price": "48.00",
+        "gst_rate": "12",
+        "line_total": "5472.00"
+      }
+    ],
+    "agreed_freight": "450.00",
+    "delivery_window_end": "2026-09-23"
+  },
+  {
+    "po_no": "PO-HLD-2026-0175",
+    "brand": "Taruver Agro",
+    "supplier": "Vindhya Corrugators Pvt Ltd",
+    "supplier_gstin": "27AABCV9014R1Z8",
+    "buyer_gstin": "33AAACA7788E1Z4",
+    "lines": [
+      {
+        "sku": "SKU-TRV-501",
+        "description": "Organic Turmeric Finger Grade A 1kg",
+        "pack_size": 1,
+        "qty": "108",
+        "unit": "pcs",
+        "unit_price": "260.00",
+        "gst_rate": "5",
+        "line_total": "28080.00"
+      }
+    ],
+    "agreed_freight": "250.00",
+    "delivery_window_end": "2026-10-15"
+  },
+  {
+    "po_no": "PO-HLD-2026-0176",
+    "brand": "Zestora Beverages",
+    "supplier": "Saraswati Precision Fasteners",
+    "supplier_gstin": "07AABCS3320P1Z1",
+    "buyer_gstin": "07AAACA5566D1Z3",
+    "lines": [
+      {
+        "sku": "SKU-NKS-302",
+        "description": "Bamboo Lid Glass Canister Set",
+        "pack_size": 1,
+        "qty": "132",
+        "unit": "pcs",
+        "unit_price": "420.00",
+        "gst_rate": "18",
+        "line_total": "55440.00"
+      },
+      {
+        "sku": "SKU-AUR-802",
+        "description": "Soy Wax Scented Jar Candle 200g",
+        "pack_size": 1,
+        "qty": "36",
+        "unit": "pcs",
+        "unit_price": "210.00",
+        "gst_rate": "18",
+        "line_total": "7560.00"
+      }
+    ],
+    "agreed_freight": "750.00",
+    "delivery_window_end": "2026-11-08"
+  },
+  {
+    "po_no": "PO-HLD-2026-0177",
+    "brand": "PranaCare Labs",
+    "supplier": "Malabar Spice & Oil Co",
+    "supplier_gstin": "32AABCM6182L1Z4",
+    "buyer_gstin": "33AAACA7788E1Z4",
+    "lines": [
+      {
+        "sku": "SKU-ZST-601",
+        "description": "Sparkling Ginger Kombucha 330ml Can",
+        "pack_size": 1,
+        "qty": "105",
+        "unit": "pcs",
+        "unit_price": "48.00",
+        "gst_rate": "12",
+        "line_total": "5040.00"
+      },
+      {
+        "sku": "SKU-NKS-302",
+        "description": "Bamboo Lid Glass Canister Set",
+        "pack_size": 1,
+        "qty": "92",
+        "unit": "pcs",
+        "unit_price": "420.00",
+        "gst_rate": "18",
+        "line_total": "38640.00"
+      }
+    ],
+    "agreed_freight": "250.00",
+    "delivery_window_end": "2026-11-10"
+  },
+  {
+    "po_no": "PO-HLD-2026-0178",
+    "brand": "Aurelia Crafts",
+    "supplier": "Indus Valley Glassworks",
+    "supplier_gstin": "06AABCI2294D1Z7",
+    "buyer_gstin": "27AAACA1122B1Z1",
+    "lines": [
+      {
+        "sku": "SKU-PRN-701",
+        "description": "Herbal Handwash Refill Pouch 750ml",
+        "pack_size": 1,
+        "qty": "81",
+        "unit": "pcs",
+        "unit_price": "115.00",
+        "gst_rate": "18",
+        "line_total": "9315.00"
+      }
+    ],
+    "agreed_freight": "750.00",
+    "delivery_window_end": "2026-09-28"
+  },
+  {
+    "po_no": "PO-HLD-2026-0179",
+    "brand": "Veloce Nutrition",
+    "supplier": "Kalinga Logistics & Crates",
+    "supplier_gstin": "21AABCK5508N1Z3",
+    "buyer_gstin": "33AAACA7788E1Z4",
+    "lines": [
+      {
+        "sku": "SKU-VLC-101",
+        "description": "Whey Isolate Standup Pouch 1kg",
+        "pack_size": 1,
+        "qty": "20",
+        "unit": "pcs",
+        "unit_price": "850.00",
+        "gst_rate": "18",
+        "line_total": "17000.00"
+      },
+      {
+        "sku": "SKU-VLC-102",
+        "description": "Electrolyte Sachet Box 30ct",
+        "pack_size": 1,
+        "qty": "60",
+        "unit": "pcs",
+        "unit_price": "240.00",
+        "gst_rate": "12",
+        "line_total": "14400.00"
+      }
+    ],
+    "agreed_freight": "450.00",
+    "delivery_window_end": "2026-11-15"
+  },
+  {
+    "po_no": "PO-HLD-2026-0180",
+    "brand": "Kaveri Botanics",
+    "supplier": "Aravalli Paper Mills",
+    "supplier_gstin": "08AABCA8841E1Z6",
+    "buyer_gstin": "29AAACA3344C1Z2",
+    "lines": [
+      {
+        "sku": "SKU-SLS-402",
+        "description": "Recycled Poly Mailer 12x16in",
+        "pack_size": 1,
+        "qty": "113",
+        "unit": "pcs",
+        "unit_price": "12.50",
+        "gst_rate": "18",
+        "line_total": "1412.50"
+      }
+    ],
+    "agreed_freight": "1200.00",
+    "delivery_window_end": "2026-11-12"
+  },
+  {
+    "po_no": "PO-HLD-2026-0181",
+    "brand": "Nakshatra Homeware",
+    "supplier": "Cauvery Textile Weavers",
+    "supplier_gstin": "33AABCC1975H1Z0",
+    "buyer_gstin": "07AAACA5566D1Z3",
+    "lines": [
+      {
+        "sku": "SKU-SLS-402",
+        "description": "Recycled Poly Mailer 12x16in",
+        "pack_size": 1,
+        "qty": "22",
+        "unit": "pcs",
+        "unit_price": "12.50",
+        "gst_rate": "18",
+        "line_total": "275.00"
+      }
+    ],
+    "agreed_freight": "450.00",
+    "delivery_window_end": "2026-11-03"
+  },
+  {
+    "po_no": "PO-HLD-2026-0182",
+    "brand": "Solstice Apparel",
+    "supplier": "Sahyadri Cold Chain Supplies",
+    "supplier_gstin": "27AABCS6410F1Z2",
+    "buyer_gstin": "29AAACA3344C1Z2",
+    "lines": [
+      {
+        "sku": "SKU-ZST-601",
+        "description": "Sparkling Ginger Kombucha 330ml Can",
+        "pack_size": 1,
+        "qty": "23",
+        "unit": "pcs",
+        "unit_price": "48.00",
+        "gst_rate": "12",
+        "line_total": "1104.00"
+      }
+    ],
+    "agreed_freight": "1200.00",
+    "delivery_window_end": "2026-11-26"
+  },
+  {
+    "po_no": "PO-HLD-2026-0183",
+    "brand": "Taruver Agro",
+    "supplier": "Brahmaputra Tea & Herbs",
+    "supplier_gstin": "18AABCB4109J1Z5",
+    "buyer_gstin": "07AAACA5566D1Z3",
+    "lines": [
+      {
+        "sku": "SKU-VLC-101",
+        "description": "Whey Isolate Standup Pouch 1kg",
+        "pack_size": 1,
+        "qty": "101",
+        "unit": "pcs",
+        "unit_price": "850.00",
+        "gst_rate": "18",
+        "line_total": "85850.00"
+      }
+    ],
+    "agreed_freight": "450.00",
+    "delivery_window_end": "2026-11-15"
+  },
+  {
+    "po_no": "PO-HLD-2026-0184",
+    "brand": "Zestora Beverages",
+    "supplier": "Shree Ganesh Packaging Pvt Ltd",
+    "supplier_gstin": "27AABCS1429B1Z5",
+    "buyer_gstin": "27AAACA1122B1Z1",
+    "lines": [
+      {
+        "sku": "SKU-VLC-102",
+        "description": "Electrolyte Sachet Box 30ct",
+        "pack_size": 1,
+        "qty": "131",
+        "unit": "pcs",
+        "unit_price": "240.00",
+        "gst_rate": "12",
+        "line_total": "31440.00"
+      }
+    ],
+    "agreed_freight": "450.00",
+    "delivery_window_end": "2026-10-27"
+  },
+  {
+    "po_no": "PO-HLD-2026-0185",
+    "brand": "PranaCare Labs",
+    "supplier": "Deccan Polyplast LLP",
+    "supplier_gstin": "29AABCD4812K1Z9",
+    "buyer_gstin": "29AAACA3344C1Z2",
+    "lines": [
+      {
+        "sku": "SKU-VLC-102",
+        "description": "Electrolyte Sachet Box 30ct",
+        "pack_size": 1,
+        "qty": "138",
+        "unit": "pcs",
+        "unit_price": "240.00",
+        "gst_rate": "12",
+        "line_total": "33120.00"
+      }
+    ],
+    "agreed_freight": "0.00",
+    "delivery_window_end": "2026-11-14"
+  },
+  {
+    "po_no": "PO-HLD-2026-0186",
+    "brand": "Aurelia Crafts",
+    "supplier": "Narmada Botanicals & Extracts",
+    "supplier_gstin": "24AABCN7731M1Z2",
+    "buyer_gstin": "33AAACA7788E1Z4",
+    "lines": [
+      {
+        "sku": "SKU-ZST-602",
+        "description": "Corrugated 24-Can Master Carton",
+        "pack_size": 1,
+        "qty": "21",
+        "unit": "pcs",
+        "unit_price": "36.00",
+        "gst_rate": "18",
+        "line_total": "756.00"
+      }
+    ],
+    "agreed_freight": "750.00",
+    "delivery_window_end": "2026-11-13"
+  },
+  {
+    "po_no": "PO-HLD-2026-0187",
+    "brand": "Veloce Nutrition",
+    "supplier": "Vindhya Corrugators Pvt Ltd",
+    "supplier_gstin": "27AABCV9014R1Z8",
+    "buyer_gstin": "07AAACA5566D1Z3",
+    "lines": [
+      {
+        "sku": "SKU-KVR-201",
+        "description": "Cold Pressed Neem Oil 500ml Bottle",
+        "pack_size": 1,
+        "qty": "52",
+        "unit": "pcs",
+        "unit_price": "195.00",
+        "gst_rate": "18",
+        "line_total": "10140.00"
+      }
+    ],
+    "agreed_freight": "750.00",
+    "delivery_window_end": "2026-11-10"
+  },
+  {
+    "po_no": "PO-HLD-2026-0188",
+    "brand": "Kaveri Botanics",
+    "supplier": "Saraswati Precision Fasteners",
+    "supplier_gstin": "07AABCS3320P1Z1",
+    "buyer_gstin": "27AAACA1122B1Z1",
+    "lines": [
+      {
+        "sku": "SKU-KVR-202",
+        "description": "Ashwagandha Root Powder Tin 250g",
+        "pack_size": 1,
+        "qty": "57",
+        "unit": "pcs",
+        "unit_price": "310.00",
+        "gst_rate": "12",
+        "line_total": "17670.00"
+      }
+    ],
+    "agreed_freight": "450.00",
+    "delivery_window_end": "2026-10-29"
+  },
+  {
+    "po_no": "PO-HLD-2026-0189",
+    "brand": "Nakshatra Homeware",
+    "supplier": "Malabar Spice & Oil Co",
+    "supplier_gstin": "32AABCM6182L1Z4",
+    "buyer_gstin": "07AAACA5566D1Z3",
+    "lines": [
+      {
+        "sku": "SKU-ZST-602",
+        "description": "Corrugated 24-Can Master Carton",
+        "pack_size": 1,
+        "qty": "109",
+        "unit": "pcs",
+        "unit_price": "36.00",
+        "gst_rate": "18",
+        "line_total": "3924.00"
+      }
+    ],
+    "agreed_freight": "750.00",
+    "delivery_window_end": "2026-11-12"
+  },
+  {
+    "po_no": "PO-HLD-2026-0190",
+    "brand": "Solstice Apparel",
+    "supplier": "Indus Valley Glassworks",
+    "supplier_gstin": "06AABCI2294D1Z7",
+    "buyer_gstin": "33AAACA7788E1Z4",
+    "lines": [
+      {
+        "sku": "SKU-PRN-702",
+        "description": "HDPE Flip-Top Dispensing Cap 28mm",
+        "pack_size": 1,
+        "qty": "54",
+        "unit": "pcs",
+        "unit_price": "6.50",
+        "gst_rate": "18",
+        "line_total": "351.00"
+      }
+    ],
+    "agreed_freight": "750.00",
+    "delivery_window_end": "2026-12-03"
+  },
+  {
+    "po_no": "PO-HLD-2026-0191",
+    "brand": "Taruver Agro",
+    "supplier": "Kalinga Logistics & Crates",
+    "supplier_gstin": "21AABCK5508N1Z3",
+    "buyer_gstin": "07AAACA5566D1Z3",
+    "lines": [
+      {
+        "sku": "SKU-TRV-502",
+        "description": "Jaggery Powder Kraft Bag 5kg",
+        "pack_size": 1,
+        "qty": "82",
+        "unit": "pcs",
+        "unit_price": "340.00",
+        "gst_rate": "5",
+        "line_total": "27880.00"
+      },
+      {
+        "sku": "SKU-SLS-402",
+        "description": "Recycled Poly Mailer 12x16in",
+        "pack_size": 1,
+        "qty": "47",
+        "unit": "pcs",
+        "unit_price": "12.50",
+        "gst_rate": "18",
+        "line_total": "587.50"
+      }
+    ],
+    "agreed_freight": "250.00",
+    "delivery_window_end": "2026-12-01"
+  },
+  {
+    "po_no": "PO-HLD-2026-0192",
+    "brand": "Zestora Beverages",
+    "supplier": "Aravalli Paper Mills",
+    "supplier_gstin": "08AABCA8841E1Z6",
+    "buyer_gstin": "29AAACA3344C1Z2",
+    "lines": [
+      {
+        "sku": "SKU-ZST-602",
+        "description": "Corrugated 24-Can Master Carton",
+        "pack_size": 1,
+        "qty": "53",
+        "unit": "pcs",
+        "unit_price": "36.00",
+        "gst_rate": "18",
+        "line_total": "1908.00"
+      }
+    ],
+    "agreed_freight": "1200.00",
+    "delivery_window_end": "2026-10-24"
+  },
+  {
+    "po_no": "PO-HLD-2026-0193",
+    "brand": "PranaCare Labs",
+    "supplier": "Cauvery Textile Weavers",
+    "supplier_gstin": "33AABCC1975H1Z0",
+    "buyer_gstin": "07AAACA5566D1Z3",
+    "lines": [
+      {
+        "sku": "SKU-PRN-702",
+        "description": "HDPE Flip-Top Dispensing Cap 28mm",
+        "pack_size": 1,
+        "qty": "88",
+        "unit": "pcs",
+        "unit_price": "6.50",
+        "gst_rate": "18",
+        "line_total": "572.00"
+      },
+      {
+        "sku": "SKU-VLC-101",
+        "description": "Whey Isolate Standup Pouch 1kg",
+        "pack_size": 1,
+        "qty": "139",
+        "unit": "pcs",
+        "unit_price": "850.00",
+        "gst_rate": "18",
+        "line_total": "118150.00"
+      }
+    ],
+    "agreed_freight": "0.00",
+    "delivery_window_end": "2026-11-21"
+  },
+  {
+    "po_no": "PO-HLD-2026-0194",
+    "brand": "Aurelia Crafts",
+    "supplier": "Sahyadri Cold Chain Supplies",
+    "supplier_gstin": "27AABCS6410F1Z2",
+    "buyer_gstin": "29AAACA3344C1Z2",
+    "lines": [
+      {
+        "sku": "SKU-ZST-601",
+        "description": "Sparkling Ginger Kombucha 330ml Can",
+        "pack_size": 1,
+        "qty": "132",
+        "unit": "pcs",
+        "unit_price": "48.00",
+        "gst_rate": "12",
+        "line_total": "6336.00"
+      }
+    ],
+    "agreed_freight": "450.00",
+    "delivery_window_end": "2026-11-16"
+  },
+  {
+    "po_no": "PO-HLD-2026-0195",
+    "brand": "Veloce Nutrition",
+    "supplier": "Brahmaputra Tea & Herbs",
+    "supplier_gstin": "18AABCB4109J1Z5",
+    "buyer_gstin": "27AAACA1122B1Z1",
+    "lines": [
+      {
+        "sku": "SKU-ZST-602",
+        "description": "Corrugated 24-Can Master Carton",
+        "pack_size": 1,
+        "qty": "70",
+        "unit": "pcs",
+        "unit_price": "36.00",
+        "gst_rate": "18",
+        "line_total": "2520.00"
+      }
+    ],
+    "agreed_freight": "250.00",
+    "delivery_window_end": "2026-09-22"
+  },
+  {
+    "po_no": "PO-HLD-2026-0196",
+    "brand": "Kaveri Botanics",
+    "supplier": "Shree Ganesh Packaging Pvt Ltd",
+    "supplier_gstin": "27AABCS1429B1Z5",
+    "buyer_gstin": "07AAACA5566D1Z3",
+    "lines": [
+      {
+        "sku": "SKU-VLC-101",
+        "description": "Whey Isolate Standup Pouch 1kg",
+        "pack_size": 1,
+        "qty": "360",
+        "unit": "pcs",
+        "unit_price": "850.00",
+        "gst_rate": "18",
+        "line_total": "306000.00"
+      }
+    ],
+    "agreed_freight": "450.00",
+    "delivery_window_end": "2026-11-21"
+  },
+  {
+    "po_no": "PO-HLD-2026-0197",
+    "brand": "Nakshatra Homeware",
+    "supplier": "Deccan Polyplast LLP",
+    "supplier_gstin": "29AABCD4812K1Z9",
+    "buyer_gstin": "07AAACA5566D1Z3",
+    "lines": [
+      {
+        "sku": "SKU-AUR-801",
+        "description": "Handwoven Jute Gift Hamper Basket",
+        "pack_size": 1,
+        "qty": "51",
+        "unit": "pcs",
+        "unit_price": "165.00",
+        "gst_rate": "12",
+        "line_total": "8415.00"
+      },
+      {
+        "sku": "SKU-NKS-301",
+        "description": "Borosilicate Storage Jar 1200ml",
+        "pack_size": 1,
+        "qty": "142",
+        "unit": "pcs",
+        "unit_price": "145.00",
+        "gst_rate": "18",
+        "line_total": "20590.00"
+      }
+    ],
+    "agreed_freight": "0.00",
+    "delivery_window_end": "2026-11-22"
+  },
+  {
+    "po_no": "PO-HLD-2026-0198",
+    "brand": "Solstice Apparel",
+    "supplier": "Narmada Botanicals & Extracts",
+    "supplier_gstin": "24AABCN7731M1Z2",
+    "buyer_gstin": "27AAACA1122B1Z1",
+    "lines": [
+      {
+        "sku": "SKU-VLC-102",
+        "description": "Electrolyte Sachet Box 30ct",
+        "pack_size": 1,
+        "qty": "111",
+        "unit": "pcs",
+        "unit_price": "240.00",
+        "gst_rate": "12",
+        "line_total": "26640.00"
+      }
+    ],
+    "agreed_freight": "0.00",
+    "delivery_window_end": "2026-11-16"
+  },
+  {
+    "po_no": "PO-HLD-2026-0199",
+    "brand": "Taruver Agro",
+    "supplier": "Vindhya Corrugators Pvt Ltd",
+    "supplier_gstin": "27AABCV9014R1Z8",
+    "buyer_gstin": "27AAACA1122B1Z1",
+    "lines": [
+      {
+        "sku": "SKU-SLS-402",
+        "description": "Recycled Poly Mailer 12x16in",
+        "pack_size": 1,
+        "qty": "146",
+        "unit": "pcs",
+        "unit_price": "12.50",
+        "gst_rate": "18",
+        "line_total": "1825.00"
+      }
+    ],
+    "agreed_freight": "1200.00",
+    "delivery_window_end": "2026-11-01"
+  },
+  {
+    "po_no": "PO-HLD-2026-0200",
+    "brand": "Zestora Beverages",
+    "supplier": "Saraswati Precision Fasteners",
+    "supplier_gstin": "07AABCS3320P1Z1",
+    "buyer_gstin": "29AAACA3344C1Z2",
+    "lines": [
+      {
+        "sku": "SKU-VLC-101",
+        "description": "Whey Isolate Standup Pouch 1kg",
+        "pack_size": 1,
+        "qty": "75",
+        "unit": "pcs",
+        "unit_price": "850.00",
+        "gst_rate": "18",
+        "line_total": "63750.00"
+      },
+      {
+        "sku": "SKU-KVR-201",
+        "description": "Cold Pressed Neem Oil 500ml Bottle",
+        "pack_size": 1,
+        "qty": "79",
+        "unit": "pcs",
+        "unit_price": "195.00",
+        "gst_rate": "18",
+        "line_total": "15405.00"
+      }
+    ],
+    "agreed_freight": "0.00",
+    "delivery_window_end": "2026-10-17"
+  },
+  {
+    "po_no": "PO-HLD-2026-0201",
+    "brand": "PranaCare Labs",
+    "supplier": "Malabar Spice & Oil Co",
+    "supplier_gstin": "32AABCM6182L1Z4",
+    "buyer_gstin": "33AAACA7788E1Z4",
+    "lines": [
+      {
+        "sku": "SKU-PRN-701",
+        "description": "Herbal Handwash Refill Pouch 750ml",
+        "pack_size": 1,
+        "qty": "108",
+        "unit": "pcs",
+        "unit_price": "115.00",
+        "gst_rate": "18",
+        "line_total": "12420.00"
+      },
+      {
+        "sku": "SKU-KVR-202",
+        "description": "Ashwagandha Root Powder Tin 250g",
+        "pack_size": 1,
+        "qty": "120",
+        "unit": "pcs",
+        "unit_price": "310.00",
+        "gst_rate": "12",
+        "line_total": "37200.00"
+      }
+    ],
+    "agreed_freight": "0.00",
+    "delivery_window_end": "2026-11-30"
+  },
+  {
+    "po_no": "PO-HLD-2026-0202",
+    "brand": "Aurelia Crafts",
+    "supplier": "Indus Valley Glassworks",
+    "supplier_gstin": "06AABCI2294D1Z7",
+    "buyer_gstin": "27AAACA1122B1Z1",
+    "lines": [
+      {
+        "sku": "SKU-SLS-402",
+        "description": "Recycled Poly Mailer 12x16in",
+        "pack_size": 1,
+        "qty": "94",
+        "unit": "pcs",
+        "unit_price": "12.50",
+        "gst_rate": "18",
+        "line_total": "1175.00"
+      }
+    ],
+    "agreed_freight": "750.00",
+    "delivery_window_end": "2026-10-01"
+  },
+  {
+    "po_no": "PO-HLD-2026-0203",
+    "brand": "Veloce Nutrition",
+    "supplier": "Kalinga Logistics & Crates",
+    "supplier_gstin": "21AABCK5508N1Z3",
+    "buyer_gstin": "33AAACA7788E1Z4",
+    "lines": [
+      {
+        "sku": "SKU-AUR-801",
+        "description": "Handwoven Jute Gift Hamper Basket",
+        "pack_size": 1,
+        "qty": "116",
+        "unit": "pcs",
+        "unit_price": "165.00",
+        "gst_rate": "12",
+        "line_total": "19140.00"
+      },
+      {
+        "sku": "SKU-PRN-702",
+        "description": "HDPE Flip-Top Dispensing Cap 28mm",
+        "pack_size": 1,
+        "qty": "146",
+        "unit": "pcs",
+        "unit_price": "6.50",
+        "gst_rate": "18",
+        "line_total": "949.00"
+      }
+    ],
+    "agreed_freight": "0.00",
+    "delivery_window_end": "2026-11-04"
+  },
+  {
+    "po_no": "PO-HLD-2026-0204",
+    "brand": "Kaveri Botanics",
+    "supplier": "Aravalli Paper Mills",
+    "supplier_gstin": "08AABCA8841E1Z6",
+    "buyer_gstin": "29AAACA3344C1Z2",
+    "lines": [
+      {
+        "sku": "SKU-ZST-601",
+        "description": "Sparkling Ginger Kombucha 330ml Can",
+        "pack_size": 1,
+        "qty": "118",
+        "unit": "pcs",
+        "unit_price": "48.00",
+        "gst_rate": "12",
+        "line_total": "5664.00"
+      },
+      {
+        "sku": "SKU-AUR-801",
+        "description": "Handwoven Jute Gift Hamper Basket",
+        "pack_size": 1,
+        "qty": "129",
+        "unit": "pcs",
+        "unit_price": "165.00",
+        "gst_rate": "12",
+        "line_total": "21285.00"
+      }
+    ],
+    "agreed_freight": "0.00",
+    "delivery_window_end": "2026-10-16"
+  },
+  {
+    "po_no": "PO-HLD-2026-0205",
+    "brand": "Nakshatra Homeware",
+    "supplier": "Cauvery Textile Weavers",
+    "supplier_gstin": "33AABCC1975H1Z0",
+    "buyer_gstin": "07AAACA5566D1Z3",
+    "lines": [
+      {
+        "sku": "SKU-KVR-201",
+        "description": "Cold Pressed Neem Oil 500ml Bottle",
+        "pack_size": 1,
+        "qty": "45",
+        "unit": "pcs",
+        "unit_price": "195.00",
+        "gst_rate": "18",
+        "line_total": "8775.00"
+      }
+    ],
+    "agreed_freight": "450.00",
+    "delivery_window_end": "2026-10-17"
+  },
+  {
+    "po_no": "PO-HLD-2026-0206",
+    "brand": "Solstice Apparel",
+    "supplier": "Sahyadri Cold Chain Supplies",
+    "supplier_gstin": "27AABCS6410F1Z2",
+    "buyer_gstin": "27AAACA1122B1Z1",
+    "lines": [
+      {
+        "sku": "SKU-VLC-102",
+        "description": "Electrolyte Sachet Box 30ct",
+        "pack_size": 1,
+        "qty": "126",
+        "unit": "pcs",
+        "unit_price": "240.00",
+        "gst_rate": "12",
+        "line_total": "30240.00"
+      },
+      {
+        "sku": "SKU-KVR-201",
+        "description": "Cold Pressed Neem Oil 500ml Bottle",
+        "pack_size": 1,
+        "qty": "100",
+        "unit": "pcs",
+        "unit_price": "195.00",
+        "gst_rate": "18",
+        "line_total": "19500.00"
+      }
+    ],
+    "agreed_freight": "1200.00",
+    "delivery_window_end": "2026-11-10"
+  },
+  {
+    "po_no": "PO-HLD-2026-0207",
+    "brand": "Taruver Agro",
+    "supplier": "Brahmaputra Tea & Herbs",
+    "supplier_gstin": "18AABCB4109J1Z5",
+    "buyer_gstin": "07AAACA5566D1Z3",
+    "lines": [
+      {
+        "sku": "SKU-NKS-302",
+        "description": "Bamboo Lid Glass Canister Set",
+        "pack_size": 1,
+        "qty": "43",
+        "unit": "pcs",
+        "unit_price": "420.00",
+        "gst_rate": "18",
+        "line_total": "18060.00"
+      },
+      {
+        "sku": "SKU-ZST-602",
+        "description": "Corrugated 24-Can Master Carton",
+        "pack_size": 1,
+        "qty": "127",
+        "unit": "pcs",
+        "unit_price": "36.00",
+        "gst_rate": "18",
+        "line_total": "4572.00"
+      }
+    ],
+    "agreed_freight": "250.00",
+    "delivery_window_end": "2026-10-20"
+  },
+  {
+    "po_no": "PO-HLD-2026-0208",
+    "brand": "Zestora Beverages",
+    "supplier": "Shree Ganesh Packaging Pvt Ltd",
+    "supplier_gstin": "27AABCS1429B1Z5",
+    "buyer_gstin": "29AAACA3344C1Z2",
+    "lines": [
+      {
+        "sku": "SKU-AUR-802",
+        "description": "Soy Wax Scented Jar Candle 200g",
+        "pack_size": 1,
+        "qty": "20",
+        "unit": "pcs",
+        "unit_price": "210.00",
+        "gst_rate": "18",
+        "line_total": "4200.00"
+      },
+      {
+        "sku": "SKU-VLC-102",
+        "description": "Electrolyte Sachet Box 30ct",
+        "pack_size": 1,
+        "qty": "23",
+        "unit": "pcs",
+        "unit_price": "240.00",
+        "gst_rate": "12",
+        "line_total": "5520.00"
+      }
+    ],
+    "agreed_freight": "450.00",
+    "delivery_window_end": "2026-11-17"
+  },
+  {
+    "po_no": "PO-HLD-2026-0209",
+    "brand": "PranaCare Labs",
+    "supplier": "Deccan Polyplast LLP",
+    "supplier_gstin": "29AABCD4812K1Z9",
+    "buyer_gstin": "29AAACA3344C1Z2",
+    "lines": [
+      {
+        "sku": "SKU-AUR-801",
+        "description": "Handwoven Jute Gift Hamper Basket",
+        "pack_size": 1,
+        "qty": "102",
+        "unit": "pcs",
+        "unit_price": "165.00",
+        "gst_rate": "12",
+        "line_total": "16830.00"
+      },
+      {
+        "sku": "SKU-SLS-401",
+        "description": "Combed Cotton Crew Tee Blank",
+        "pack_size": 1,
+        "qty": "114",
+        "unit": "pcs",
+        "unit_price": "185.00",
+        "gst_rate": "5",
+        "line_total": "21090.00"
+      }
+    ],
+    "agreed_freight": "250.00",
+    "delivery_window_end": "2026-11-07"
+  },
+  {
+    "po_no": "PO-HLD-2026-0210",
+    "brand": "Aurelia Crafts",
+    "supplier": "Narmada Botanicals & Extracts",
+    "supplier_gstin": "24AABCN7731M1Z2",
+    "buyer_gstin": "33AAACA7788E1Z4",
+    "lines": [
+      {
+        "sku": "SKU-AUR-801",
+        "description": "Handwoven Jute Gift Hamper Basket",
+        "pack_size": 1,
+        "qty": "20",
+        "unit": "pcs",
+        "unit_price": "165.00",
+        "gst_rate": "12",
+        "line_total": "3300.00"
+      },
+      {
+        "sku": "SKU-NKS-301",
+        "description": "Borosilicate Storage Jar 1200ml",
+        "pack_size": 1,
+        "qty": "74",
+        "unit": "pcs",
+        "unit_price": "145.00",
+        "gst_rate": "18",
+        "line_total": "10730.00"
+      }
+    ],
+    "agreed_freight": "750.00",
+    "delivery_window_end": "2026-11-18"
+  },
+  {
+    "po_no": "PO-HLD-2026-0211",
+    "brand": "Veloce Nutrition",
+    "supplier": "Vindhya Corrugators Pvt Ltd",
+    "supplier_gstin": "27AABCV9014R1Z8",
+    "buyer_gstin": "33AAACA7788E1Z4",
+    "lines": [
+      {
+        "sku": "SKU-ZST-602",
+        "description": "Corrugated 24-Can Master Carton",
+        "pack_size": 1,
+        "qty": "107",
+        "unit": "pcs",
+        "unit_price": "36.00",
+        "gst_rate": "18",
+        "line_total": "3852.00"
+      }
+    ],
+    "agreed_freight": "750.00",
+    "delivery_window_end": "2026-10-09"
+  },
+  {
+    "po_no": "PO-HLD-2026-0212",
+    "brand": "Kaveri Botanics",
+    "supplier": "Saraswati Precision Fasteners",
+    "supplier_gstin": "07AABCS3320P1Z1",
+    "buyer_gstin": "29AAACA3344C1Z2",
+    "lines": [
+      {
+        "sku": "SKU-VLC-101",
+        "description": "Whey Isolate Standup Pouch 1kg",
+        "pack_size": 1,
+        "qty": "94",
+        "unit": "pcs",
+        "unit_price": "850.00",
+        "gst_rate": "18",
+        "line_total": "79900.00"
+      }
+    ],
+    "agreed_freight": "450.00",
+    "delivery_window_end": "2026-12-04"
+  },
+  {
+    "po_no": "PO-HLD-2026-0213",
+    "brand": "Nakshatra Homeware",
+    "supplier": "Malabar Spice & Oil Co",
+    "supplier_gstin": "32AABCM6182L1Z4",
+    "buyer_gstin": "07AAACA5566D1Z3",
+    "lines": [
+      {
+        "sku": "SKU-TRV-502",
+        "description": "Jaggery Powder Kraft Bag 5kg",
+        "pack_size": 1,
+        "qty": "39",
+        "unit": "pcs",
+        "unit_price": "340.00",
+        "gst_rate": "5",
+        "line_total": "13260.00"
+      }
+    ],
+    "agreed_freight": "0.00",
+    "delivery_window_end": "2026-10-24"
+  },
+  {
+    "po_no": "PO-HLD-2026-0214",
+    "brand": "Solstice Apparel",
+    "supplier": "Indus Valley Glassworks",
+    "supplier_gstin": "06AABCI2294D1Z7",
+    "buyer_gstin": "07AAACA5566D1Z3",
+    "lines": [
+      {
+        "sku": "SKU-NKS-301",
+        "description": "Borosilicate Storage Jar 1200ml",
+        "pack_size": 1,
+        "qty": "55",
+        "unit": "pcs",
+        "unit_price": "145.00",
+        "gst_rate": "18",
+        "line_total": "7975.00"
+      },
+      {
+        "sku": "SKU-VLC-102",
+        "description": "Electrolyte Sachet Box 30ct",
+        "pack_size": 1,
+        "qty": "114",
+        "unit": "pcs",
+        "unit_price": "240.00",
+        "gst_rate": "12",
+        "line_total": "27360.00"
+      }
+    ],
+    "agreed_freight": "0.00",
+    "delivery_window_end": "2026-11-21"
+  },
+  {
+    "po_no": "PO-HLD-2026-0215",
+    "brand": "Taruver Agro",
+    "supplier": "Kalinga Logistics & Crates",
+    "supplier_gstin": "21AABCK5508N1Z3",
+    "buyer_gstin": "29AAACA3344C1Z2",
+    "lines": [
+      {
+        "sku": "SKU-KVR-201",
+        "description": "Cold Pressed Neem Oil 500ml Bottle",
+        "pack_size": 1,
+        "qty": "115",
+        "unit": "pcs",
+        "unit_price": "195.00",
+        "gst_rate": "18",
+        "line_total": "22425.00"
+      }
+    ],
+    "agreed_freight": "250.00",
+    "delivery_window_end": "2026-10-27"
+  },
+  {
+    "po_no": "PO-HLD-2026-0216",
+    "brand": "Zestora Beverages",
+    "supplier": "Aravalli Paper Mills",
+    "supplier_gstin": "08AABCA8841E1Z6",
+    "buyer_gstin": "07AAACA5566D1Z3",
+    "lines": [
+      {
+        "sku": "SKU-SLS-401",
+        "description": "Combed Cotton Crew Tee Blank",
+        "pack_size": 1,
+        "qty": "133",
+        "unit": "pcs",
+        "unit_price": "185.00",
+        "gst_rate": "5",
+        "line_total": "24605.00"
+      },
+      {
+        "sku": "SKU-PRN-701",
+        "description": "Herbal Handwash Refill Pouch 750ml",
+        "pack_size": 1,
+        "qty": "115",
+        "unit": "pcs",
+        "unit_price": "115.00",
+        "gst_rate": "18",
+        "line_total": "13225.00"
+      }
+    ],
+    "agreed_freight": "450.00",
+    "delivery_window_end": "2026-10-08"
+  },
+  {
+    "po_no": "PO-HLD-2026-0217",
+    "brand": "PranaCare Labs",
+    "supplier": "Cauvery Textile Weavers",
+    "supplier_gstin": "33AABCC1975H1Z0",
+    "buyer_gstin": "29AAACA3344C1Z2",
+    "lines": [
+      {
+        "sku": "SKU-AUR-802",
+        "description": "Soy Wax Scented Jar Candle 200g",
+        "pack_size": 1,
+        "qty": "42",
+        "unit": "pcs",
+        "unit_price": "210.00",
+        "gst_rate": "18",
+        "line_total": "8820.00"
+      }
+    ],
+    "agreed_freight": "250.00",
+    "delivery_window_end": "2026-11-09"
+  },
+  {
+    "po_no": "PO-HLD-2026-0218",
+    "brand": "Aurelia Crafts",
+    "supplier": "Sahyadri Cold Chain Supplies",
+    "supplier_gstin": "27AABCS6410F1Z2",
+    "buyer_gstin": "33AAACA7788E1Z4",
+    "lines": [
+      {
+        "sku": "SKU-KVR-202",
+        "description": "Ashwagandha Root Powder Tin 250g",
+        "pack_size": 1,
+        "qty": "104",
+        "unit": "pcs",
+        "unit_price": "310.00",
+        "gst_rate": "12",
+        "line_total": "32240.00"
+      },
+      {
+        "sku": "SKU-TRV-502",
+        "description": "Jaggery Powder Kraft Bag 5kg",
+        "pack_size": 1,
+        "qty": "117",
+        "unit": "pcs",
+        "unit_price": "340.00",
+        "gst_rate": "5",
+        "line_total": "39780.00"
+      }
+    ],
+    "agreed_freight": "450.00",
+    "delivery_window_end": "2026-09-24"
+  },
+  {
+    "po_no": "PO-HLD-2026-0219",
+    "brand": "Veloce Nutrition",
+    "supplier": "Brahmaputra Tea & Herbs",
+    "supplier_gstin": "18AABCB4109J1Z5",
+    "buyer_gstin": "29AAACA3344C1Z2",
+    "lines": [
+      {
+        "sku": "SKU-SLS-402",
+        "description": "Recycled Poly Mailer 12x16in",
+        "pack_size": 1,
+        "qty": "45",
+        "unit": "pcs",
+        "unit_price": "12.50",
+        "gst_rate": "18",
+        "line_total": "562.50"
+      },
+      {
+        "sku": "SKU-ZST-602",
+        "description": "Corrugated 24-Can Master Carton",
+        "pack_size": 1,
+        "qty": "99",
+        "unit": "pcs",
+        "unit_price": "36.00",
+        "gst_rate": "18",
+        "line_total": "3564.00"
+      }
+    ],
+    "agreed_freight": "450.00",
+    "delivery_window_end": "2026-11-02"
+  },
+  {
+    "po_no": "PO-HLD-2026-0220",
+    "brand": "Kaveri Botanics",
+    "supplier": "Shree Ganesh Packaging Pvt Ltd",
+    "supplier_gstin": "27AABCS1429B1Z5",
+    "buyer_gstin": "27AAACA1122B1Z1",
+    "lines": [
+      {
+        "sku": "SKU-PRN-702",
+        "description": "HDPE Flip-Top Dispensing Cap 28mm",
+        "pack_size": 1,
+        "qty": "126",
+        "unit": "pcs",
+        "unit_price": "6.50",
+        "gst_rate": "18",
+        "line_total": "819.00"
+      },
+      {
+        "sku": "SKU-ZST-601",
+        "description": "Sparkling Ginger Kombucha 330ml Can",
+        "pack_size": 1,
+        "qty": "133",
+        "unit": "pcs",
+        "unit_price": "48.00",
+        "gst_rate": "12",
+        "line_total": "6384.00"
+      }
+    ],
+    "agreed_freight": "450.00",
+    "delivery_window_end": "2026-09-30"
+  },
+  {
+    "po_no": "PO-HLD-2026-0221",
+    "brand": "Nakshatra Homeware",
+    "supplier": "Deccan Polyplast LLP",
+    "supplier_gstin": "29AABCD4812K1Z9",
+    "buyer_gstin": "29AAACA3344C1Z2",
+    "lines": [
+      {
+        "sku": "SKU-PRN-702",
+        "description": "HDPE Flip-Top Dispensing Cap 28mm",
+        "pack_size": 1,
+        "qty": "69",
+        "unit": "pcs",
+        "unit_price": "6.50",
+        "gst_rate": "18",
+        "line_total": "448.50"
+      }
+    ],
+    "agreed_freight": "750.00",
+    "delivery_window_end": "2026-10-13"
+  },
+  {
+    "po_no": "PO-HLD-2026-0222",
+    "brand": "Solstice Apparel",
+    "supplier": "Narmada Botanicals & Extracts",
+    "supplier_gstin": "24AABCN7731M1Z2",
+    "buyer_gstin": "29AAACA3344C1Z2",
+    "lines": [
+      {
+        "sku": "SKU-KVR-201",
+        "description": "Cold Pressed Neem Oil 500ml Bottle",
+        "pack_size": 1,
+        "qty": "135",
+        "unit": "pcs",
+        "unit_price": "195.00",
+        "gst_rate": "18",
+        "line_total": "26325.00"
+      },
+      {
+        "sku": "SKU-ZST-602",
+        "description": "Corrugated 24-Can Master Carton",
+        "pack_size": 1,
+        "qty": "140",
+        "unit": "pcs",
+        "unit_price": "36.00",
+        "gst_rate": "18",
+        "line_total": "5040.00"
+      }
+    ],
+    "agreed_freight": "450.00",
+    "delivery_window_end": "2026-11-25"
+  },
+  {
+    "po_no": "PO-HLD-2026-0223",
+    "brand": "Taruver Agro",
+    "supplier": "Vindhya Corrugators Pvt Ltd",
+    "supplier_gstin": "27AABCV9014R1Z8",
+    "buyer_gstin": "29AAACA3344C1Z2",
+    "lines": [
+      {
+        "sku": "SKU-VLC-101",
+        "description": "Whey Isolate Standup Pouch 1kg",
+        "pack_size": 1,
+        "qty": "89",
+        "unit": "pcs",
+        "unit_price": "850.00",
+        "gst_rate": "18",
+        "line_total": "75650.00"
+      }
+    ],
+    "agreed_freight": "250.00",
+    "delivery_window_end": "2026-10-12"
+  },
+  {
+    "po_no": "PO-HLD-2026-0224",
+    "brand": "Zestora Beverages",
+    "supplier": "Saraswati Precision Fasteners",
+    "supplier_gstin": "07AABCS3320P1Z1",
+    "buyer_gstin": "27AAACA1122B1Z1",
+    "lines": [
+      {
+        "sku": "SKU-PRN-702",
+        "description": "HDPE Flip-Top Dispensing Cap 28mm",
+        "pack_size": 1,
+        "qty": "40",
+        "unit": "pcs",
+        "unit_price": "6.50",
+        "gst_rate": "18",
+        "line_total": "260.00"
+      },
+      {
+        "sku": "SKU-VLC-102",
+        "description": "Electrolyte Sachet Box 30ct",
+        "pack_size": 1,
+        "qty": "28",
+        "unit": "pcs",
+        "unit_price": "240.00",
+        "gst_rate": "12",
+        "line_total": "6720.00"
+      }
+    ],
+    "agreed_freight": "1200.00",
+    "delivery_window_end": "2026-11-21"
+  },
+  {
+    "po_no": "PO-HLD-2026-0225",
+    "brand": "PranaCare Labs",
+    "supplier": "Malabar Spice & Oil Co",
+    "supplier_gstin": "32AABCM6182L1Z4",
+    "buyer_gstin": "33AAACA7788E1Z4",
+    "lines": [
+      {
+        "sku": "SKU-AUR-802",
+        "description": "Soy Wax Scented Jar Candle 200g",
+        "pack_size": 1,
+        "qty": "132",
+        "unit": "pcs",
+        "unit_price": "210.00",
+        "gst_rate": "18",
+        "line_total": "27720.00"
+      }
+    ],
+    "agreed_freight": "1200.00",
+    "delivery_window_end": "2026-10-31"
+  },
+  {
+    "po_no": "PO-HLD-2026-0226",
+    "brand": "Aurelia Crafts",
+    "supplier": "Indus Valley Glassworks",
+    "supplier_gstin": "06AABCI2294D1Z7",
+    "buyer_gstin": "07AAACA5566D1Z3",
+    "lines": [
+      {
+        "sku": "SKU-ZST-602",
+        "description": "Corrugated 24-Can Master Carton",
+        "pack_size": 1,
+        "qty": "146",
+        "unit": "pcs",
+        "unit_price": "36.00",
+        "gst_rate": "18",
+        "line_total": "5256.00"
+      }
+    ],
+    "agreed_freight": "750.00",
+    "delivery_window_end": "2026-09-26"
+  },
+  {
+    "po_no": "PO-HLD-2026-0227",
+    "brand": "Veloce Nutrition",
+    "supplier": "Kalinga Logistics & Crates",
+    "supplier_gstin": "21AABCK5508N1Z3",
+    "buyer_gstin": "29AAACA3344C1Z2",
+    "lines": [
+      {
+        "sku": "SKU-PRN-702",
+        "description": "HDPE Flip-Top Dispensing Cap 28mm",
+        "pack_size": 1,
+        "qty": "74",
+        "unit": "pcs",
+        "unit_price": "6.50",
+        "gst_rate": "18",
+        "line_total": "481.00"
+      },
+      {
+        "sku": "SKU-NKS-301",
+        "description": "Borosilicate Storage Jar 1200ml",
+        "pack_size": 1,
+        "qty": "64",
+        "unit": "pcs",
+        "unit_price": "145.00",
+        "gst_rate": "18",
+        "line_total": "9280.00"
+      }
+    ],
+    "agreed_freight": "1200.00",
+    "delivery_window_end": "2026-11-16"
+  },
+  {
+    "po_no": "PO-HLD-2026-0228",
+    "brand": "Kaveri Botanics",
+    "supplier": "Aravalli Paper Mills",
+    "supplier_gstin": "08AABCA8841E1Z6",
+    "buyer_gstin": "27AAACA1122B1Z1",
+    "lines": [
+      {
+        "sku": "SKU-SLS-401",
+        "description": "Combed Cotton Crew Tee Blank",
+        "pack_size": 1,
+        "qty": "63",
+        "unit": "pcs",
+        "unit_price": "185.00",
+        "gst_rate": "5",
+        "line_total": "11655.00"
+      }
+    ],
+    "agreed_freight": "250.00",
+    "delivery_window_end": "2026-11-02"
+  },
+  {
+    "po_no": "PO-HLD-2026-0229",
+    "brand": "Nakshatra Homeware",
+    "supplier": "Cauvery Textile Weavers",
+    "supplier_gstin": "33AABCC1975H1Z0",
+    "buyer_gstin": "07AAACA5566D1Z3",
+    "lines": [
+      {
+        "sku": "SKU-KVR-202",
+        "description": "Ashwagandha Root Powder Tin 250g",
+        "pack_size": 1,
+        "qty": "54",
+        "unit": "pcs",
+        "unit_price": "310.00",
+        "gst_rate": "12",
+        "line_total": "16740.00"
+      }
+    ],
+    "agreed_freight": "450.00",
+    "delivery_window_end": "2026-11-01"
+  },
+  {
+    "po_no": "PO-HLD-2026-0230",
+    "brand": "Solstice Apparel",
+    "supplier": "Sahyadri Cold Chain Supplies",
+    "supplier_gstin": "27AABCS6410F1Z2",
+    "buyer_gstin": "27AAACA1122B1Z1",
+    "lines": [
+      {
+        "sku": "SKU-PRN-702",
+        "description": "HDPE Flip-Top Dispensing Cap 28mm",
+        "pack_size": 1,
+        "qty": "118",
+        "unit": "pcs",
+        "unit_price": "6.50",
+        "gst_rate": "18",
+        "line_total": "767.00"
+      },
+      {
+        "sku": "SKU-TRV-502",
+        "description": "Jaggery Powder Kraft Bag 5kg",
+        "pack_size": 1,
+        "qty": "66",
+        "unit": "pcs",
+        "unit_price": "340.00",
+        "gst_rate": "5",
+        "line_total": "22440.00"
+      }
+    ],
+    "agreed_freight": "450.00",
+    "delivery_window_end": "2026-12-01"
+  },
+  {
+    "po_no": "PO-HLD-2026-0231",
+    "brand": "Taruver Agro",
+    "supplier": "Brahmaputra Tea & Herbs",
+    "supplier_gstin": "18AABCB4109J1Z5",
+    "buyer_gstin": "33AAACA7788E1Z4",
+    "lines": [
+      {
+        "sku": "SKU-NKS-302",
+        "description": "Bamboo Lid Glass Canister Set",
+        "pack_size": 1,
+        "qty": "139",
+        "unit": "pcs",
+        "unit_price": "420.00",
+        "gst_rate": "18",
+        "line_total": "58380.00"
+      }
+    ],
+    "agreed_freight": "250.00",
+    "delivery_window_end": "2026-10-23"
+  },
+  {
+    "po_no": "PO-HLD-2026-0232",
+    "brand": "Zestora Beverages",
+    "supplier": "Shree Ganesh Packaging Pvt Ltd",
+    "supplier_gstin": "27AABCS1429B1Z5",
+    "buyer_gstin": "07AAACA5566D1Z3",
+    "lines": [
+      {
+        "sku": "SKU-KVR-202",
+        "description": "Ashwagandha Root Powder Tin 250g",
+        "pack_size": 1,
+        "qty": "78",
+        "unit": "pcs",
+        "unit_price": "310.00",
+        "gst_rate": "12",
+        "line_total": "24180.00"
+      },
+      {
+        "sku": "SKU-SLS-401",
+        "description": "Combed Cotton Crew Tee Blank",
+        "pack_size": 1,
+        "qty": "105",
+        "unit": "pcs",
+        "unit_price": "185.00",
+        "gst_rate": "5",
+        "line_total": "19425.00"
+      }
+    ],
+    "agreed_freight": "450.00",
+    "delivery_window_end": "2026-10-08"
+  },
+  {
+    "po_no": "PO-HLD-2026-0233",
+    "brand": "PranaCare Labs",
+    "supplier": "Deccan Polyplast LLP",
+    "supplier_gstin": "29AABCD4812K1Z9",
+    "buyer_gstin": "29AAACA3344C1Z2",
+    "lines": [
+      {
+        "sku": "SKU-VLC-101",
+        "description": "Whey Isolate Standup Pouch 1kg",
+        "pack_size": 1,
+        "qty": "112",
+        "unit": "pcs",
+        "unit_price": "850.00",
+        "gst_rate": "18",
+        "line_total": "95200.00"
+      }
+    ],
+    "agreed_freight": "0.00",
+    "delivery_window_end": "2026-09-29"
+  },
+  {
+    "po_no": "PO-HLD-2026-0234",
+    "brand": "Aurelia Crafts",
+    "supplier": "Narmada Botanicals & Extracts",
+    "supplier_gstin": "24AABCN7731M1Z2",
+    "buyer_gstin": "07AAACA5566D1Z3",
+    "lines": [
+      {
+        "sku": "SKU-KVR-202",
+        "description": "Ashwagandha Root Powder Tin 250g",
+        "pack_size": 1,
+        "qty": "108",
+        "unit": "pcs",
+        "unit_price": "310.00",
+        "gst_rate": "12",
+        "line_total": "33480.00"
+      }
+    ],
+    "agreed_freight": "250.00",
+    "delivery_window_end": "2026-10-04"
+  },
+  {
+    "po_no": "PO-HLD-2026-0235",
+    "brand": "Veloce Nutrition",
+    "supplier": "Vindhya Corrugators Pvt Ltd",
+    "supplier_gstin": "27AABCV9014R1Z8",
+    "buyer_gstin": "29AAACA3344C1Z2",
+    "lines": [
+      {
+        "sku": "SKU-NKS-302",
+        "description": "Bamboo Lid Glass Canister Set",
+        "pack_size": 1,
+        "qty": "99",
+        "unit": "pcs",
+        "unit_price": "420.00",
+        "gst_rate": "18",
+        "line_total": "41580.00"
+      },
+      {
+        "sku": "SKU-PRN-702",
+        "description": "HDPE Flip-Top Dispensing Cap 28mm",
+        "pack_size": 1,
+        "qty": "74",
+        "unit": "pcs",
+        "unit_price": "6.50",
+        "gst_rate": "18",
+        "line_total": "481.00"
+      }
+    ],
+    "agreed_freight": "750.00",
+    "delivery_window_end": "2026-10-10"
+  },
+  {
+    "po_no": "PO-HLD-2026-0236",
+    "brand": "Veloce Nutrition",
+    "supplier": "Shree Ganesh Packaging Pvt Ltd",
+    "supplier_gstin": "27AABCS1429B1Z5",
+    "buyer_gstin": "07AAACA5566D1Z3",
+    "lines": [
+      {
+        "sku": "SKU-VLC-101",
+        "description": "Whey Isolate Standup Pouch 1kg",
+        "pack_size": 1,
+        "qty": "50",
+        "unit": "pcs",
+        "unit_price": "850.00",
+        "gst_rate": "18",
+        "line_total": "42500.00"
+      }
+    ],
+    "agreed_freight": "300.00",
+    "delivery_window_end": "2026-09-22"
+  },
+  {
+    "po_no": "PO-HLD-2026-0237",
+    "brand": "Kaveri Botanics",
+    "supplier": "Deccan Polyplast LLP",
+    "supplier_gstin": "29AABCD4812K1Z9",
+    "buyer_gstin": "29AAACA3344C1Z2",
+    "lines": [
+      {
+        "sku": "SKU-VLC-102",
+        "description": "Electrolyte Sachet Box 30ct",
+        "pack_size": 1,
+        "qty": "50",
+        "unit": "pcs",
+        "unit_price": "240.00",
+        "gst_rate": "12",
+        "line_total": "12000.00"
+      }
+    ],
+    "agreed_freight": "300.00",
+    "delivery_window_end": "2026-10-11"
+  },
+  {
+    "po_no": "PO-HLD-2026-0238",
+    "brand": "Nakshatra Homeware",
+    "supplier": "Narmada Botanicals & Extracts",
+    "supplier_gstin": "24AABCN7731M1Z2",
+    "buyer_gstin": "29AAACA3344C1Z2",
+    "lines": [
+      {
+        "sku": "SKU-KVR-201",
+        "description": "Cold Pressed Neem Oil 500ml Bottle",
+        "pack_size": 1,
+        "qty": "50",
+        "unit": "pcs",
+        "unit_price": "195.00",
+        "gst_rate": "18",
+        "line_total": "9750.00"
+      }
+    ],
+    "agreed_freight": "300.00",
+    "delivery_window_end": "2026-11-14"
+  },
+  {
+    "po_no": "PO-HLD-2026-0239",
+    "brand": "Solstice Apparel",
+    "supplier": "Vindhya Corrugators Pvt Ltd",
+    "supplier_gstin": "27AABCV9014R1Z8",
+    "buyer_gstin": "29AAACA3344C1Z2",
+    "lines": [
+      {
+        "sku": "SKU-KVR-202",
+        "description": "Ashwagandha Root Powder Tin 250g",
+        "pack_size": 1,
+        "qty": "50",
+        "unit": "pcs",
+        "unit_price": "310.00",
+        "gst_rate": "12",
+        "line_total": "15500.00"
+      }
+    ],
+    "agreed_freight": "300.00",
+    "delivery_window_end": "2026-10-18"
+  },
+  {
+    "po_no": "PO-HLD-2026-0240",
+    "brand": "Taruver Agro",
+    "supplier": "Saraswati Precision Fasteners",
+    "supplier_gstin": "07AABCS3320P1Z1",
+    "buyer_gstin": "33AAACA7788E1Z4",
+    "lines": [
+      {
+        "sku": "SKU-NKS-301",
+        "description": "Borosilicate Storage Jar 1200ml",
+        "pack_size": 1,
+        "qty": "50",
+        "unit": "pcs",
+        "unit_price": "145.00",
+        "gst_rate": "18",
+        "line_total": "7250.00"
+      }
+    ],
+    "agreed_freight": "300.00",
+    "delivery_window_end": "2026-10-19"
+  },
+  {
+    "po_no": "PO-HLD-2026-0241",
+    "brand": "Zestora Beverages",
+    "supplier": "Malabar Spice & Oil Co",
+    "supplier_gstin": "32AABCM6182L1Z4",
+    "buyer_gstin": "29AAACA3344C1Z2",
+    "lines": [
+      {
+        "sku": "SKU-NKS-302",
+        "description": "Bamboo Lid Glass Canister Set",
+        "pack_size": 1,
+        "qty": "50",
+        "unit": "pcs",
+        "unit_price": "420.00",
+        "gst_rate": "18",
+        "line_total": "21000.00"
+      }
+    ],
+    "agreed_freight": "300.00",
+    "delivery_window_end": "2026-10-18"
+  },
+  {
+    "po_no": "PO-HLD-2026-0242",
+    "brand": "PranaCare Labs",
+    "supplier": "Shree Ganesh Packaging Pvt Ltd",
+    "supplier_gstin": "27AABCS1429B1Z5",
+    "buyer_gstin": "07AAACA5566D1Z3",
+    "lines": [
+      {
+        "sku": "SKU-SLS-401",
+        "description": "Combed Cotton Crew Tee Blank",
+        "pack_size": 1,
+        "qty": "50",
+        "unit": "pcs",
+        "unit_price": "185.00",
+        "gst_rate": "5",
+        "line_total": "9250.00"
+      }
+    ],
+    "agreed_freight": "300.00",
+    "delivery_window_end": "2026-11-18"
+  },
+  {
+    "po_no": "PO-HLD-2026-0243",
+    "brand": "Aurelia Crafts",
+    "supplier": "Deccan Polyplast LLP",
+    "supplier_gstin": "29AABCD4812K1Z9",
+    "buyer_gstin": "33AAACA7788E1Z4",
+    "lines": [
+      {
+        "sku": "SKU-SLS-402",
+        "description": "Recycled Poly Mailer 12x16in",
+        "pack_size": 1,
+        "qty": "50",
+        "unit": "pcs",
+        "unit_price": "12.50",
+        "gst_rate": "18",
+        "line_total": "625.00"
+      }
+    ],
+    "agreed_freight": "300.00",
+    "delivery_window_end": "2026-10-25"
+  },
+  {
+    "po_no": "PO-HLD-2026-0244",
+    "brand": "Veloce Nutrition",
+    "supplier": "Narmada Botanicals & Extracts",
+    "supplier_gstin": "24AABCN7731M1Z2",
+    "buyer_gstin": "07AAACA5566D1Z3",
+    "lines": [
+      {
+        "sku": "SKU-TRV-501",
+        "description": "Organic Turmeric Finger Grade A 1kg",
+        "pack_size": 1,
+        "qty": "50",
+        "unit": "pcs",
+        "unit_price": "260.00",
+        "gst_rate": "5",
+        "line_total": "13000.00"
+      }
+    ],
+    "agreed_freight": "300.00",
+    "delivery_window_end": "2026-10-21"
+  },
+  {
+    "po_no": "PO-HLD-2026-0245",
+    "brand": "Kaveri Botanics",
+    "supplier": "Vindhya Corrugators Pvt Ltd",
+    "supplier_gstin": "27AABCV9014R1Z8",
+    "buyer_gstin": "33AAACA7788E1Z4",
+    "lines": [
+      {
+        "sku": "SKU-TRV-502",
+        "description": "Jaggery Powder Kraft Bag 5kg",
+        "pack_size": 1,
+        "qty": "50",
+        "unit": "pcs",
+        "unit_price": "340.00",
+        "gst_rate": "5",
+        "line_total": "17000.00"
+      }
+    ],
+    "agreed_freight": "300.00",
+    "delivery_window_end": "2026-10-16"
+  },
+  {
+    "po_no": "PO-HLD-2026-0246",
+    "brand": "Nakshatra Homeware",
+    "supplier": "Deccan Polyplast LLP",
+    "supplier_gstin": "29AABCD4812K1Z9",
+    "buyer_gstin": "29AAACA3344C1Z2",
+    "lines": [
+      {
+        "sku": "SKU-ZST-601",
+        "description": "Sparkling Ginger Kombucha 330ml Can",
+        "pack_size": 1,
+        "qty": "50",
+        "unit": "pcs",
+        "unit_price": "48.00",
+        "gst_rate": "12",
+        "line_total": "2400.00"
+      }
+    ],
+    "agreed_freight": "300.00",
+    "delivery_window_end": "2026-11-13"
+  },
+  {
+    "po_no": "PO-HLD-2026-0247",
+    "brand": "Solstice Apparel",
+    "supplier": "Narmada Botanicals & Extracts",
+    "supplier_gstin": "24AABCN7731M1Z2",
+    "buyer_gstin": "27AAACA1122B1Z1",
+    "lines": [
+      {
+        "sku": "SKU-ZST-602",
+        "description": "Corrugated 24-Can Master Carton",
+        "pack_size": 1,
+        "qty": "50",
+        "unit": "pcs",
+        "unit_price": "36.00",
+        "gst_rate": "18",
+        "line_total": "1800.00"
+      }
+    ],
+    "agreed_freight": "300.00",
+    "delivery_window_end": "2026-09-28"
+  },
+  {
+    "po_no": "PO-HLD-2026-0248",
+    "brand": "Veloce Nutrition",
+    "supplier": "Saraswati Precision Fasteners",
+    "supplier_gstin": "07AABCS3320P1Z1",
+    "buyer_gstin": "33AAACA7788E1Z4",
+    "lines": [
+      {
+        "sku": "SKU-VLC-101",
+        "description": "Whey Isolate Standup Pouch 1kg",
+        "pack_size": 1,
+        "qty": "50",
+        "unit": "pcs",
+        "unit_price": "850.00",
+        "gst_rate": "18",
+        "line_total": "42500.00"
+      }
+    ],
+    "agreed_freight": "300.00",
+    "delivery_window_end": "2026-11-13"
+  },
+  {
+    "po_no": "PO-HLD-2026-0249",
+    "brand": "Kaveri Botanics",
+    "supplier": "Malabar Spice & Oil Co",
+    "supplier_gstin": "32AABCM6182L1Z4",
+    "buyer_gstin": "29AAACA3344C1Z2",
+    "lines": [
+      {
+        "sku": "SKU-VLC-102",
+        "description": "Electrolyte Sachet Box 30ct",
+        "pack_size": 1,
+        "qty": "50",
+        "unit": "pcs",
+        "unit_price": "240.00",
+        "gst_rate": "12",
+        "line_total": "12000.00"
+      }
+    ],
+    "agreed_freight": "300.00",
+    "delivery_window_end": "2026-11-18"
+  },
+  {
+    "po_no": "PO-HLD-2026-0250",
+    "brand": "Nakshatra Homeware",
+    "supplier": "Malabar Spice & Oil Co",
+    "supplier_gstin": "32AABCM6182L1Z4",
+    "buyer_gstin": "33AAACA7788E1Z4",
+    "lines": [
+      {
+        "sku": "SKU-KVR-201",
+        "description": "Cold Pressed Neem Oil 500ml Bottle",
+        "pack_size": 1,
+        "qty": "50",
+        "unit": "pcs",
+        "unit_price": "195.00",
+        "gst_rate": "18",
+        "line_total": "9750.00"
+      }
+    ],
+    "agreed_freight": "300.00",
+    "delivery_window_end": "2026-11-08"
+  },
+  {
+    "po_no": "PO-HLD-2026-0251",
+    "brand": "Solstice Apparel",
+    "supplier": "Indus Valley Glassworks",
+    "supplier_gstin": "06AABCI2294D1Z7",
+    "buyer_gstin": "07AAACA5566D1Z3",
+    "lines": [
+      {
+        "sku": "SKU-KVR-202",
+        "description": "Ashwagandha Root Powder Tin 250g",
+        "pack_size": 1,
+        "qty": "50",
+        "unit": "pcs",
+        "unit_price": "310.00",
+        "gst_rate": "12",
+        "line_total": "15500.00"
+      }
+    ],
+    "agreed_freight": "300.00",
+    "delivery_window_end": "2026-10-15"
+  },
+  {
+    "po_no": "PO-HLD-2026-0252",
+    "brand": "Taruver Agro",
+    "supplier": "Indus Valley Glassworks",
+    "supplier_gstin": "06AABCI2294D1Z7",
+    "buyer_gstin": "27AAACA1122B1Z1",
+    "lines": [
+      {
+        "sku": "SKU-NKS-301",
+        "description": "Borosilicate Storage Jar 1200ml",
+        "pack_size": 1,
+        "qty": "50",
+        "unit": "pcs",
+        "unit_price": "145.00",
+        "gst_rate": "18",
+        "line_total": "7250.00"
+      }
+    ],
+    "agreed_freight": "300.00",
+    "delivery_window_end": "2026-10-13"
+  },
+  {
+    "po_no": "PO-HLD-2026-0253",
+    "brand": "Zestora Beverages",
+    "supplier": "Kalinga Logistics & Crates",
+    "supplier_gstin": "21AABCK5508N1Z3",
+    "buyer_gstin": "07AAACA5566D1Z3",
+    "lines": [
+      {
+        "sku": "SKU-NKS-302",
+        "description": "Bamboo Lid Glass Canister Set",
+        "pack_size": 1,
+        "qty": "50",
+        "unit": "pcs",
+        "unit_price": "420.00",
+        "gst_rate": "18",
+        "line_total": "21000.00"
+      }
+    ],
+    "agreed_freight": "300.00",
+    "delivery_window_end": "2026-10-22"
+  },
+  {
+    "po_no": "PO-HLD-2026-0254",
+    "brand": "PranaCare Labs",
+    "supplier": "Kalinga Logistics & Crates",
+    "supplier_gstin": "21AABCK5508N1Z3",
+    "buyer_gstin": "33AAACA7788E1Z4",
+    "lines": [
+      {
+        "sku": "SKU-SLS-401",
+        "description": "Combed Cotton Crew Tee Blank",
+        "pack_size": 1,
+        "qty": "50",
+        "unit": "pcs",
+        "unit_price": "185.00",
+        "gst_rate": "5",
+        "line_total": "9250.00"
+      }
+    ],
+    "agreed_freight": "300.00",
+    "delivery_window_end": "2026-11-15"
+  },
+  {
+    "po_no": "PO-HLD-2026-0255",
+    "brand": "Aurelia Crafts",
+    "supplier": "Aravalli Paper Mills",
+    "supplier_gstin": "08AABCA8841E1Z6",
+    "buyer_gstin": "07AAACA5566D1Z3",
+    "lines": [
+      {
+        "sku": "SKU-SLS-402",
+        "description": "Recycled Poly Mailer 12x16in",
+        "pack_size": 1,
+        "qty": "50",
+        "unit": "pcs",
+        "unit_price": "12.50",
+        "gst_rate": "18",
+        "line_total": "625.00"
+      }
+    ],
+    "agreed_freight": "300.00",
+    "delivery_window_end": "2026-09-28"
+  },
+  {
+    "po_no": "PO-HLD-2026-0256",
+    "brand": "Veloce Nutrition",
+    "supplier": "Shree Ganesh Packaging Pvt Ltd",
+    "supplier_gstin": "27AABCS1429B1Z5",
+    "buyer_gstin": "27AAACA1122B1Z1",
+    "lines": [
+      {
+        "sku": "SKU-TRV-501",
+        "description": "Organic Turmeric Finger Grade A 1kg",
+        "pack_size": 1,
+        "qty": "50",
+        "unit": "pcs",
+        "unit_price": "260.00",
+        "gst_rate": "5",
+        "line_total": "13000.00"
+      }
+    ],
+    "agreed_freight": "300.00",
+    "delivery_window_end": "2026-11-04"
+  },
+  {
+    "po_no": "PO-HLD-2026-0257",
+    "brand": "Kaveri Botanics",
+    "supplier": "Deccan Polyplast LLP",
+    "supplier_gstin": "29AABCD4812K1Z9",
+    "buyer_gstin": "33AAACA7788E1Z4",
+    "lines": [
+      {
+        "sku": "SKU-TRV-502",
+        "description": "Jaggery Powder Kraft Bag 5kg",
+        "pack_size": 1,
+        "qty": "50",
+        "unit": "pcs",
+        "unit_price": "340.00",
+        "gst_rate": "5",
+        "line_total": "17000.00"
+      }
+    ],
+    "agreed_freight": "300.00",
+    "delivery_window_end": "2026-11-03"
+  },
+  {
+    "po_no": "PO-HLD-2026-0258",
+    "brand": "Nakshatra Homeware",
+    "supplier": "Vindhya Corrugators Pvt Ltd",
+    "supplier_gstin": "27AABCV9014R1Z8",
+    "buyer_gstin": "07AAACA5566D1Z3",
+    "lines": [
+      {
+        "sku": "SKU-ZST-601",
+        "description": "Sparkling Ginger Kombucha 330ml Can",
+        "pack_size": 1,
+        "qty": "50",
+        "unit": "pcs",
+        "unit_price": "48.00",
+        "gst_rate": "12",
+        "line_total": "2400.00"
+      }
+    ],
+    "agreed_freight": "200.00",
+    "delivery_window_end": "2026-10-02"
+  },
+  {
+    "po_no": "PO-HLD-2026-0259",
+    "brand": "Solstice Apparel",
+    "supplier": "Saraswati Precision Fasteners",
+    "supplier_gstin": "07AABCS3320P1Z1",
+    "buyer_gstin": "07AAACA5566D1Z3",
+    "lines": [
+      {
+        "sku": "SKU-ZST-602",
+        "description": "Corrugated 24-Can Master Carton",
+        "pack_size": 1,
+        "qty": "50",
+        "unit": "pcs",
+        "unit_price": "36.00",
+        "gst_rate": "18",
+        "line_total": "1800.00"
+      }
+    ],
+    "agreed_freight": "300.00",
+    "delivery_window_end": "2026-11-11"
+  },
+  {
+    "po_no": "PO-HLD-2026-0260",
+    "brand": "Taruver Agro",
+    "supplier": "Malabar Spice & Oil Co",
+    "supplier_gstin": "32AABCM6182L1Z4",
+    "buyer_gstin": "29AAACA3344C1Z2",
+    "lines": [
+      {
+        "sku": "SKU-PRN-701",
+        "description": "Herbal Handwash Refill Pouch 750ml",
+        "pack_size": 1,
+        "qty": "50",
+        "unit": "pcs",
+        "unit_price": "115.00",
+        "gst_rate": "18",
+        "line_total": "5750.00"
+      }
+    ],
+    "agreed_freight": "300.00",
+    "delivery_window_end": "2026-11-13"
+  },
+  {
+    "po_no": "PO-HLD-2026-0261",
+    "brand": "Zestora Beverages",
+    "supplier": "Indus Valley Glassworks",
+    "supplier_gstin": "06AABCI2294D1Z7",
+    "buyer_gstin": "07AAACA5566D1Z3",
+    "lines": [
+      {
+        "sku": "SKU-PRN-702",
+        "description": "HDPE Flip-Top Dispensing Cap 28mm",
+        "pack_size": 1,
+        "qty": "50",
+        "unit": "pcs",
+        "unit_price": "6.50",
+        "gst_rate": "18",
+        "line_total": "325.00"
+      }
+    ],
+    "agreed_freight": "300.00",
+    "delivery_window_end": "2026-10-20"
+  },
+  {
+    "po_no": "PO-HLD-2026-0262",
+    "brand": "PranaCare Labs",
+    "supplier": "Kalinga Logistics & Crates",
+    "supplier_gstin": "21AABCK5508N1Z3",
+    "buyer_gstin": "07AAACA5566D1Z3",
+    "lines": [
+      {
+        "sku": "SKU-AUR-801",
+        "description": "Handwoven Jute Gift Hamper Basket",
+        "pack_size": 1,
+        "qty": "50",
+        "unit": "pcs",
+        "unit_price": "165.00",
+        "gst_rate": "12",
+        "line_total": "8250.00"
+      }
+    ],
+    "agreed_freight": "300.00",
+    "delivery_window_end": "2026-11-12"
+  },
+  {
+    "po_no": "PO-HLD-2026-0263",
+    "brand": "Aurelia Crafts",
+    "supplier": "Aravalli Paper Mills",
+    "supplier_gstin": "08AABCA8841E1Z6",
+    "buyer_gstin": "27AAACA1122B1Z1",
+    "lines": [
+      {
+        "sku": "SKU-AUR-802",
+        "description": "Soy Wax Scented Jar Candle 200g",
+        "pack_size": 1,
+        "qty": "50",
+        "unit": "pcs",
+        "unit_price": "210.00",
+        "gst_rate": "18",
+        "line_total": "10500.00"
+      }
+    ],
+    "agreed_freight": "300.00",
+    "delivery_window_end": "2026-10-18"
+  },
+  {
+    "po_no": "PO-HLD-2026-0264",
+    "brand": "Veloce Nutrition",
+    "supplier": "Aravalli Paper Mills",
+    "supplier_gstin": "08AABCA8841E1Z6",
+    "buyer_gstin": "33AAACA7788E1Z4",
+    "lines": [
+      {
+        "sku": "SKU-VLC-101",
+        "description": "Whey Isolate Standup Pouch 1kg",
+        "pack_size": 1,
+        "qty": "50",
+        "unit": "pcs",
+        "unit_price": "850.00",
+        "gst_rate": "18",
+        "line_total": "42500.00"
+      }
+    ],
+    "agreed_freight": "250.00",
+    "delivery_window_end": "2026-11-11"
+  },
+  {
+    "po_no": "PO-HLD-2026-0265",
+    "brand": "Kaveri Botanics",
+    "supplier": "Cauvery Textile Weavers",
+    "supplier_gstin": "33AABCC1975H1Z0",
+    "buyer_gstin": "29AAACA3344C1Z2",
+    "lines": [
+      {
+        "sku": "SKU-VLC-102",
+        "description": "Electrolyte Sachet Box 30ct",
+        "pack_size": 1,
+        "qty": "50",
+        "unit": "pcs",
+        "unit_price": "240.00",
+        "gst_rate": "12",
+        "line_total": "12000.00"
+      }
+    ],
+    "agreed_freight": "250.00",
+    "delivery_window_end": "2026-10-04"
+  },
+  {
+    "po_no": "PO-HLD-2026-0266",
+    "brand": "Nakshatra Homeware",
+    "supplier": "Sahyadri Cold Chain Supplies",
+    "supplier_gstin": "27AABCS6410F1Z2",
+    "buyer_gstin": "33AAACA7788E1Z4",
+    "lines": [
+      {
+        "sku": "SKU-KVR-201",
+        "description": "Cold Pressed Neem Oil 500ml Bottle",
+        "pack_size": 1,
+        "qty": "50",
+        "unit": "pcs",
+        "unit_price": "195.00",
+        "gst_rate": "18",
+        "line_total": "9750.00"
+      }
+    ],
+    "agreed_freight": "250.00",
+    "delivery_window_end": "2026-10-11"
+  },
+  {
+    "po_no": "PO-HLD-2026-0267",
+    "brand": "Solstice Apparel",
+    "supplier": "Cauvery Textile Weavers",
+    "supplier_gstin": "33AABCC1975H1Z0",
+    "buyer_gstin": "07AAACA5566D1Z3",
+    "lines": [
+      {
+        "sku": "SKU-KVR-202",
+        "description": "Ashwagandha Root Powder Tin 250g",
+        "pack_size": 1,
+        "qty": "60",
+        "unit": "pcs",
+        "unit_price": "310.00",
+        "gst_rate": "12",
+        "line_total": "18600.00"
+      }
+    ],
+    "agreed_freight": "300.00",
+    "delivery_window_end": "2026-09-24"
+  },
+  {
+    "po_no": "PO-HLD-2026-0268",
+    "brand": "Taruver Agro",
+    "supplier": "Sahyadri Cold Chain Supplies",
+    "supplier_gstin": "27AABCS6410F1Z2",
+    "buyer_gstin": "27AAACA1122B1Z1",
+    "lines": [
+      {
+        "sku": "SKU-NKS-301",
+        "description": "Borosilicate Storage Jar 1200ml",
+        "pack_size": 1,
+        "qty": "50",
+        "unit": "pcs",
+        "unit_price": "145.00",
+        "gst_rate": "18",
+        "line_total": "7250.00"
+      }
+    ],
+    "agreed_freight": "300.00",
+    "delivery_window_end": "2026-11-07"
+  },
+  {
+    "po_no": "PO-HLD-2026-0269",
+    "brand": "Zestora Beverages",
+    "supplier": "Brahmaputra Tea & Herbs",
+    "supplier_gstin": "18AABCB4109J1Z5",
+    "buyer_gstin": "29AAACA3344C1Z2",
+    "lines": [
+      {
+        "sku": "SKU-NKS-302",
+        "description": "Bamboo Lid Glass Canister Set",
+        "pack_size": 1,
+        "qty": "50",
+        "unit": "pcs",
+        "unit_price": "420.00",
+        "gst_rate": "18",
+        "line_total": "21000.00"
+      }
+    ],
+    "agreed_freight": "100.00",
+    "delivery_window_end": "2026-10-28"
+  },
+  {
+    "po_no": "PO-HLD-2026-0270",
+    "brand": "PranaCare Labs",
+    "supplier": "Shree Ganesh Packaging Pvt Ltd",
+    "supplier_gstin": "27AABCS1429B1Z5",
+    "buyer_gstin": "27AAACA1122B1Z1",
+    "lines": [
+      {
+        "sku": "SKU-SLS-401",
+        "description": "Combed Cotton Crew Tee Blank",
+        "pack_size": 1,
+        "qty": "50",
+        "unit": "pcs",
+        "unit_price": "185.00",
+        "gst_rate": "5",
+        "line_total": "9250.00"
+      }
+    ],
+    "agreed_freight": "300.00",
+    "delivery_window_end": "2026-10-31"
+  },
+  {
+    "po_no": "PO-HLD-2026-0271",
+    "brand": "Aurelia Crafts",
+    "supplier": "Deccan Polyplast LLP",
+    "supplier_gstin": "29AABCD4812K1Z9",
+    "buyer_gstin": "29AAACA3344C1Z2",
+    "lines": [
+      {
+        "sku": "SKU-SLS-402",
+        "description": "Recycled Poly Mailer 12x16in",
+        "pack_size": 1,
+        "qty": "50",
+        "unit": "pcs",
+        "unit_price": "12.50",
+        "gst_rate": "18",
+        "line_total": "625.00"
+      }
+    ],
+    "agreed_freight": "300.00",
+    "delivery_window_end": "2026-10-22"
+  },
+  {
+    "po_no": "PO-HLD-2026-0272",
+    "brand": "Veloce Nutrition",
+    "supplier": "Narmada Botanicals & Extracts",
+    "supplier_gstin": "24AABCN7731M1Z2",
+    "buyer_gstin": "27AAACA1122B1Z1",
+    "lines": [
+      {
+        "sku": "SKU-TRV-501",
+        "description": "Organic Turmeric Finger Grade A 1kg",
+        "pack_size": 1,
+        "qty": "100",
+        "unit": "pcs",
+        "unit_price": "260.00",
+        "gst_rate": "5",
+        "line_total": "26000.00"
+      }
+    ],
+    "agreed_freight": "300.00",
+    "delivery_window_end": "2026-10-12"
+  },
+  {
+    "po_no": "PO-HLD-2026-0273",
+    "brand": "Kaveri Botanics",
+    "supplier": "Vindhya Corrugators Pvt Ltd",
+    "supplier_gstin": "27AABCV9014R1Z8",
+    "buyer_gstin": "33AAACA7788E1Z4",
+    "lines": [
+      {
+        "sku": "SKU-TRV-502",
+        "description": "Jaggery Powder Kraft Bag 5kg",
+        "pack_size": 1,
+        "qty": "100",
+        "unit": "pcs",
+        "unit_price": "340.00",
+        "gst_rate": "5",
+        "line_total": "34000.00"
+      }
+    ],
+    "agreed_freight": "300.00",
+    "delivery_window_end": "2026-10-08"
+  },
+  {
+    "po_no": "PO-HLD-2026-0274",
+    "brand": "Nakshatra Homeware",
+    "supplier": "Saraswati Precision Fasteners",
+    "supplier_gstin": "07AABCS3320P1Z1",
+    "buyer_gstin": "29AAACA3344C1Z2",
+    "lines": [
+      {
+        "sku": "SKU-ZST-601",
+        "description": "Sparkling Ginger Kombucha 330ml Can",
+        "pack_size": 1,
+        "qty": "50",
+        "unit": "pcs",
+        "unit_price": "48.00",
+        "gst_rate": "12",
+        "line_total": "2400.00"
+      }
+    ],
+    "agreed_freight": "300.00",
+    "delivery_window_end": "2026-10-01"
+  },
+  {
+    "po_no": "PO-HLD-2026-0275",
+    "brand": "Solstice Apparel",
+    "supplier": "Malabar Spice & Oil Co",
+    "supplier_gstin": "32AABCM6182L1Z4",
+    "buyer_gstin": "07AAACA5566D1Z3",
+    "lines": [
+      {
+        "sku": "SKU-ZST-602",
+        "description": "Corrugated 24-Can Master Carton",
+        "pack_size": 1,
+        "qty": "50",
+        "unit": "pcs",
+        "unit_price": "36.00",
+        "gst_rate": "18",
+        "line_total": "1800.00"
+      }
+    ],
+    "agreed_freight": "300.00",
+    "delivery_window_end": "2026-09-21"
+  },
+  {
+    "po_no": "PO-HLD-2026-0276",
+    "brand": "Taruver Agro",
+    "supplier": "Indus Valley Glassworks",
+    "supplier_gstin": "06AABCI2294D1Z7",
+    "buyer_gstin": "27AAACA1122B1Z1",
+    "lines": [
+      {
+        "sku": "SKU-PRN-701",
+        "description": "Herbal Handwash Refill Pouch 750ml",
+        "pack_size": 1,
+        "qty": "50",
+        "unit": "pcs",
+        "unit_price": "115.00",
+        "gst_rate": "18",
+        "line_total": "5750.00"
+      }
+    ],
+    "agreed_freight": "300.00",
+    "delivery_window_end": "2026-10-16"
+  },
+  {
+    "po_no": "PO-HLD-2026-0277",
+    "brand": "Zestora Beverages",
+    "supplier": "Kalinga Logistics & Crates",
+    "supplier_gstin": "21AABCK5508N1Z3",
+    "buyer_gstin": "07AAACA5566D1Z3",
+    "lines": [
+      {
+        "sku": "SKU-PRN-702",
+        "description": "HDPE Flip-Top Dispensing Cap 28mm",
+        "pack_size": 1,
+        "qty": "50",
+        "unit": "pcs",
+        "unit_price": "6.50",
+        "gst_rate": "18",
+        "line_total": "325.00"
+      }
+    ],
+    "agreed_freight": "300.00",
+    "delivery_window_end": "2026-10-16"
+  },
+  {
+    "po_no": "PO-HLD-2026-0278",
+    "brand": "PranaCare Labs",
+    "supplier": "Aravalli Paper Mills",
+    "supplier_gstin": "08AABCA8841E1Z6",
+    "buyer_gstin": "27AAACA1122B1Z1",
+    "lines": [
+      {
+        "sku": "SKU-AUR-801",
+        "description": "Handwoven Jute Gift Hamper Basket",
+        "pack_size": 1,
+        "qty": "50",
+        "unit": "pcs",
+        "unit_price": "165.00",
+        "gst_rate": "12",
+        "line_total": "8250.00"
+      }
+    ],
+    "agreed_freight": "300.00",
+    "delivery_window_end": "2026-09-30"
+  },
+  {
+    "po_no": "PO-HLD-2026-0279",
+    "brand": "Aurelia Crafts",
+    "supplier": "Cauvery Textile Weavers",
+    "supplier_gstin": "33AABCC1975H1Z0",
+    "buyer_gstin": "33AAACA7788E1Z4",
+    "lines": [
+      {
+        "sku": "SKU-AUR-802",
+        "description": "Soy Wax Scented Jar Candle 200g",
+        "pack_size": 1,
+        "qty": "50",
+        "unit": "pcs",
+        "unit_price": "210.00",
+        "gst_rate": "18",
+        "line_total": "10500.00"
+      }
+    ],
+    "agreed_freight": "300.00",
+    "delivery_window_end": "2026-10-11"
+  },
+  {
+    "po_no": "PO-HLD-2026-0280",
+    "brand": "Veloce Nutrition",
+    "supplier": "Narmada Botanicals & Extracts",
+    "supplier_gstin": "24AABCN7731M1Z2",
+    "buyer_gstin": "33AAACA7788E1Z4",
+    "lines": [
+      {
+        "sku": "SKU-VLC-101",
+        "description": "Whey Isolate Standup Pouch 1kg",
+        "pack_size": 1,
+        "qty": "80",
+        "unit": "pcs",
+        "unit_price": "850.00",
+        "gst_rate": "18",
+        "line_total": "68000.00"
+      }
+    ],
+    "agreed_freight": "300.00",
+    "delivery_window_end": "2026-10-23"
+  },
+  {
+    "po_no": "PO-HLD-2026-0281",
+    "brand": "Kaveri Botanics",
+    "supplier": "Vindhya Corrugators Pvt Ltd",
+    "supplier_gstin": "27AABCV9014R1Z8",
+    "buyer_gstin": "27AAACA1122B1Z1",
+    "lines": [
+      {
+        "sku": "SKU-VLC-102",
+        "description": "Electrolyte Sachet Box 30ct",
+        "pack_size": 1,
+        "qty": "80",
+        "unit": "pcs",
+        "unit_price": "240.00",
+        "gst_rate": "12",
+        "line_total": "19200.00"
+      }
+    ],
+    "agreed_freight": "300.00",
+    "delivery_window_end": "2026-09-27"
+  },
+  {
+    "po_no": "PO-HLD-2026-0282",
+    "brand": "Nakshatra Homeware",
+    "supplier": "Saraswati Precision Fasteners",
+    "supplier_gstin": "07AABCS3320P1Z1",
+    "buyer_gstin": "33AAACA7788E1Z4",
+    "lines": [
+      {
+        "sku": "SKU-KVR-201",
+        "description": "Cold Pressed Neem Oil 500ml Bottle",
+        "pack_size": 1,
+        "qty": "80",
+        "unit": "pcs",
+        "unit_price": "195.00",
+        "gst_rate": "18",
+        "line_total": "15600.00"
+      }
+    ],
+    "agreed_freight": "300.00",
+    "delivery_window_end": "2026-11-09"
+  },
+  {
+    "po_no": "PO-HLD-2026-0283",
+    "brand": "Solstice Apparel",
+    "supplier": "Malabar Spice & Oil Co",
+    "supplier_gstin": "32AABCM6182L1Z4",
+    "buyer_gstin": "29AAACA3344C1Z2",
+    "lines": [
+      {
+        "sku": "SKU-KVR-202",
+        "description": "Ashwagandha Root Powder Tin 250g",
+        "pack_size": 1,
+        "qty": "80",
+        "unit": "pcs",
+        "unit_price": "310.00",
+        "gst_rate": "12",
+        "line_total": "24800.00"
+      }
+    ],
+    "agreed_freight": "300.00",
+    "delivery_window_end": "2026-10-15"
+  },
+  {
+    "po_no": "PO-HLD-2026-0284",
+    "brand": "Taruver Agro",
+    "supplier": "Kalinga Logistics & Crates",
+    "supplier_gstin": "21AABCK5508N1Z3",
+    "buyer_gstin": "07AAACA5566D1Z3",
+    "lines": [
+      {
+        "sku": "SKU-NKS-301",
+        "description": "Borosilicate Storage Jar 1200ml",
+        "pack_size": 1,
+        "qty": "80",
+        "unit": "pcs",
+        "unit_price": "145.00",
+        "gst_rate": "18",
+        "line_total": "11600.00"
+      }
+    ],
+    "agreed_freight": "300.00",
+    "delivery_window_end": "2026-11-11"
+  },
+  {
+    "po_no": "PO-HLD-2026-0285",
+    "brand": "Zestora Beverages",
+    "supplier": "Aravalli Paper Mills",
+    "supplier_gstin": "08AABCA8841E1Z6",
+    "buyer_gstin": "27AAACA1122B1Z1",
+    "lines": [
+      {
+        "sku": "SKU-NKS-302",
+        "description": "Bamboo Lid Glass Canister Set",
+        "pack_size": 1,
+        "qty": "80",
+        "unit": "pcs",
+        "unit_price": "420.00",
+        "gst_rate": "18",
+        "line_total": "33600.00"
+      }
+    ],
+    "agreed_freight": "300.00",
+    "delivery_window_end": "2026-09-30"
+  },
+  {
+    "po_no": "PO-HLD-2026-0286",
+    "brand": "PranaCare Labs",
+    "supplier": "Cauvery Textile Weavers",
+    "supplier_gstin": "33AABCC1975H1Z0",
+    "buyer_gstin": "29AAACA3344C1Z2",
+    "lines": [
+      {
+        "sku": "SKU-SLS-401",
+        "description": "Combed Cotton Crew Tee Blank",
+        "pack_size": 1,
+        "qty": "80",
+        "unit": "pcs",
+        "unit_price": "185.00",
+        "gst_rate": "5",
+        "line_total": "14800.00"
+      }
+    ],
+    "agreed_freight": "300.00",
+    "delivery_window_end": "2026-10-12"
+  },
+  {
+    "po_no": "PO-HLD-2026-0287",
+    "brand": "Aurelia Crafts",
+    "supplier": "Sahyadri Cold Chain Supplies",
+    "supplier_gstin": "27AABCS6410F1Z2",
+    "buyer_gstin": "27AAACA1122B1Z1",
+    "lines": [
+      {
+        "sku": "SKU-SLS-402",
+        "description": "Recycled Poly Mailer 12x16in",
+        "pack_size": 1,
+        "qty": "80",
+        "unit": "pcs",
+        "unit_price": "12.50",
+        "gst_rate": "18",
+        "line_total": "1000.00"
+      }
+    ],
+    "agreed_freight": "300.00",
+    "delivery_window_end": "2026-10-07"
+  }
+]

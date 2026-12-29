@@ -1,0 +1,106 @@
+{
+  "dataset": "data\\holdout",
+  "label_tag": "holdout",
+  "v2": {
+    "sample_size": 300,
+    "correct": 299,
+    "decision_accuracy": 0.9967,
+    "accuracy_lower_bound_95": 0.9843,
+    "claims_99_percent": false,
+    "bad_payouts_missed_count": 0,
+    "bad_payouts_missed_rupees": "0.00",
+    "wrong_count": 1,
+    "error_capture_count": 1,
+    "error_capture_rate": 1.0,
+    "silent_misses_count": 0,
+    "silent_miss_ids": [],
+    "audit_sample_ids": [
+      "INV-HLD-0192",
+      "INV-HLD-0023"
+    ],
+    "audit_sample_count": 2,
+    "review_queue_count": 200,
+    "review_queue_pct": 66.67,
+    "per_class": {
+      "MATCHED": {
+        "support": 240,
+        "tp": 240,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "HOLD_PAYMENT": {
+        "support": 38,
+        "tp": 37,
+        "fp": 0,
+        "fn": 1,
+        "precision": 1.0,
+        "recall": 0.9737
+      },
+      "WAIT_SECOND_GRN": {
+        "support": 4,
+        "tp": 4,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "NEEDS_REVIEW": {
+        "support": 18,
+        "tp": 18,
+        "fp": 1,
+        "fn": 0,
+        "precision": 0.9474,
+        "recall": 1.0
+      }
+    },
+    "p95_latency_ms": 0.46,
+    "cost_per_300_usd": "0.0000",
+    "per_brand": {
+      "Aurelia Crafts": {
+        "count": 35,
+        "accuracy": 1.0,
+        "bad_payouts_missed": 0
+      },
+      "Kaveri Botanics": {
+        "count": 38,
+        "accuracy": 1.0,
+        "bad_payouts_missed": 0
+      },
+      "Nakshatra Homeware": {
+        "count": 38,
+        "accuracy": 1.0,
+        "bad_payouts_missed": 0
+      },
+      "PranaCare Labs": {
+        "count": 35,
+        "accuracy": 1.0,
+        "bad_payouts_missed": 0
+      },
+      "Solstice Apparel": {
+        "count": 39,
+        "accuracy": 0.9744,
+        "bad_payouts_missed": 0
+      },
+      "Taruver Agro": {
+        "count": 38,
+        "accuracy": 1.0,
+        "bad_payouts_missed": 0
+      },
+      "Veloce Nutrition": {
+        "count": 40,
+        "accuracy": 1.0,
+        "bad_payouts_missed": 0
+      },
+      "Zestora Beverages": {
+        "count": 37,
+        "accuracy": 1.0,
+        "bad_payouts_missed": 0
+      }
+    },
+    "failures_by_cause": {
+      "AMBIGUOUS_SKU_OR_PACK_SIZE": 1
+    }
+  }
+}

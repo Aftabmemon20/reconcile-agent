@@ -1,0 +1,3959 @@
+[
+  {
+    "invoice_id": "INV-HLD-0001",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": false,
+    "queue_reasons": []
+  },
+  {
+    "invoice_id": "INV-HLD-0002",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": false,
+    "queue_reasons": []
+  },
+  {
+    "invoice_id": "INV-HLD-0003",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": false,
+    "queue_reasons": []
+  },
+  {
+    "invoice_id": "INV-HLD-0004",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": false,
+    "queue_reasons": []
+  },
+  {
+    "invoice_id": "INV-HLD-0005",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": false,
+    "queue_reasons": []
+  },
+  {
+    "invoice_id": "INV-HLD-0006",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": false,
+    "queue_reasons": []
+  },
+  {
+    "invoice_id": "INV-HLD-0007",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": false,
+    "queue_reasons": []
+  },
+  {
+    "invoice_id": "INV-HLD-0008",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": false,
+    "queue_reasons": []
+  },
+  {
+    "invoice_id": "INV-HLD-0009",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": false,
+    "queue_reasons": []
+  },
+  {
+    "invoice_id": "INV-HLD-0010",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": false,
+    "queue_reasons": []
+  },
+  {
+    "invoice_id": "INV-HLD-0011",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": false,
+    "queue_reasons": []
+  },
+  {
+    "invoice_id": "INV-HLD-0012",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": false,
+    "queue_reasons": []
+  },
+  {
+    "invoice_id": "INV-HLD-0013",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "HIGH_AMOUNT"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0014",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "NEW_SUPPLIER"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0015",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "NEW_SUPPLIER"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0016",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "NEW_SUPPLIER"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0017",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "NEW_SUPPLIER"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0018",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "NEW_SUPPLIER"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0019",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "NEW_SUPPLIER"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0020",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "NEW_SUPPLIER"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0021",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": false,
+    "queue_reasons": []
+  },
+  {
+    "invoice_id": "INV-HLD-0022",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": false,
+    "queue_reasons": []
+  },
+  {
+    "invoice_id": "INV-HLD-0023",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": false,
+    "queue_reasons": []
+  },
+  {
+    "invoice_id": "INV-HLD-0024",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": false,
+    "queue_reasons": []
+  },
+  {
+    "invoice_id": "INV-HLD-0025",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": false,
+    "queue_reasons": []
+  },
+  {
+    "invoice_id": "INV-HLD-0026",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "NEW_SUPPLIER"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0027",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "NEW_SUPPLIER"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0028",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "NEW_SUPPLIER"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0029",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "NEW_SUPPLIER"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0030",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "NEW_SUPPLIER"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0031",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "NEW_SUPPLIER"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0032",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "NEW_SUPPLIER",
+      "HIGH_AMOUNT"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0033",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "HIGH_AMOUNT"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0034",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": false,
+    "queue_reasons": []
+  },
+  {
+    "invoice_id": "INV-HLD-0035",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": false,
+    "queue_reasons": []
+  },
+  {
+    "invoice_id": "INV-HLD-0036",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": false,
+    "queue_reasons": []
+  },
+  {
+    "invoice_id": "INV-HLD-0037",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": false,
+    "queue_reasons": []
+  },
+  {
+    "invoice_id": "INV-HLD-0038",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "NEW_SUPPLIER"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0039",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "NEW_SUPPLIER"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0040",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "NEW_SUPPLIER"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0041",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "NEW_SUPPLIER"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0042",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "NEW_SUPPLIER"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0043",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "NEW_SUPPLIER"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0044",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "NEW_SUPPLIER"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0045",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": false,
+    "queue_reasons": []
+  },
+  {
+    "invoice_id": "INV-HLD-0046",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "HIGH_AMOUNT"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0047",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": false,
+    "queue_reasons": []
+  },
+  {
+    "invoice_id": "INV-HLD-0048",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "HIGH_AMOUNT"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0049",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": false,
+    "queue_reasons": []
+  },
+  {
+    "invoice_id": "INV-HLD-0050",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "NEW_SUPPLIER"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0051",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "NEW_SUPPLIER",
+      "HIGH_AMOUNT"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0052",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "NEW_SUPPLIER"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0053",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "NEW_SUPPLIER"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0054",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "NEW_SUPPLIER",
+      "HIGH_AMOUNT"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0055",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "NEW_SUPPLIER"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0056",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "NEW_SUPPLIER"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0057",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": false,
+    "queue_reasons": []
+  },
+  {
+    "invoice_id": "INV-HLD-0058",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": false,
+    "queue_reasons": []
+  },
+  {
+    "invoice_id": "INV-HLD-0059",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": false,
+    "queue_reasons": []
+  },
+  {
+    "invoice_id": "INV-HLD-0060",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": false,
+    "queue_reasons": []
+  },
+  {
+    "invoice_id": "INV-HLD-0061",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": false,
+    "queue_reasons": []
+  },
+  {
+    "invoice_id": "INV-HLD-0062",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "NEW_SUPPLIER"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0063",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "NEW_SUPPLIER"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0064",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "NEW_SUPPLIER"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0065",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "NEW_SUPPLIER"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0066",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "NEW_SUPPLIER"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0067",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "NEW_SUPPLIER"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0068",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "NEW_SUPPLIER"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0069",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": false,
+    "queue_reasons": []
+  },
+  {
+    "invoice_id": "INV-HLD-0070",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": false,
+    "queue_reasons": []
+  },
+  {
+    "invoice_id": "INV-HLD-0071",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": false,
+    "queue_reasons": []
+  },
+  {
+    "invoice_id": "INV-HLD-0072",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": false,
+    "queue_reasons": []
+  },
+  {
+    "invoice_id": "INV-HLD-0073",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": false,
+    "queue_reasons": []
+  },
+  {
+    "invoice_id": "INV-HLD-0074",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "NEW_SUPPLIER"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0075",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "NEW_SUPPLIER"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0076",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "NEW_SUPPLIER"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0077",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "NEW_SUPPLIER"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0078",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "NEW_SUPPLIER"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0079",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "NEW_SUPPLIER"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0080",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "NEW_SUPPLIER"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0081",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": false,
+    "queue_reasons": []
+  },
+  {
+    "invoice_id": "INV-HLD-0082",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": false,
+    "queue_reasons": []
+  },
+  {
+    "invoice_id": "INV-HLD-0083",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": false,
+    "queue_reasons": []
+  },
+  {
+    "invoice_id": "INV-HLD-0084",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "HIGH_AMOUNT"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0085",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": false,
+    "queue_reasons": []
+  },
+  {
+    "invoice_id": "INV-HLD-0086",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "NEW_SUPPLIER"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0087",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "NEW_SUPPLIER"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0088",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "NEW_SUPPLIER"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0089",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "NEW_SUPPLIER"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0090",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "NEW_SUPPLIER",
+      "HIGH_AMOUNT"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0091",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "NEW_SUPPLIER"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0092",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "NEW_SUPPLIER"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0093",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": false,
+    "queue_reasons": []
+  },
+  {
+    "invoice_id": "INV-HLD-0094",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": false,
+    "queue_reasons": []
+  },
+  {
+    "invoice_id": "INV-HLD-0095",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": false,
+    "queue_reasons": []
+  },
+  {
+    "invoice_id": "INV-HLD-0096",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": false,
+    "queue_reasons": []
+  },
+  {
+    "invoice_id": "INV-HLD-0097",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": false,
+    "queue_reasons": []
+  },
+  {
+    "invoice_id": "INV-HLD-0098",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "NEW_SUPPLIER"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0099",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "NEW_SUPPLIER",
+      "HIGH_AMOUNT"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0100",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "NEW_SUPPLIER"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0101",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "NEW_SUPPLIER"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0102",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "NEW_SUPPLIER",
+      "HIGH_AMOUNT"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0103",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "NEW_SUPPLIER"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0104",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "NEW_SUPPLIER"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0105",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": false,
+    "queue_reasons": []
+  },
+  {
+    "invoice_id": "INV-HLD-0106",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": false,
+    "queue_reasons": []
+  },
+  {
+    "invoice_id": "INV-HLD-0107",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": false,
+    "queue_reasons": []
+  },
+  {
+    "invoice_id": "INV-HLD-0108",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": false,
+    "queue_reasons": []
+  },
+  {
+    "invoice_id": "INV-HLD-0109",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": false,
+    "queue_reasons": []
+  },
+  {
+    "invoice_id": "INV-HLD-0110",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "NEW_SUPPLIER"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0111",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "NEW_SUPPLIER"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0112",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "NEW_SUPPLIER"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0113",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "NEW_SUPPLIER"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0114",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "NEW_SUPPLIER"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0115",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "NEW_SUPPLIER"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0116",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "NEW_SUPPLIER",
+      "HIGH_AMOUNT"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0117",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": false,
+    "queue_reasons": []
+  },
+  {
+    "invoice_id": "INV-HLD-0118",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": false,
+    "queue_reasons": []
+  },
+  {
+    "invoice_id": "INV-HLD-0119",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": false,
+    "queue_reasons": []
+  },
+  {
+    "invoice_id": "INV-HLD-0120",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": false,
+    "queue_reasons": []
+  },
+  {
+    "invoice_id": "INV-HLD-0121",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": false,
+    "queue_reasons": []
+  },
+  {
+    "invoice_id": "INV-HLD-0122",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "NEW_SUPPLIER"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0123",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "NEW_SUPPLIER"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0124",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "NEW_SUPPLIER"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0125",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "NEW_SUPPLIER"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0126",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "NEW_SUPPLIER"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0127",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "NEW_SUPPLIER",
+      "HIGH_AMOUNT"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0128",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "NEW_SUPPLIER"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0129",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": false,
+    "queue_reasons": []
+  },
+  {
+    "invoice_id": "INV-HLD-0130",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": false,
+    "queue_reasons": []
+  },
+  {
+    "invoice_id": "INV-HLD-0131",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": false,
+    "queue_reasons": []
+  },
+  {
+    "invoice_id": "INV-HLD-0132",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": false,
+    "queue_reasons": []
+  },
+  {
+    "invoice_id": "INV-HLD-0133",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": false,
+    "queue_reasons": []
+  },
+  {
+    "invoice_id": "INV-HLD-0134",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "NEW_SUPPLIER"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0135",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "NEW_SUPPLIER"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0136",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "NEW_SUPPLIER"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0137",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "NEW_SUPPLIER"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0138",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "NEW_SUPPLIER"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0139",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "NEW_SUPPLIER",
+      "HIGH_AMOUNT"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0140",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "NEW_SUPPLIER"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0141",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": false,
+    "queue_reasons": []
+  },
+  {
+    "invoice_id": "INV-HLD-0142",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": false,
+    "queue_reasons": []
+  },
+  {
+    "invoice_id": "INV-HLD-0143",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": false,
+    "queue_reasons": []
+  },
+  {
+    "invoice_id": "INV-HLD-0144",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": false,
+    "queue_reasons": []
+  },
+  {
+    "invoice_id": "INV-HLD-0145",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": false,
+    "queue_reasons": []
+  },
+  {
+    "invoice_id": "INV-HLD-0146",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "NEW_SUPPLIER"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0147",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "NEW_SUPPLIER"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0148",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "NEW_SUPPLIER"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0149",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "NEW_SUPPLIER"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0150",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "NEW_SUPPLIER"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0151",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "NEW_SUPPLIER"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0152",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "NEW_SUPPLIER",
+      "HIGH_AMOUNT"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0153",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": false,
+    "queue_reasons": []
+  },
+  {
+    "invoice_id": "INV-HLD-0154",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": false,
+    "queue_reasons": []
+  },
+  {
+    "invoice_id": "INV-HLD-0155",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": false,
+    "queue_reasons": []
+  },
+  {
+    "invoice_id": "INV-HLD-0156",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": false,
+    "queue_reasons": []
+  },
+  {
+    "invoice_id": "INV-HLD-0157",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": false,
+    "queue_reasons": []
+  },
+  {
+    "invoice_id": "INV-HLD-0158",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "NEW_SUPPLIER"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0159",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "NEW_SUPPLIER",
+      "HIGH_AMOUNT"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0160",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "NEW_SUPPLIER"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0161",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "NEW_SUPPLIER"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0162",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "NEW_SUPPLIER"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0163",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "NEW_SUPPLIER"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0164",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "NEW_SUPPLIER"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0165",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": false,
+    "queue_reasons": []
+  },
+  {
+    "invoice_id": "INV-HLD-0166",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": false,
+    "queue_reasons": []
+  },
+  {
+    "invoice_id": "INV-HLD-0167",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": false,
+    "queue_reasons": []
+  },
+  {
+    "invoice_id": "INV-HLD-0168",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": false,
+    "queue_reasons": []
+  },
+  {
+    "invoice_id": "INV-HLD-0169",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": false,
+    "queue_reasons": []
+  },
+  {
+    "invoice_id": "INV-HLD-0170",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "NEW_SUPPLIER"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0171",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "NEW_SUPPLIER",
+      "HIGH_AMOUNT"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0172",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "NEW_SUPPLIER"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0173",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "NEW_SUPPLIER"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0174",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "NEW_SUPPLIER",
+      "HIGH_AMOUNT"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0175",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "NEW_SUPPLIER"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0176",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "NEW_SUPPLIER",
+      "HIGH_AMOUNT"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0177",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": false,
+    "queue_reasons": []
+  },
+  {
+    "invoice_id": "INV-HLD-0178",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": false,
+    "queue_reasons": []
+  },
+  {
+    "invoice_id": "INV-HLD-0179",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": false,
+    "queue_reasons": []
+  },
+  {
+    "invoice_id": "INV-HLD-0180",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": false,
+    "queue_reasons": []
+  },
+  {
+    "invoice_id": "INV-HLD-0181",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": false,
+    "queue_reasons": []
+  },
+  {
+    "invoice_id": "INV-HLD-0182",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "NEW_SUPPLIER"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0183",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "NEW_SUPPLIER"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0184",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "NEW_SUPPLIER"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0185",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "NEW_SUPPLIER"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0186",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "NEW_SUPPLIER"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0187",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "NEW_SUPPLIER"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0188",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "NEW_SUPPLIER",
+      "HIGH_AMOUNT"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0189",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": false,
+    "queue_reasons": []
+  },
+  {
+    "invoice_id": "INV-HLD-0190",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": false,
+    "queue_reasons": []
+  },
+  {
+    "invoice_id": "INV-HLD-0191",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": false,
+    "queue_reasons": []
+  },
+  {
+    "invoice_id": "INV-HLD-0192",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": false,
+    "queue_reasons": []
+  },
+  {
+    "invoice_id": "INV-HLD-0193",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": false,
+    "queue_reasons": []
+  },
+  {
+    "invoice_id": "INV-HLD-0194",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "NEW_SUPPLIER"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0195",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "NEW_SUPPLIER"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0196",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "NEW_SUPPLIER"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0197",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "NEW_SUPPLIER"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0198",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "NEW_SUPPLIER",
+      "HIGH_AMOUNT"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0199",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "NEW_SUPPLIER"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0200",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "NEW_SUPPLIER"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0201",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "HIGH_AMOUNT"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0202",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": false,
+    "queue_reasons": []
+  },
+  {
+    "invoice_id": "INV-HLD-0203",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": false,
+    "queue_reasons": []
+  },
+  {
+    "invoice_id": "INV-HLD-0204",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": false,
+    "queue_reasons": []
+  },
+  {
+    "invoice_id": "INV-HLD-0205",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": false,
+    "queue_reasons": []
+  },
+  {
+    "invoice_id": "INV-HLD-0206",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "NEW_SUPPLIER"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0207",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "NEW_SUPPLIER"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0208",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "NEW_SUPPLIER"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0209",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "NEW_SUPPLIER"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0210",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "NEW_SUPPLIER"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0211",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "NEW_SUPPLIER"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0212",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "NEW_SUPPLIER"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0213",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": false,
+    "queue_reasons": []
+  },
+  {
+    "invoice_id": "INV-HLD-0214",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": false,
+    "queue_reasons": []
+  },
+  {
+    "invoice_id": "INV-HLD-0215",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": false,
+    "queue_reasons": []
+  },
+  {
+    "invoice_id": "INV-HLD-0216",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": false,
+    "queue_reasons": []
+  },
+  {
+    "invoice_id": "INV-HLD-0217",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": false,
+    "queue_reasons": []
+  },
+  {
+    "invoice_id": "INV-HLD-0218",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "NEW_SUPPLIER"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0219",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "NEW_SUPPLIER"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0220",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "NEW_SUPPLIER"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0221",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "NEW_SUPPLIER"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0222",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "NEW_SUPPLIER"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0223",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "NEW_SUPPLIER"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0224",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "NEW_SUPPLIER"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0225",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": false,
+    "queue_reasons": []
+  },
+  {
+    "invoice_id": "INV-HLD-0226",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": false,
+    "queue_reasons": []
+  },
+  {
+    "invoice_id": "INV-HLD-0227",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": false,
+    "queue_reasons": []
+  },
+  {
+    "invoice_id": "INV-HLD-0228",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": false,
+    "queue_reasons": []
+  },
+  {
+    "invoice_id": "INV-HLD-0229",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": false,
+    "queue_reasons": []
+  },
+  {
+    "invoice_id": "INV-HLD-0230",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "NEW_SUPPLIER"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0231",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "NEW_SUPPLIER"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0232",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "NEW_SUPPLIER"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0233",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "NEW_SUPPLIER"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0234",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "NEW_SUPPLIER"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0235",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "NEW_SUPPLIER"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0236",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "NEW_SUPPLIER"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0237",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": false,
+    "queue_reasons": []
+  },
+  {
+    "invoice_id": "INV-HLD-0238",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "HIGH_AMOUNT"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0239",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": false,
+    "queue_reasons": []
+  },
+  {
+    "invoice_id": "INV-HLD-0240",
+    "decision": "MATCHED",
+    "reason_codes": [],
+    "evidence": [],
+    "money_at_risk": "0.00",
+    "in_review_queue": false,
+    "queue_reasons": []
+  },
+  {
+    "invoice_id": "INV-HLD-0241",
+    "decision": "NEEDS_REVIEW",
+    "reason_codes": [
+      "UNREADABLE_DOCUMENT"
+    ],
+    "evidence": [
+      {
+        "document": "INV-HLD-0241",
+        "field": "is_readable",
+        "expected": "True",
+        "actual": "False",
+        "snippet": null
+      }
+    ],
+    "money_at_risk": "0.00",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "DECISION_NEEDS_REVIEW",
+      "RULE_FAILED"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0242",
+    "decision": "NEEDS_REVIEW",
+    "reason_codes": [
+      "UNREADABLE_DOCUMENT"
+    ],
+    "evidence": [
+      {
+        "document": "INV-HLD-0242",
+        "field": "is_readable",
+        "expected": "True",
+        "actual": "False",
+        "snippet": null
+      }
+    ],
+    "money_at_risk": "0.00",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "DECISION_NEEDS_REVIEW",
+      "RULE_FAILED"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0243",
+    "decision": "NEEDS_REVIEW",
+    "reason_codes": [
+      "UNREADABLE_DOCUMENT"
+    ],
+    "evidence": [
+      {
+        "document": "INV-HLD-0243",
+        "field": "is_readable",
+        "expected": "True",
+        "actual": "False",
+        "snippet": null
+      }
+    ],
+    "money_at_risk": "0.00",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "DECISION_NEEDS_REVIEW",
+      "RULE_FAILED"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0244",
+    "decision": "NEEDS_REVIEW",
+    "reason_codes": [
+      "MISSING_OR_UNKNOWN_PO"
+    ],
+    "evidence": [
+      {
+        "document": "INV-HLD-0244",
+        "field": "po_no",
+        "expected": "valid PO number",
+        "actual": "",
+        "snippet": null
+      }
+    ],
+    "money_at_risk": "17660.00",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "DECISION_NEEDS_REVIEW",
+      "RULE_FAILED"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0245",
+    "decision": "NEEDS_REVIEW",
+    "reason_codes": [
+      "MISSING_OR_UNKNOWN_PO"
+    ],
+    "evidence": [
+      {
+        "document": "INV-HLD-0245",
+        "field": "po_no",
+        "expected": "valid PO number",
+        "actual": "",
+        "snippet": null
+      }
+    ],
+    "money_at_risk": "8855.00",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "DECISION_NEEDS_REVIEW",
+      "RULE_FAILED"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0246",
+    "decision": "NEEDS_REVIEW",
+    "reason_codes": [
+      "MISSING_OR_UNKNOWN_PO"
+    ],
+    "evidence": [
+      {
+        "document": "INV-HLD-0246",
+        "field": "po_no",
+        "expected": "valid PO number",
+        "actual": "PO-UNKNOWN-9999",
+        "snippet": null
+      }
+    ],
+    "money_at_risk": "25080.00",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "DECISION_NEEDS_REVIEW",
+      "RULE_FAILED",
+      "NEW_SUPPLIER"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0247",
+    "decision": "NEEDS_REVIEW",
+    "reason_codes": [
+      "SUPPLIER_MISMATCH"
+    ],
+    "evidence": [
+      {
+        "document": "INV-HLD-0247",
+        "field": "supplier",
+        "expected": "Shree Ganesh Packaging Pvt Ltd",
+        "actual": "Malabar Spice & Oil Co",
+        "snippet": null
+      }
+    ],
+    "money_at_risk": "10012.50",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "DECISION_NEEDS_REVIEW",
+      "RULE_FAILED",
+      "NEW_SUPPLIER"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0248",
+    "decision": "NEEDS_REVIEW",
+    "reason_codes": [
+      "SUPPLIER_MISMATCH"
+    ],
+    "evidence": [
+      {
+        "document": "INV-HLD-0248",
+        "field": "supplier",
+        "expected": "Deccan Polyplast LLP",
+        "actual": "Indus Valley Glassworks",
+        "snippet": null
+      }
+    ],
+    "money_at_risk": "1037.50",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "DECISION_NEEDS_REVIEW",
+      "RULE_FAILED",
+      "NEW_SUPPLIER"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0249",
+    "decision": "NEEDS_REVIEW",
+    "reason_codes": [
+      "SUPPLIER_MISMATCH"
+    ],
+    "evidence": [
+      {
+        "document": "INV-HLD-0249",
+        "field": "supplier_gstin",
+        "expected": "24AABCN7731M1Z2",
+        "actual": "21AABCK5508N1Z3",
+        "snippet": null
+      }
+    ],
+    "money_at_risk": "13950.00",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "DECISION_NEEDS_REVIEW",
+      "RULE_FAILED"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0250",
+    "decision": "NEEDS_REVIEW",
+    "reason_codes": [
+      "SUPPLIER_MISMATCH"
+    ],
+    "evidence": [
+      {
+        "document": "INV-HLD-0250",
+        "field": "supplier_gstin",
+        "expected": "27AABCV9014R1Z8",
+        "actual": "08AABCA8841E1Z6",
+        "snippet": null
+      }
+    ],
+    "money_at_risk": "18150.00",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "DECISION_NEEDS_REVIEW",
+      "RULE_FAILED"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0251",
+    "decision": "NEEDS_REVIEW",
+    "reason_codes": [
+      "SUPPLIER_MISMATCH",
+      "UNIT_PRICE_ABOVE_PO"
+    ],
+    "evidence": [
+      {
+        "document": "INV-HLD-0251",
+        "field": "supplier",
+        "expected": "Deccan Polyplast LLP",
+        "actual": "Aravalli Paper Mills",
+        "snippet": null
+      },
+      {
+        "document": "INV-HLD-0251",
+        "field": "lines[0].unit_price",
+        "expected": "48.00",
+        "actual": "73.00",
+        "snippet": null
+      }
+    ],
+    "money_at_risk": "4388.00",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "DECISION_NEEDS_REVIEW",
+      "RULE_FAILED",
+      "NEW_SUPPLIER"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0252",
+    "decision": "NEEDS_REVIEW",
+    "reason_codes": [
+      "MISSING_OR_UNKNOWN_PO",
+      "GRAND_TOTAL_MISMATCH"
+    ],
+    "evidence": [
+      {
+        "document": "INV-HLD-0252",
+        "field": "po_no",
+        "expected": "valid PO number",
+        "actual": "PO-NONEXISTENT-77",
+        "snippet": null
+      },
+      {
+        "document": "INV-HLD-0252",
+        "field": "total",
+        "expected": "2424.00",
+        "actual": "2574.00",
+        "snippet": null
+      }
+    ],
+    "money_at_risk": "2574.00",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "DECISION_NEEDS_REVIEW",
+      "RULE_FAILED"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0253",
+    "decision": "HOLD_PAYMENT",
+    "reason_codes": [
+      "DUPLICATE_INVOICE",
+      "OVERBILLED_BEYOND_PO"
+    ],
+    "evidence": [
+      {
+        "document": "INV-HLD-0253",
+        "field": "invoice_no",
+        "expected": "unique invoice (matches INV-HLD-0001)",
+        "actual": "hld-2026-0001",
+        "snippet": null
+      },
+      {
+        "document": "INV-HLD-0253",
+        "field": "qty[SKU-VLC-101]",
+        "expected": "<= ordered 100",
+        "actual": "140",
+        "snippet": null
+      }
+    ],
+    "money_at_risk": "40320.00",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "DECISION_HOLD_PAYMENT",
+      "RULE_FAILED"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0254",
+    "decision": "HOLD_PAYMENT",
+    "reason_codes": [
+      "DUPLICATE_INVOICE",
+      "OVERBILLED_BEYOND_PO"
+    ],
+    "evidence": [
+      {
+        "document": "INV-HLD-0254",
+        "field": "invoice_no",
+        "expected": "unique invoice (matches INV-HLD-0002)",
+        "actual": "HLD 2026 0002",
+        "snippet": null
+      },
+      {
+        "document": "INV-HLD-0254",
+        "field": "qty[SKU-VLC-101]",
+        "expected": "<= ordered 100",
+        "actual": "160",
+        "snippet": null
+      }
+    ],
+    "money_at_risk": "60480.00",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "DECISION_HOLD_PAYMENT",
+      "RULE_FAILED"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0255",
+    "decision": "HOLD_PAYMENT",
+    "reason_codes": [
+      "DUPLICATE_INVOICE",
+      "OVERBILLED_BEYOND_PO"
+    ],
+    "evidence": [
+      {
+        "document": "INV-HLD-0255",
+        "field": "invoice_no",
+        "expected": "unique invoice (matches INV-HLD-0003)",
+        "actual": "HLD-002026-000003",
+        "snippet": null
+      },
+      {
+        "document": "INV-HLD-0255",
+        "field": "qty[SKU-VLC-102]",
+        "expected": "<= ordered 100",
+        "actual": "140",
+        "snippet": null
+      }
+    ],
+    "money_at_risk": "10952.00",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "DECISION_HOLD_PAYMENT",
+      "RULE_FAILED"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0256",
+    "decision": "HOLD_PAYMENT",
+    "reason_codes": [
+      "NEAR_DUPLICATE_INVOICE",
+      "OVERBILLED_BEYOND_PO"
+    ],
+    "evidence": [
+      {
+        "document": "INV-HLD-0256",
+        "field": "total+lines+date",
+        "expected": "distinct from INV-HLD-0011 (HLD/2026/0011)",
+        "actual": "HLD/2026/0256 total=1644.86 date=2026-11-16",
+        "snippet": null
+      },
+      {
+        "document": "INV-HLD-0256",
+        "field": "qty[SKU-PRN-702]",
+        "expected": "<= ordered 58",
+        "actual": "116",
+        "snippet": null
+      }
+    ],
+    "money_at_risk": "1644.86",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "DECISION_HOLD_PAYMENT",
+      "RULE_FAILED"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0257",
+    "decision": "HOLD_PAYMENT",
+    "reason_codes": [
+      "NEAR_DUPLICATE_INVOICE",
+      "OVERBILLED_BEYOND_PO"
+    ],
+    "evidence": [
+      {
+        "document": "INV-HLD-0257",
+        "field": "total+lines+date",
+        "expected": "distinct from INV-HLD-0012 (HLD/2026/0012)",
+        "actual": "HLD/2026/0257 total=53464.50 date=2026-10-22",
+        "snippet": null
+      },
+      {
+        "document": "INV-HLD-0257",
+        "field": "qty[SKU-VLC-101]",
+        "expected": "<= ordered 39",
+        "actual": "78",
+        "snippet": null
+      },
+      {
+        "document": "INV-HLD-0257",
+        "field": "qty[SKU-SLS-401]",
+        "expected": "<= ordered 70",
+        "actual": "140",
+        "snippet": null
+      }
+    ],
+    "money_at_risk": "53464.50",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "DECISION_HOLD_PAYMENT",
+      "RULE_FAILED"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0258",
+    "decision": "HOLD_PAYMENT",
+    "reason_codes": [
+      "NEAR_DUPLICATE_INVOICE",
+      "OVERBILLED_BEYOND_PO"
+    ],
+    "evidence": [
+      {
+        "document": "INV-HLD-0258",
+        "field": "total+lines+date",
+        "expected": "distinct from INV-HLD-0013 (HLD/2026/0013)",
+        "actual": "HLD/2026/0258 total=126579.30 date=2026-10-05",
+        "snippet": null
+      },
+      {
+        "document": "INV-HLD-0258",
+        "field": "qty[SKU-PRN-701]",
+        "expected": "<= ordered 129",
+        "actual": "258",
+        "snippet": null
+      },
+      {
+        "document": "INV-HLD-0258",
+        "field": "qty[SKU-VLC-101]",
+        "expected": "<= ordered 108",
+        "actual": "216",
+        "snippet": null
+      }
+    ],
+    "money_at_risk": "126579.30",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "DECISION_HOLD_PAYMENT",
+      "RULE_FAILED",
+      "HIGH_AMOUNT"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0259",
+    "decision": "HOLD_PAYMENT",
+    "reason_codes": [
+      "DUPLICATE_INVOICE",
+      "WRONG_TAX_SPLIT",
+      "OVERBILLED_BEYOND_PO"
+    ],
+    "evidence": [
+      {
+        "document": "INV-HLD-0259",
+        "field": "invoice_no",
+        "expected": "unique invoice (matches INV-HLD-0021)",
+        "actual": "hld/2026/0021",
+        "snippet": null
+      },
+      {
+        "document": "INV-HLD-0259",
+        "field": "cgst/sgst/igst",
+        "expected": "inter-state IGST only, CGST=0, SGST=0",
+        "actual": "cgst=868.46, sgst=868.45, igst=0.00",
+        "snippet": null
+      },
+      {
+        "document": "INV-HLD-0259",
+        "field": "qty[SKU-AUR-802]",
+        "expected": "<= ordered 44",
+        "actual": "88",
+        "snippet": null
+      },
+      {
+        "document": "INV-HLD-0259",
+        "field": "qty[SKU-PRN-702]",
+        "expected": "<= ordered 63",
+        "actual": "126",
+        "snippet": null
+      }
+    ],
+    "money_at_risk": "11386.41",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "DECISION_HOLD_PAYMENT",
+      "RULE_FAILED"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0260",
+    "decision": "HOLD_PAYMENT",
+    "reason_codes": [
+      "NEAR_DUPLICATE_INVOICE",
+      "OVERBILLED_BEYOND_PO"
+    ],
+    "evidence": [
+      {
+        "document": "INV-HLD-0260",
+        "field": "total+lines+date",
+        "expected": "distinct from INV-HLD-0026 (HLD/2026/0026)",
+        "actual": "HLD/2026/0260 total=55936.08 date=2026-10-02",
+        "snippet": null
+      },
+      {
+        "document": "INV-HLD-0260",
+        "field": "qty[SKU-ZST-601]",
+        "expected": "<= ordered 33",
+        "actual": "66",
+        "snippet": null
+      },
+      {
+        "document": "INV-HLD-0260",
+        "field": "qty[SKU-VLC-101]",
+        "expected": "<= ordered 54",
+        "actual": "108",
+        "snippet": null
+      }
+    ],
+    "money_at_risk": "55936.08",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "DECISION_HOLD_PAYMENT",
+      "RULE_FAILED",
+      "NEW_SUPPLIER"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0261",
+    "decision": "HOLD_PAYMENT",
+    "reason_codes": [
+      "LINE_TOTAL_MISMATCH"
+    ],
+    "evidence": [
+      {
+        "document": "INV-HLD-0261",
+        "field": "lines[0].line_total",
+        "expected": "42500.00",
+        "actual": "42545.00",
+        "snippet": null
+      }
+    ],
+    "money_at_risk": "50503.10",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "DECISION_HOLD_PAYMENT",
+      "RULE_FAILED"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0262",
+    "decision": "HOLD_PAYMENT",
+    "reason_codes": [
+      "LINE_TOTAL_MISMATCH"
+    ],
+    "evidence": [
+      {
+        "document": "INV-HLD-0262",
+        "field": "lines[0].line_total",
+        "expected": "12000.00",
+        "actual": "12045.00",
+        "snippet": null
+      }
+    ],
+    "money_at_risk": "13790.40",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "DECISION_HOLD_PAYMENT",
+      "RULE_FAILED",
+      "NEW_SUPPLIER"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0263",
+    "decision": "HOLD_PAYMENT",
+    "reason_codes": [
+      "SUBTOTAL_MISMATCH"
+    ],
+    "evidence": [
+      {
+        "document": "INV-HLD-0263",
+        "field": "subtotal",
+        "expected": "9750.00",
+        "actual": "9825.00",
+        "snippet": null
+      }
+    ],
+    "money_at_risk": "11880.00",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "DECISION_HOLD_PAYMENT",
+      "RULE_FAILED",
+      "NEW_SUPPLIER"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0264",
+    "decision": "HOLD_PAYMENT",
+    "reason_codes": [
+      "SUBTOTAL_MISMATCH"
+    ],
+    "evidence": [
+      {
+        "document": "INV-HLD-0264",
+        "field": "subtotal",
+        "expected": "15500.00",
+        "actual": "15575.00",
+        "snippet": null
+      }
+    ],
+    "money_at_risk": "17735.00",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "DECISION_HOLD_PAYMENT",
+      "RULE_FAILED",
+      "NEW_SUPPLIER"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0265",
+    "decision": "HOLD_PAYMENT",
+    "reason_codes": [
+      "GST_DRIFT"
+    ],
+    "evidence": [
+      {
+        "document": "INV-HLD-0265",
+        "field": "gst_total",
+        "expected": "1305.00",
+        "actual": "1365.00",
+        "snippet": null
+      }
+    ],
+    "money_at_risk": "8915.00",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "DECISION_HOLD_PAYMENT",
+      "RULE_FAILED",
+      "NEW_SUPPLIER"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0266",
+    "decision": "HOLD_PAYMENT",
+    "reason_codes": [
+      "GST_DRIFT"
+    ],
+    "evidence": [
+      {
+        "document": "INV-HLD-0266",
+        "field": "gst_total",
+        "expected": "3780.00",
+        "actual": "3840.00",
+        "snippet": null
+      }
+    ],
+    "money_at_risk": "25140.00",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "DECISION_HOLD_PAYMENT",
+      "RULE_FAILED",
+      "NEW_SUPPLIER"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0267",
+    "decision": "HOLD_PAYMENT",
+    "reason_codes": [
+      "GRAND_TOTAL_MISMATCH"
+    ],
+    "evidence": [
+      {
+        "document": "INV-HLD-0267",
+        "field": "total",
+        "expected": "10012.50",
+        "actual": "10132.50",
+        "snippet": null
+      }
+    ],
+    "money_at_risk": "10132.50",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "DECISION_HOLD_PAYMENT",
+      "RULE_FAILED",
+      "NEW_SUPPLIER"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0268",
+    "decision": "HOLD_PAYMENT",
+    "reason_codes": [
+      "GRAND_TOTAL_MISMATCH"
+    ],
+    "evidence": [
+      {
+        "document": "INV-HLD-0268",
+        "field": "total",
+        "expected": "1037.50",
+        "actual": "1157.50",
+        "snippet": null
+      }
+    ],
+    "money_at_risk": "1157.50",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "DECISION_HOLD_PAYMENT",
+      "RULE_FAILED",
+      "NEW_SUPPLIER"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0269",
+    "decision": "HOLD_PAYMENT",
+    "reason_codes": [
+      "WRONG_TAX_SPLIT"
+    ],
+    "evidence": [
+      {
+        "document": "INV-HLD-0269",
+        "field": "cgst/sgst/igst",
+        "expected": "intra-state CGST=SGST, IGST=0",
+        "actual": "cgst=0.00, sgst=0.00, igst=650.00",
+        "snippet": null
+      }
+    ],
+    "money_at_risk": "13950.00",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "DECISION_HOLD_PAYMENT",
+      "RULE_FAILED"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0270",
+    "decision": "HOLD_PAYMENT",
+    "reason_codes": [
+      "WRONG_TAX_SPLIT"
+    ],
+    "evidence": [
+      {
+        "document": "INV-HLD-0270",
+        "field": "cgst/sgst/igst",
+        "expected": "inter-state IGST only, CGST=0, SGST=0",
+        "actual": "cgst=425.00, sgst=425.00, igst=0.00",
+        "snippet": null
+      }
+    ],
+    "money_at_risk": "18150.00",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "DECISION_HOLD_PAYMENT",
+      "RULE_FAILED"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0271",
+    "decision": "HOLD_PAYMENT",
+    "reason_codes": [
+      "GST_DRIFT",
+      "UNAPPROVED_FREIGHT"
+    ],
+    "evidence": [
+      {
+        "document": "INV-HLD-0271",
+        "field": "gst_total",
+        "expected": "288.00",
+        "actual": "328.00",
+        "snippet": null
+      },
+      {
+        "document": "INV-HLD-0271",
+        "field": "freight",
+        "expected": "200.00",
+        "actual": "450.00",
+        "snippet": null
+      }
+    ],
+    "money_at_risk": "3178.00",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "DECISION_HOLD_PAYMENT",
+      "RULE_FAILED"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0272",
+    "decision": "HOLD_PAYMENT",
+    "reason_codes": [
+      "SUBTOTAL_MISMATCH",
+      "OVERBILLED_BEYOND_PO"
+    ],
+    "evidence": [
+      {
+        "document": "INV-HLD-0272",
+        "field": "subtotal",
+        "expected": "2340.00",
+        "actual": "2390.00",
+        "snippet": null
+      },
+      {
+        "document": "INV-HLD-0272",
+        "field": "qty[SKU-ZST-602]",
+        "expected": "<= ordered 50",
+        "actual": "65",
+        "snippet": null
+      }
+    ],
+    "money_at_risk": "3111.20",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "DECISION_HOLD_PAYMENT",
+      "RULE_FAILED"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0273",
+    "decision": "HOLD_PAYMENT",
+    "reason_codes": [
+      "UNIT_PRICE_ABOVE_PO"
+    ],
+    "evidence": [
+      {
+        "document": "INV-HLD-0273",
+        "field": "lines[0].unit_price",
+        "expected": "115.00",
+        "actual": "127.50",
+        "snippet": null
+      }
+    ],
+    "money_at_risk": "7822.50",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "DECISION_HOLD_PAYMENT",
+      "RULE_FAILED",
+      "NEW_SUPPLIER"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0274",
+    "decision": "HOLD_PAYMENT",
+    "reason_codes": [
+      "UNIT_PRICE_ABOVE_PO"
+    ],
+    "evidence": [
+      {
+        "document": "INV-HLD-0274",
+        "field": "lines[0].unit_price",
+        "expected": "6.50",
+        "actual": "19.00",
+        "snippet": null
+      }
+    ],
+    "money_at_risk": "1421.00",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "DECISION_HOLD_PAYMENT",
+      "RULE_FAILED",
+      "NEW_SUPPLIER"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0275",
+    "decision": "HOLD_PAYMENT",
+    "reason_codes": [
+      "UNIT_PRICE_ABOVE_PO"
+    ],
+    "evidence": [
+      {
+        "document": "INV-HLD-0275",
+        "field": "lines[0].unit_price",
+        "expected": "165.00",
+        "actual": "177.50",
+        "snippet": null
+      }
+    ],
+    "money_at_risk": "10240.00",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "DECISION_HOLD_PAYMENT",
+      "RULE_FAILED",
+      "NEW_SUPPLIER"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0276",
+    "decision": "HOLD_PAYMENT",
+    "reason_codes": [
+      "UNIT_PRICE_ABOVE_PO"
+    ],
+    "evidence": [
+      {
+        "document": "INV-HLD-0276",
+        "field": "lines[0].unit_price",
+        "expected": "210.00",
+        "actual": "222.50",
+        "snippet": null
+      }
+    ],
+    "money_at_risk": "13427.50",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "DECISION_HOLD_PAYMENT",
+      "RULE_FAILED",
+      "NEW_SUPPLIER"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0277",
+    "decision": "HOLD_PAYMENT",
+    "reason_codes": [
+      "UNAPPROVED_FREIGHT"
+    ],
+    "evidence": [
+      {
+        "document": "INV-HLD-0277",
+        "field": "freight",
+        "expected": "250.00",
+        "actual": "680.00",
+        "snippet": null
+      }
+    ],
+    "money_at_risk": "50830.00",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "DECISION_HOLD_PAYMENT",
+      "RULE_FAILED",
+      "NEW_SUPPLIER"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0278",
+    "decision": "HOLD_PAYMENT",
+    "reason_codes": [
+      "UNAPPROVED_FREIGHT"
+    ],
+    "evidence": [
+      {
+        "document": "INV-HLD-0278",
+        "field": "freight",
+        "expected": "250.00",
+        "actual": "680.00",
+        "snippet": null
+      }
+    ],
+    "money_at_risk": "14120.00",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "DECISION_HOLD_PAYMENT",
+      "RULE_FAILED",
+      "NEW_SUPPLIER"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0279",
+    "decision": "HOLD_PAYMENT",
+    "reason_codes": [
+      "UNAPPROVED_FREIGHT"
+    ],
+    "evidence": [
+      {
+        "document": "INV-HLD-0279",
+        "field": "freight",
+        "expected": "250.00",
+        "actual": "680.00",
+        "snippet": null
+      }
+    ],
+    "money_at_risk": "12185.00",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "DECISION_HOLD_PAYMENT",
+      "RULE_FAILED",
+      "NEW_SUPPLIER"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0280",
+    "decision": "NEEDS_REVIEW",
+    "reason_codes": [
+      "AMBIGUOUS_SKU_OR_PACK_SIZE"
+    ],
+    "evidence": [
+      {
+        "document": "INV-HLD-0280",
+        "field": "lines[0].pack_size",
+        "expected": "explicit pack_size for box vs PO pcs (pack_size=1)",
+        "actual": "unit=box, pack_size=1",
+        "snippet": null
+      }
+    ],
+    "money_at_risk": "2120.00",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "DECISION_NEEDS_REVIEW",
+      "RULE_FAILED",
+      "NEW_SUPPLIER"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0281",
+    "decision": "HOLD_PAYMENT",
+    "reason_codes": [
+      "UNIT_PRICE_ABOVE_PO",
+      "SHORT_RECEIPT_WINDOW_OPEN"
+    ],
+    "evidence": [
+      {
+        "document": "INV-HLD-0281",
+        "field": "lines[0].unit_price",
+        "expected": "145.00",
+        "actual": "153.00",
+        "snippet": null
+      },
+      {
+        "document": "PO-HLD-2026-0268",
+        "field": "accepted_qty[SKU-NKS-301]",
+        "expected": "billed=50 (window ends 2026-11-07)",
+        "actual": "accepted=30 (as_of=2026-11-06)",
+        "snippet": null
+      }
+    ],
+    "money_at_risk": "9327.00",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "DECISION_HOLD_PAYMENT",
+      "RULE_FAILED",
+      "NEW_SUPPLIER"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0282",
+    "decision": "HOLD_PAYMENT",
+    "reason_codes": [
+      "UNAPPROVED_FREIGHT",
+      "SHORT_RECEIPT_WINDOW_CLOSED"
+    ],
+    "evidence": [
+      {
+        "document": "INV-HLD-0282",
+        "field": "freight",
+        "expected": "100.00",
+        "actual": "400.00",
+        "snippet": null
+      },
+      {
+        "document": "PO-HLD-2026-0269",
+        "field": "accepted_qty[SKU-NKS-302]",
+        "expected": "billed=50 (window ended 2026-10-28; suggest credit note)",
+        "actual": "accepted=35 (as_of=2026-10-31)",
+        "snippet": null
+      }
+    ],
+    "money_at_risk": "25180.00",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "DECISION_HOLD_PAYMENT",
+      "RULE_FAILED",
+      "NEW_SUPPLIER"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0283",
+    "decision": "NEEDS_REVIEW",
+    "reason_codes": [
+      "AMBIGUOUS_SKU_OR_PACK_SIZE"
+    ],
+    "evidence": [
+      {
+        "document": "INV-HLD-0283",
+        "field": "lines[0].sku",
+        "expected": "one of ['SKU-SLS-401']",
+        "actual": "SKU-UNMAPPED-900",
+        "snippet": null
+      }
+    ],
+    "money_at_risk": "10012.50",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "DECISION_NEEDS_REVIEW",
+      "RULE_FAILED"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0284",
+    "decision": "NEEDS_REVIEW",
+    "reason_codes": [
+      "AMBIGUOUS_SKU_OR_PACK_SIZE"
+    ],
+    "evidence": [
+      {
+        "document": "INV-HLD-0284",
+        "field": "lines[0].sku",
+        "expected": "one of ['SKU-SLS-402']",
+        "actual": "SKU-UNMAPPED-901",
+        "snippet": null
+      }
+    ],
+    "money_at_risk": "1037.50",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "DECISION_NEEDS_REVIEW",
+      "RULE_FAILED"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0285",
+    "decision": "NEEDS_REVIEW",
+    "reason_codes": [
+      "AMBIGUOUS_SKU_OR_PACK_SIZE"
+    ],
+    "evidence": [
+      {
+        "document": "INV-HLD-0285",
+        "field": "lines[0].pack_size",
+        "expected": "explicit pack_size for carton vs PO pcs (pack_size=1)",
+        "actual": "unit=carton, pack_size=1",
+        "snippet": null
+      }
+    ],
+    "money_at_risk": "3030.00",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "DECISION_NEEDS_REVIEW",
+      "RULE_FAILED"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0286",
+    "decision": "NEEDS_REVIEW",
+    "reason_codes": [
+      "AMBIGUOUS_SKU_OR_PACK_SIZE"
+    ],
+    "evidence": [
+      {
+        "document": "INV-HLD-0286",
+        "field": "lines[0].pack_size",
+        "expected": "explicit pack_size for carton vs PO pcs (pack_size=1)",
+        "actual": "unit=carton, pack_size=1",
+        "snippet": null
+      }
+    ],
+    "money_at_risk": "3870.00",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "DECISION_NEEDS_REVIEW",
+      "RULE_FAILED"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0287",
+    "decision": "NEEDS_REVIEW",
+    "reason_codes": [
+      "AMBIGUOUS_SKU_OR_PACK_SIZE"
+    ],
+    "evidence": [
+      {
+        "document": "INV-HLD-0287",
+        "field": "lines[0].pack_size",
+        "expected": "explicit pack_size for box vs PO pcs (pack_size=1)",
+        "actual": "unit=box, pack_size=1",
+        "snippet": null
+      }
+    ],
+    "money_at_risk": "3525.60",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "DECISION_NEEDS_REVIEW",
+      "RULE_FAILED"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0288",
+    "decision": "NEEDS_REVIEW",
+    "reason_codes": [
+      "AMBIGUOUS_SKU_OR_PACK_SIZE"
+    ],
+    "evidence": [
+      {
+        "document": "INV-HLD-0288",
+        "field": "lines[0].sku",
+        "expected": "one of ['SKU-ZST-602']",
+        "actual": "SKU-AMBIG-XYZ",
+        "snippet": null
+      }
+    ],
+    "money_at_risk": "2424.00",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "DECISION_NEEDS_REVIEW",
+      "RULE_FAILED",
+      "NEW_SUPPLIER"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0289",
+    "decision": "HOLD_PAYMENT",
+    "reason_codes": [
+      "OVERBILLED_BEYOND_PO"
+    ],
+    "evidence": [
+      {
+        "document": "INV-HLD-0289",
+        "field": "qty[SKU-PRN-701]",
+        "expected": "<= ordered 50",
+        "actual": "55",
+        "snippet": null
+      }
+    ],
+    "money_at_risk": "7763.50",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "DECISION_HOLD_PAYMENT",
+      "RULE_FAILED",
+      "NEW_SUPPLIER"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0290",
+    "decision": "HOLD_PAYMENT",
+    "reason_codes": [
+      "OVERBILLED_BEYOND_PO"
+    ],
+    "evidence": [
+      {
+        "document": "INV-HLD-0290",
+        "field": "qty[SKU-PRN-702]",
+        "expected": "<= ordered 50",
+        "actual": "56",
+        "snippet": null
+      }
+    ],
+    "money_at_risk": "729.52",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "DECISION_HOLD_PAYMENT",
+      "RULE_FAILED",
+      "NEW_SUPPLIER"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0291",
+    "decision": "HOLD_PAYMENT",
+    "reason_codes": [
+      "OVERBILLED_BEYOND_PO"
+    ],
+    "evidence": [
+      {
+        "document": "INV-HLD-0291",
+        "field": "qty[SKU-AUR-801]",
+        "expected": "<= ordered 50",
+        "actual": "57",
+        "snippet": null
+      }
+    ],
+    "money_at_risk": "10833.60",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "DECISION_HOLD_PAYMENT",
+      "RULE_FAILED",
+      "NEW_SUPPLIER"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0292",
+    "decision": "HOLD_PAYMENT",
+    "reason_codes": [
+      "OVERBILLED_BEYOND_PO"
+    ],
+    "evidence": [
+      {
+        "document": "INV-HLD-0292",
+        "field": "qty[SKU-AUR-802]",
+        "expected": "<= ordered 50",
+        "actual": "58",
+        "snippet": null
+      }
+    ],
+    "money_at_risk": "14672.40",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "DECISION_HOLD_PAYMENT",
+      "RULE_FAILED",
+      "NEW_SUPPLIER"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0293",
+    "decision": "WAIT_SECOND_GRN",
+    "reason_codes": [
+      "SHORT_RECEIPT_WINDOW_OPEN"
+    ],
+    "evidence": [
+      {
+        "document": "PO-HLD-2026-0280",
+        "field": "accepted_qty[SKU-VLC-101]",
+        "expected": "billed=80 (window ends 2026-10-23)",
+        "actual": "accepted=45 (as_of=2026-10-23)",
+        "snippet": null
+      }
+    ],
+    "money_at_risk": "80540.00",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "DECISION_WAIT_SECOND_GRN",
+      "RULE_FAILED"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0294",
+    "decision": "WAIT_SECOND_GRN",
+    "reason_codes": [
+      "SHORT_RECEIPT_WINDOW_OPEN"
+    ],
+    "evidence": [
+      {
+        "document": "PO-HLD-2026-0281",
+        "field": "accepted_qty[SKU-VLC-102]",
+        "expected": "billed=80 (window ends 2026-09-27)",
+        "actual": "accepted=45 (as_of=2026-09-25)",
+        "snippet": null
+      }
+    ],
+    "money_at_risk": "21804.00",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "DECISION_WAIT_SECOND_GRN",
+      "RULE_FAILED"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0295",
+    "decision": "WAIT_SECOND_GRN",
+    "reason_codes": [
+      "SHORT_RECEIPT_WINDOW_OPEN"
+    ],
+    "evidence": [
+      {
+        "document": "PO-HLD-2026-0282",
+        "field": "accepted_qty[SKU-KVR-201]",
+        "expected": "billed=80 (window ends 2026-11-09)",
+        "actual": "accepted=45 (as_of=2026-11-06)",
+        "snippet": null
+      }
+    ],
+    "money_at_risk": "18708.00",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "DECISION_WAIT_SECOND_GRN",
+      "RULE_FAILED"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0296",
+    "decision": "WAIT_SECOND_GRN",
+    "reason_codes": [
+      "SHORT_RECEIPT_WINDOW_OPEN"
+    ],
+    "evidence": [
+      {
+        "document": "PO-HLD-2026-0283",
+        "field": "accepted_qty[SKU-KVR-202]",
+        "expected": "billed=80 (window ends 2026-10-15)",
+        "actual": "accepted=45 (as_of=2026-10-11)",
+        "snippet": null
+      }
+    ],
+    "money_at_risk": "28076.00",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "DECISION_WAIT_SECOND_GRN",
+      "RULE_FAILED",
+      "NEW_SUPPLIER"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0297",
+    "decision": "HOLD_PAYMENT",
+    "reason_codes": [
+      "SHORT_RECEIPT_WINDOW_CLOSED"
+    ],
+    "evidence": [
+      {
+        "document": "PO-HLD-2026-0284",
+        "field": "accepted_qty[SKU-NKS-301]",
+        "expected": "billed=80 (window ended 2026-11-11; suggest credit note)",
+        "actual": "accepted=55 (as_of=2026-11-12)",
+        "snippet": null
+      }
+    ],
+    "money_at_risk": "13988.00",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "DECISION_HOLD_PAYMENT",
+      "RULE_FAILED",
+      "NEW_SUPPLIER"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0298",
+    "decision": "HOLD_PAYMENT",
+    "reason_codes": [
+      "SHORT_RECEIPT_WINDOW_CLOSED"
+    ],
+    "evidence": [
+      {
+        "document": "PO-HLD-2026-0285",
+        "field": "accepted_qty[SKU-NKS-302]",
+        "expected": "billed=80 (window ended 2026-09-30; suggest credit note)",
+        "actual": "accepted=55 (as_of=2026-10-03)",
+        "snippet": null
+      }
+    ],
+    "money_at_risk": "39948.00",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "DECISION_HOLD_PAYMENT",
+      "RULE_FAILED",
+      "NEW_SUPPLIER"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0299",
+    "decision": "HOLD_PAYMENT",
+    "reason_codes": [
+      "SHORT_RECEIPT_WINDOW_CLOSED"
+    ],
+    "evidence": [
+      {
+        "document": "PO-HLD-2026-0286",
+        "field": "accepted_qty[SKU-SLS-401]",
+        "expected": "billed=80 (window ended 2026-10-12; suggest credit note)",
+        "actual": "accepted=55 (as_of=2026-10-16)",
+        "snippet": null
+      }
+    ],
+    "money_at_risk": "15840.00",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "DECISION_HOLD_PAYMENT",
+      "RULE_FAILED",
+      "NEW_SUPPLIER"
+    ]
+  },
+  {
+    "invoice_id": "INV-HLD-0300",
+    "decision": "HOLD_PAYMENT",
+    "reason_codes": [
+      "SHORT_RECEIPT_WINDOW_CLOSED"
+    ],
+    "evidence": [
+      {
+        "document": "PO-HLD-2026-0287",
+        "field": "accepted_qty[SKU-SLS-402]",
+        "expected": "billed=80 (window ended 2026-10-07; suggest credit note)",
+        "actual": "accepted=55 (as_of=2026-10-12)",
+        "snippet": null
+      }
+    ],
+    "money_at_risk": "1480.00",
+    "in_review_queue": true,
+    "queue_reasons": [
+      "DECISION_HOLD_PAYMENT",
+      "RULE_FAILED",
+      "NEW_SUPPLIER"
+    ]
+  }
+]
