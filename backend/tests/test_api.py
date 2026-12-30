@@ -13,9 +13,10 @@ def test_api_health_queue_invoice_decision_and_eval(tmp_path):
     app = create_app(db_path=db_path)
     client = TestClient(app)
 
-    # /health
-    r_health = client.get("/health")
+    # /health + CORS header
+    r_health = client.get("/health", headers={"Origin": "https://reconcile-agent-ruddy.vercel.app"})
     assert r_health.status_code == 200
+    assert r_health.headers.get("access-control-allow-origin") == "*"
     assert r_health.json()["status"] == "ok"
     assert r_health.json()["llm_calls_enabled"] is False
 

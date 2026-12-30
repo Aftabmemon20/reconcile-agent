@@ -122,11 +122,12 @@ def create_app(db_path: Optional[Path] = None) -> FastAPI:
         lifespan=lifespan,
     )
 
-    cors_origins = os.getenv("CORS_ORIGINS", "*").split(",")
+    cors_raw = os.getenv("CORS_ORIGINS", "*").strip()
+    cors_origins = [o.strip() for o in cors_raw.split(",") if o.strip()] or ["*"]
     app.add_middleware(
         CORSMiddleware,
-        allow_origins=[o.strip() for o in cors_origins],
-        allow_credentials=True,
+        allow_origins=cors_origins,
+        allow_credentials=False,
         allow_methods=["*"],
         allow_headers=["*"],
     )
