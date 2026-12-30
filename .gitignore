@@ -21,3 +21,4 @@ backend/.llm_cache/
 frontend/node_modules/
 frontend/.next/
 frontend/out/
+frontend/next-env.d.ts
